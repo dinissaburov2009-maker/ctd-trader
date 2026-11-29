@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:48:52.952Z",
+ "updated": "2026-11-29T11:16:29.318Z",
  "version": 11,
  "sources": {
   "values": 81,
@@ -95,8 +95,8 @@
     "median": 26500,
     "min": 12000,
     "max": 50000,
-    "buyers": 54,
-    "sellers": 19,
+    "buyers": 29,
+    "sellers": 53,
     "topTrades": [
      {
       "name": "TV Spider",
@@ -237,8 +237,7 @@
     "median": 26400,
     "min": 10000,
     "max": 40000,
-    "buyers": 25,
-    "sellers": 57,
+    "sellers": 24,
     "trades7d": 3,
     "topTrades": [
      {
@@ -419,8 +418,8 @@
     "median": 16600,
     "min": 6300,
     "max": 30000,
-    "buyers": 84,
-    "sellers": 73,
+    "buyers": 29,
+    "sellers": 90,
     "trades7d": 4,
     "topTrades": [
      {
@@ -622,9 +621,8 @@
     "median": 8500,
     "min": 3900,
     "max": 14500,
-    "buyers": 88,
-    "sellers": 95,
-    "trades7d": 10,
+    "sellers": 86,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -847,16 +845,16 @@
    "levelsType": "damage",
    "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,228 in the game. It trades for about 7.0K gems, with offers usually between 3.3K and 16K gems. Demand is high and the price is stable.",
    "market": {
-    "median": 6800,
+    "median": 6700,
     "min": 3300,
     "max": 16000,
-    "buyers": 128,
-    "sellers": 121,
-    "trades7d": 12,
+    "buyers": 29,
+    "sellers": 132,
+    "trades7d": 13,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 21
+      "count": 22
      },
      {
       "name": "Titan Cinemaman",
@@ -864,7 +862,7 @@
      },
      {
       "name": "Upgraded Titan TV Man",
-      "count": 9
+      "count": 10
      },
      {
       "name": "Engineer Cameraman",
@@ -1071,8 +1069,7 @@
     "median": 2300,
     "min": 1500,
     "max": 8000,
-    "buyers": 153,
-    "sellers": 55,
+    "sellers": 155,
     "trades7d": 9,
     "topTrades": [
      {
@@ -1266,13 +1263,12 @@
     "median": 4200,
     "min": 2500,
     "max": 6600,
-    "buyers": 226,
-    "sellers": 242,
-    "trades7d": 31,
+    "sellers": 226,
+    "trades7d": 34,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 19
+      "count": 21
      },
      {
       "name": "Hacked Cameraman",
@@ -1283,11 +1279,11 @@
       "count": 5
      },
      {
-      "name": "Titan Cinemaman",
+      "name": "Double Coins",
       "count": 4
      },
      {
-      "name": "Upgraded Titan Speakerman",
+      "name": "Titan Cinemaman",
       "count": 4
      }
     ]
@@ -1489,17 +1485,16 @@
     "median": 3000,
     "min": 2000,
     "max": 6000,
-    "buyers": 190,
-    "sellers": 269,
-    "trades7d": 40,
+    "sellers": 191,
+    "trades7d": 44,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 22
+      "count": 23
      },
      {
       "name": "Titan Cinemaman",
-      "count": 14
+      "count": 15
      },
      {
       "name": "Upgraded Brute Prototype",
@@ -1507,7 +1502,7 @@
      },
      {
       "name": "TV Woman",
-      "count": 10
+      "count": 11
      },
      {
       "name": "Upgraded Titan Speakerman",
@@ -1631,8 +1626,8 @@
     "median": 1600,
     "min": 800,
     "max": 3500,
-    "buyers": 136,
-    "sellers": 69,
+    "buyers": 29,
+    "sellers": 132,
     "trades7d": 12,
     "topTrades": [
      {
@@ -1767,8 +1762,8 @@
     "median": 1900,
     "min": 925,
     "max": 3400,
-    "buyers": 4,
-    "sellers": 6,
+    "buyers": 29,
+    "sellers": 4,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -1875,8 +1870,8 @@
     "median": 1700,
     "min": 800,
     "max": 3000,
-    "buyers": 1,
-    "sellers": 9
+    "buyers": 29,
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -1976,8 +1971,8 @@
     "median": 1900,
     "min": 800,
     "max": 3500,
-    "buyers": 94,
-    "sellers": 25,
+    "buyers": 29,
+    "sellers": 91,
     "trades7d": 8,
     "topTrades": [
      {
@@ -2147,9 +2142,8 @@
     "median": 1800,
     "min": 800,
     "max": 3000,
-    "buyers": 320,
-    "sellers": 320,
-    "trades7d": 38,
+    "sellers": 334,
+    "trades7d": 41,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -2307,9 +2301,8 @@
     "median": 1500,
     "min": 1000,
     "max": 2400,
-    "buyers": 64,
-    "sellers": 63,
-    "trades7d": 5,
+    "sellers": 66,
+    "trades7d": 7,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -2426,8 +2419,8 @@
     "median": 1100,
     "min": 500,
     "max": 2300,
-    "buyers": 77,
-    "sellers": 34,
+    "buyers": 29,
+    "sellers": 80,
     "trades7d": 8,
     "topTrades": [
      {
@@ -2493,31 +2486,31 @@
    "description": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 910 gems, with offers usually between 400 and 1.8K gems. Demand is medium and the price is unstable.",
    "about": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 910 gems, with offers usually between 400 and 1.8K gems. Demand is medium and the price is unstable.",
    "market": {
-    "median": 887,
+    "median": 886,
     "min": 400,
     "max": 1800,
-    "buyers": 81,
-    "sellers": 53,
+    "buyers": 999,
+    "sellers": 82,
     "trades7d": 8,
     "topTrades": [
+     {
+      "name": "Titan Cinemaman",
+      "count": 3
+     },
+     {
+      "name": "Camera Attack Helicopter",
+      "count": 3
+     },
      {
       "name": "Large Laser Cameraman",
       "count": 3
      },
      {
-      "name": "Titan Cinemaman",
-      "count": 2
+      "name": "Prototypes Duo",
+      "count": 3
      },
      {
       "name": "TV Woman",
-      "count": 2
-     },
-     {
-      "name": "Pumpkin Farmer",
-      "count": 2
-     },
-     {
-      "name": "Camera Attack Helicopter",
       "count": 2
      }
     ]
@@ -2713,12 +2706,12 @@
    "levelsType": "damage",
    "about": "Reinforced Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are only 5,627 in the game, the 8th rarest of 63 units. It trades for about 660 gems, with offers usually between 300 and 1.4K gems. Demand is low.",
    "market": {
-    "median": 596,
+    "median": 581,
     "min": 300,
     "max": 1400,
-    "buyers": 59,
-    "sellers": 75,
-    "trades7d": 6,
+    "buyers": 29,
+    "sellers": 60,
+    "trades7d": 7,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -2830,8 +2823,8 @@
     "median": 460,
     "min": 200,
     "max": 900,
-    "buyers": 15,
-    "sellers": 6
+    "buyers": 497,
+    "sellers": 18
    },
    "priceHistory": [
     {
@@ -3010,12 +3003,12 @@
    "levelsType": "damage",
    "about": "Headless TV Man is a Mythic unit in Cameraman Tower Defense. There are 23,344 in the game. It trades for about 430 gems, with offers usually between 180 and 1K gems. Demand is very low.",
    "market": {
-    "median": 445,
+    "median": 443,
     "min": 180,
     "max": 1000,
-    "buyers": 111,
-    "sellers": 115,
-    "trades7d": 7,
+    "buyers": 29,
+    "sellers": 119,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3218,9 +3211,9 @@
     "median": 428,
     "min": 150,
     "max": 850,
-    "buyers": 38,
-    "sellers": 292,
-    "trades7d": 27,
+    "buyers": 29,
+    "sellers": 37,
+    "trades7d": 26,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3341,11 +3334,11 @@
    "description": "Sand Coffin Crate is a crate in Cameraman Tower Defense. It trades for about 280 gems, with offers usually between 140 and 550 gems. Demand is low and the price is unstable.",
    "about": "Sand Coffin Crate is a crate in Cameraman Tower Defense. It trades for about 280 gems, with offers usually between 140 and 550 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 198,
+    "median": 208,
     "min": 140,
     "max": 550,
-    "buyers": 12,
-    "sellers": 79,
+    "buyers": 324,
+    "sellers": 12,
     "trades7d": 9,
     "topTrades": [
      {
@@ -3479,9 +3472,8 @@
     "median": 530,
     "min": 200,
     "max": 750,
-    "buyers": 58,
-    "sellers": 57,
-    "trades7d": 6,
+    "sellers": 59,
+    "trades7d": 5,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -3669,9 +3661,8 @@
     "median": 362,
     "min": 150,
     "max": 650,
-    "buyers": 35,
-    "sellers": 61,
-    "trades7d": 12,
+    "sellers": 32,
+    "trades7d": 11,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3884,12 +3875,11 @@
    "levelsType": "damage",
    "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 33,870 in the game. It trades for about 370 gems, with offers usually between 150 and 650 gems. Demand is very low and the price is unstable.",
    "market": {
-    "median": 375,
+    "median": 374,
     "min": 150,
     "max": 650,
-    "buyers": 73,
-    "sellers": 149,
-    "trades7d": 30,
+    "sellers": 75,
+    "trades7d": 29,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -4102,12 +4092,12 @@
    "levelsType": "damage",
    "about": "Camera Attack Helicopter is a Mythic unit in Cameraman Tower Defense. There are 103,305 in the game. It trades for about 215 gems, with offers usually between 80 and 500 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 157,
+    "median": 166,
     "min": 80,
     "max": 500,
-    "buyers": 7,
-    "sellers": 327,
-    "trades7d": 22,
+    "buyers": 479,
+    "sellers": 7,
+    "trades7d": 23,
     "topTrades": [
      {
       "name": "Large Laser Cameraman",
@@ -4274,12 +4264,12 @@
    "levelsType": "damage",
    "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 78,174 in the game. It trades for about 210 gems, with offers usually between 85 and 500 gems. Demand is low.",
    "market": {
-    "median": 199,
+    "median": 202,
     "min": 85,
     "max": 500,
-    "buyers": 53,
-    "sellers": 282,
-    "trades7d": 24,
+    "buyers": 370,
+    "sellers": 52,
+    "trades7d": 26,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -4298,8 +4288,8 @@
       "count": 4
      },
      {
-      "name": "Titan Cinemaman",
-      "count": 2
+      "name": "Large Laser Cameraman",
+      "count": 3
      }
     ]
    },
@@ -4448,9 +4438,8 @@
     "median": 220,
     "min": 90,
     "max": 350,
-    "buyers": 289,
-    "sellers": 164,
-    "trades7d": 24,
+    "sellers": 291,
+    "trades7d": 25,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4674,12 +4663,12 @@
    "levelsType": "damage",
    "about": "Titan Cinemaman is a Mythic unit in Cameraman Tower Defense. There are 152,207 in the game. It trades for about 245 gems, with offers usually between 100 and 420 gems. Demand is medium.",
    "market": {
-    "median": 229,
+    "median": 231,
     "min": 100,
     "max": 420,
-    "buyers": 93,
-    "sellers": 393,
-    "trades7d": 50,
+    "buyers": 498,
+    "sellers": 89,
+    "trades7d": 49,
     "topTrades": [
      {
       "name": "Upgraded Titan Speakerman",
@@ -4883,9 +4872,9 @@
     "median": 155,
     "min": 75,
     "max": 325,
-    "buyers": 25,
-    "sellers": 235,
-    "trades7d": 20,
+    "buyers": 356,
+    "sellers": 23,
+    "trades7d": 16,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -5089,9 +5078,9 @@
     "median": 180,
     "min": 75,
     "max": 385,
-    "buyers": 25,
-    "sellers": 178,
-    "trades7d": 18,
+    "buyers": 663,
+    "sellers": 24,
+    "trades7d": 19,
     "topTrades": [
      {
       "name": "Upgraded Brute Prototype",
@@ -5269,12 +5258,12 @@
    "levelsType": "damage",
    "about": "Large Laser Cameraman is a Mythic unit in Cameraman Tower Defense. There are 94,434 in the game. It trades for about 215 gems, with offers usually between 98 and 355 gems. Demand is medium.",
    "market": {
-    "median": 181,
+    "median": 186,
     "min": 98,
     "max": 355,
-    "buyers": 41,
-    "sellers": 221,
-    "trades7d": 33,
+    "buyers": 391,
+    "sellers": 39,
+    "trades7d": 30,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -5285,15 +5274,15 @@
       "count": 4
      },
      {
+      "name": "Upgraded Brute Prototype",
+      "count": 3
+     },
+     {
       "name": "TV Woman",
       "count": 3
      },
      {
       "name": "Pumpkin Farmer",
-      "count": 3
-     },
-     {
-      "name": "Halloween Crate",
       "count": 3
      }
     ]
@@ -5438,8 +5427,8 @@
     "median": 139,
     "min": 65,
     "max": 300,
-    "buyers": 58,
-    "sellers": 210,
+    "buyers": 348,
+    "sellers": 59,
     "trades7d": 30,
     "topTrades": [
      {
@@ -5625,9 +5614,8 @@
     "median": 111,
     "min": 50,
     "max": 210,
-    "buyers": 61,
-    "sellers": 226,
-    "trades7d": 21,
+    "sellers": 60,
+    "trades7d": 20,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -5758,11 +5746,11 @@
    "description": "Party Crate is a crate in Cameraman Tower Defense. It trades for about 74 gems, with offers usually between 35 and 105 gems. Demand is high and the price is stable.",
    "about": "Party Crate is a crate in Cameraman Tower Defense. It trades for about 74 gems, with offers usually between 35 and 105 gems. Demand is high and the price is stable.",
    "market": {
-    "median": 65,
+    "median": 66,
     "min": 35,
     "max": 105,
-    "buyers": 15,
-    "sellers": 98,
+    "buyers": 75,
+    "sellers": 15,
     "trades7d": 12,
     "topTrades": [
      {
@@ -5817,8 +5805,8 @@
     "median": 59,
     "min": 30,
     "max": 125,
-    "buyers": 7,
-    "sellers": 34
+    "buyers": 87,
+    "sellers": 7
    },
    "priceHistory": [
     {
@@ -6003,8 +5991,8 @@
     "median": 47,
     "min": 30,
     "max": 150,
-    "buyers": 22,
-    "sellers": 133,
+    "buyers": 91,
+    "sellers": 22,
     "trades7d": 7
    },
    "priceHistory": [
@@ -6087,8 +6075,8 @@
     "median": 26,
     "min": 15,
     "max": 75,
-    "buyers": 15,
-    "sellers": 60,
+    "buyers": 31,
+    "sellers": 16,
     "trades7d": 7,
     "topTrades": [
      {
@@ -6232,9 +6220,9 @@
     "median": 21,
     "min": 10,
     "max": 50,
-    "buyers": 44,
-    "sellers": 82,
-    "trades7d": 11,
+    "buyers": 53,
+    "sellers": 46,
+    "trades7d": 10,
     "topTrades": [
      {
       "name": "Pumpkin Farmer",
@@ -6406,8 +6394,8 @@
     "median": 24,
     "min": 6,
     "max": 35,
-    "buyers": 12,
-    "sellers": 24,
+    "buyers": 27,
+    "sellers": 11,
     "trades7d": 2
    },
    "priceHistory": [
@@ -6525,9 +6513,9 @@
     "median": 22,
     "min": 8,
     "max": 35,
-    "buyers": 39,
-    "sellers": 95,
-    "trades7d": 11,
+    "buyers": 77,
+    "sellers": 38,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Camera Repair Drone",
@@ -6668,7 +6656,7 @@
     "Stable"
    ],
    "rawStability": "Stable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/4524e5c7-118d-4d02-93f5-aa7f498c6856/d2a18a59c00e72c89d171e2951f4b760152283e58f62b22f9a113a0b529c88f4.webp?w=512",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/4524e5c7-118d-4d02-93f5-aa7f498c6856/d2a18a59c00e72c89d171e2951f4b760152283e58f62b22f9a113a0b529c88f4.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -6729,8 +6717,8 @@
     "median": 11,
     "min": 4,
     "max": 20,
-    "buyers": 8,
-    "sellers": 48,
+    "buyers": 36,
+    "sellers": 6,
     "topTrades": [
      {
       "name": "Camera Repair Drone",
@@ -6859,8 +6847,8 @@
     "median": 8,
     "min": 5,
     "max": 20,
-    "buyers": 2,
-    "sellers": 38
+    "buyers": 274,
+    "sellers": 2
    },
    "priceHistory": [
     {
@@ -6924,9 +6912,9 @@
     "median": 5,
     "min": 3,
     "max": 10,
-    "buyers": 3,
-    "sellers": 25,
-    "trades7d": 2
+    "buyers": 22,
+    "sellers": 5,
+    "trades7d": 3
    },
    "priceHistory": [
     {
@@ -7085,8 +7073,8 @@
     "median": 3,
     "min": 2,
     "max": 7,
-    "buyers": 0,
-    "sellers": 20
+    "buyers": 60,
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -7194,8 +7182,8 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 7,
-    "sellers": 4,
+    "buyers": 43,
+    "sellers": 8,
     "topTrades": [
      {
       "name": "Ninja Cameraman",
@@ -7334,8 +7322,8 @@
     "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 0,
-    "sellers": 20
+    "buyers": 20,
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -7421,8 +7409,8 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 4,
-    "sellers": 15
+    "buyers": 30,
+    "sellers": 5
    },
    "priceHistory": [
     {
@@ -7512,8 +7500,8 @@
     "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 1,
-    "sellers": 27
+    "buyers": 40,
+    "sellers": 2
    },
    "priceHistory": [
     {
@@ -7649,8 +7637,8 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 4,
-    "sellers": 24
+    "buyers": 50,
+    "sellers": 4
    },
    "priceHistory": [
     {
@@ -7752,8 +7740,8 @@
     "median": 1,
     "min": 1,
     "max": 2,
-    "buyers": 0,
-    "sellers": 19
+    "buyers": 40,
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -7833,7 +7821,9 @@
    "rarityRank": 49,
    "market": {
     "min": 1,
-    "max": 5
+    "max": 5,
+    "buyers": 10,
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -7855,7 +7845,7 @@
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/db3a0bd1-09cf-4663-a20b-b9a518f95ab9/7bc939af8c99bbfe2bd4c0d4e5e8dfaef8b527dbb4e8bf0929c45fc5c5fd401b.webp?w=512",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/db3a0bd1-09cf-4663-a20b-b9a518f95ab9/7bc939af8c99bbfe2bd4c0d4e5e8dfaef8b527dbb4e8bf0929c45fc5c5fd401b.webp?w=128",
    "valueSource": "game.guide"
   },
   {
@@ -7893,8 +7883,8 @@
     "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 2,
-    "sellers": 7
+    "buyers": 20,
+    "sellers": 2
    },
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 48,
@@ -8030,7 +8020,7 @@
     "Unstable"
    ],
    "rawStability": "Unstable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/80695f2f-0350-4a35-9bd2-f69e5bd32346/8bf2550dc5531ed0a5f3ace06eb0b6bf032f0b99ec32dc2e0e598ead4e50f435.webp?w=512",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/80695f2f-0350-4a35-9bd2-f69e5bd32346/8bf2550dc5531ed0a5f3ace06eb0b6bf032f0b99ec32dc2e0e598ead4e50f435.webp?w=128",
    "valueSource": "game.guide"
   },
   {
@@ -8120,20 +8110,79 @@
    "added": "Update 6 (Nov 15, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 1,
-    "sellers": 21
+    "buyers": 29,
+    "sellers": 1
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 13
+    },
+    {
+     "date": "2026-11-17",
+     "value": 16
+    },
+    {
+     "date": "2026-11-18",
+     "value": 17
+    },
+    {
+     "date": "2026-11-19",
+     "value": 15
+    },
+    {
+     "date": "2026-11-20",
+     "value": 20
+    },
+    {
+     "date": "2026-11-21",
+     "value": 29
+    },
+    {
+     "date": "2026-11-22",
+     "value": 24
+    },
+    {
+     "date": "2026-11-23",
+     "value": 24
+    },
+    {
+     "date": "2026-11-24",
+     "value": 22
+    },
+    {
+     "date": "2026-11-25",
+     "value": 23
+    },
+    {
+     "date": "2026-11-26",
+     "value": 24
+    },
+    {
+     "date": "2026-11-27",
+     "value": 22
+    },
+    {
+     "date": "2026-11-28",
+     "value": 20
+    },
+    {
+     "date": "2026-11-29",
+     "value": 20
+    }
+   ],
    "name": "Balloon Speakerman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 0,
+   "value": 20,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/bd0ac2e3-f5da-4547-9359-47cdac5d051b/240648d18cf522bc8947a04d5b9c430521324e83c3b11764b45fed5e78911cea.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/bd0ac2e3-f5da-4547-9359-47cdac5d051b/240648d18cf522bc8947a04d5b9c430521324e83c3b11764b45fed5e78911cea.webp?w=128",
+   "valueSource": "game.guide"
   },
   {
    "cashToMax": 7000,
@@ -8189,20 +8238,79 @@
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 41,
    "market": {
-    "buyers": 0,
-    "sellers": 3
+    "buyers": 29,
+    "sellers": 0
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 4
+    },
+    {
+     "date": "2026-11-18",
+     "value": 2
+    },
+    {
+     "date": "2026-11-19",
+     "value": 4
+    },
+    {
+     "date": "2026-11-20",
+     "value": 5
+    },
+    {
+     "date": "2026-11-21",
+     "value": 5
+    },
+    {
+     "date": "2026-11-22",
+     "value": 4
+    },
+    {
+     "date": "2026-11-23",
+     "value": 4
+    },
+    {
+     "date": "2026-11-24",
+     "value": 4
+    },
+    {
+     "date": "2026-11-25",
+     "value": 3
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "Camera Helicopter",
    "category": "Epic",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/787df8b6-cb40-493f-b348-995b8f949fe6/af2b6ceadaa1c76c5497ff198657da718cdee74be1566d7e84bbb6565ebd1cf5.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/787df8b6-cb40-493f-b348-995b8f949fe6/af2b6ceadaa1c76c5497ff198657da718cdee74be1566d7e84bbb6565ebd1cf5.webp?w=128",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8246,20 +8354,86 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 52,
    "market": {
-    "buyers": 15,
-    "sellers": 13
+    "buyers": 29,
+    "sellers": 14,
+    "trades7d": 2,
+    "topTrades": [
+     {
+      "name": "Scientist Cameraman",
+      "count": 2
+     }
+    ]
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 15
+    },
+    {
+     "date": "2026-11-17",
+     "value": 13
+    },
+    {
+     "date": "2026-11-18",
+     "value": 11
+    },
+    {
+     "date": "2026-11-19",
+     "value": 11
+    },
+    {
+     "date": "2026-11-20",
+     "value": 10
+    },
+    {
+     "date": "2026-11-21",
+     "value": 9
+    },
+    {
+     "date": "2026-11-22",
+     "value": 12
+    },
+    {
+     "date": "2026-11-23",
+     "value": 10
+    },
+    {
+     "date": "2026-11-24",
+     "value": 10
+    },
+    {
+     "date": "2026-11-25",
+     "value": 11
+    },
+    {
+     "date": "2026-11-26",
+     "value": 14
+    },
+    {
+     "date": "2026-11-27",
+     "value": 14
+    },
+    {
+     "date": "2026-11-28",
+     "value": 14
+    },
+    {
+     "date": "2026-11-29",
+     "value": 14
+    }
+   ],
    "name": "Cameraman",
    "category": "Common",
    "kind": "unit",
-   "value": 0,
+   "value": 14,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.game.guide/images/cameraman-tower-defense/game/cameraman.webp"
+   "img": "https://www.game.guide/images/cameraman-tower-defense/game/cameraman.webp",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8302,17 +8476,80 @@
    "about": "Car Speakerman is an Uncommon unit in Cameraman Tower Defense. There are 46,347,342 in the game, one of the most common units. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 51,
+   "market": {
+    "buyers": 29,
+    "sellers": 1
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 1
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1
+    },
+    {
+     "date": "2026-11-19",
+     "value": 1
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1
+    },
+    {
+     "date": "2026-11-21",
+     "value": 1
+    },
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "Car Speakerman",
    "category": "Uncommon",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/ff4f4e70-1ce9-44f7-b3b7-a25091da0a63/f0b170d64d512cc1590d9c33a79436146cb83ea325e757dd3016ba86c7f62dfd.webp?w=512"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/ff4f4e70-1ce9-44f7-b3b7-a25091da0a63/f0b170d64d512cc1590d9c33a79436146cb83ea325e757dd3016ba86c7f62dfd.webp?w=128",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8372,17 +8609,72 @@
    "dropChance": 78,
    "added": "Update 3 (Oct 10, 2026)",
    "rarityRank": 47,
+   "market": {
+    "buyers": 27,
+    "sellers": 0
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 2
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2
+    },
+    {
+     "date": "2026-11-21",
+     "value": 2
+    },
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    }
+   ],
    "name": "Dark Camerawoman",
    "category": "Epic",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/d1d7ac3e-b8ab-41d5-9130-a5fec3962e04/approved/6f33ad73-742a-4a4d-af76-eb38db06caa8/fc3fc89e002eb414f61b2395b058d89f40ee7e51a757b0eea1a59293ca3c9a19.webp?w=512"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/d1d7ac3e-b8ab-41d5-9130-a5fec3962e04/approved/6f33ad73-742a-4a4d-af76-eb38db06caa8/fc3fc89e002eb414f61b2395b058d89f40ee7e51a757b0eea1a59293ca3c9a19.webp?w=128",
+   "valueSource": "game.guide"
   },
   {
    "name": "DevSigned engineer",
@@ -8421,7 +8713,7 @@
     "Stable"
    ],
    "rawStability": "Stable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/0a5586d3-e305-49d8-8f36-b8399ba5f1e6/f4a62465d12ed8d388c0b0792f15efe72d38cd4b10640cc05e5c1dcc1900d0aa.webp?w=512"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/0a5586d3-e305-49d8-8f36-b8399ba5f1e6/f4a62465d12ed8d388c0b0792f15efe72d38cd4b10640cc05e5c1dcc1900d0aa.webp?w=128"
   },
   {
    "name": "DevSigned Scientist",
@@ -8550,17 +8842,80 @@
    "about": "Large Cameraman is an Epic unit in Cameraman Tower Defense. There are 3,304,126 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 44,
+   "market": {
+    "buyers": 29,
+    "sellers": 1
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 1
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 2
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2
+    },
+    {
+     "date": "2026-11-20",
+     "value": 0
+    },
+    {
+     "date": "2026-11-21",
+     "value": 0
+    },
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "Large Cameraman",
    "category": "Epic",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.game.guide/images/cameraman-tower-defense/game/large-cameraman.webp"
+   "img": "https://www.game.guide/images/cameraman-tower-defense/game/large-cameraman.webp",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8611,17 +8966,80 @@
    "about": "Large Speakerman is an Epic unit in Cameraman Tower Defense. There are 2,798,950 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 43,
+   "market": {
+    "buyers": 29,
+    "sellers": 0
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 2
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1
+    },
+    {
+     "date": "2026-11-19",
+     "value": 1
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2
+    },
+    {
+     "date": "2026-11-21",
+     "value": 2
+    },
+    {
+     "date": "2026-11-22",
+     "value": 2
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2
+    },
+    {
+     "date": "2026-11-26",
+     "value": 2
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "Large Speakerman",
    "category": "Epic",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.game.guide/images/cameraman-tower-defense/game/large-speakerman.webp"
+   "img": "https://www.game.guide/images/cameraman-tower-defense/game/large-speakerman.webp",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8695,6 +9113,40 @@
    "about": "Large TV Man is an Epic unit in Cameraman Tower Defense. There are 3,678,176 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 45,
+   "market": {
+    "buyers": 29,
+    "sellers": 1
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 5
+    },
+    {
+     "date": "2026-11-17",
+     "value": 4
+    },
+    {
+     "date": "2026-11-18",
+     "value": 2
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1
+    },
+    {
+     "date": "2026-11-21",
+     "value": 1
+    },
+    {
+     "date": "2026-11-22",
+     "value": 0
+    }
+   ],
    "name": "Large TV Man",
    "category": "Epic",
    "kind": "unit",
@@ -8760,8 +9212,8 @@
    "description": "Fully upgraded, Speakerman does 100 DPS. Placing it and buying all 2 upgrades costs 550 cash.",
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,078,946 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 50,
-    "sellers": 30,
+    "buyers": 29,
+    "sellers": 48,
     "trades7d": 5,
     "topTrades": [
      {
@@ -8788,17 +9240,76 @@
    },
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 46,
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 35
+    },
+    {
+     "date": "2026-11-17",
+     "value": 33
+    },
+    {
+     "date": "2026-11-18",
+     "value": 35
+    },
+    {
+     "date": "2026-11-19",
+     "value": 35
+    },
+    {
+     "date": "2026-11-20",
+     "value": 36
+    },
+    {
+     "date": "2026-11-21",
+     "value": 32
+    },
+    {
+     "date": "2026-11-22",
+     "value": 36
+    },
+    {
+     "date": "2026-11-23",
+     "value": 40
+    },
+    {
+     "date": "2026-11-24",
+     "value": 46
+    },
+    {
+     "date": "2026-11-25",
+     "value": 50
+    },
+    {
+     "date": "2026-11-26",
+     "value": 53
+    },
+    {
+     "date": "2026-11-27",
+     "value": 52
+    },
+    {
+     "date": "2026-11-28",
+     "value": 49
+    },
+    {
+     "date": "2026-11-29",
+     "value": 49
+    }
+   ],
    "name": "Speakerman",
    "category": "Common",
    "kind": "unit",
-   "value": 0,
+   "value": 49,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.game.guide/images/cameraman-tower-defense/game/speakerman.webp"
+   "img": "https://www.game.guide/images/cameraman-tower-defense/game/speakerman.webp",
+   "valueSource": "game.guide"
   },
   {
    "tier": "D",
@@ -8862,20 +9373,79 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 50,
    "market": {
-    "buyers": 3,
-    "sellers": 0
+    "buyers": 29,
+    "sellers": 1
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 1
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2
+    },
+    {
+     "date": "2026-11-20",
+     "value": 0
+    },
+    {
+     "date": "2026-11-21",
+     "value": 0
+    },
+    {
+     "date": "2026-11-22",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "TV Man",
    "category": "Rare",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.game.guide/images/cameraman-tower-defense/game/tv-man.webp"
+   "img": "https://www.game.guide/images/cameraman-tower-defense/game/tv-man.webp",
+   "valueSource": "game.guide"
   },
   {
    "tier": "B",
@@ -8925,16 +9495,75 @@
    "description": "Fully upgraded, Mummy Cameraman does 3,000 DPS. Placing it and buying all 3 upgrades costs 9,100 cash, and you can have 8 on the map.",
    "about": "Mummy Cameraman is a Legendary unit in Cameraman Tower Defense. There are 244,461 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 1,
-    "sellers": 4
+    "buyers": 29,
+    "sellers": 1
    },
    "dropChance": 99,
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 24,
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 3
+    },
+    {
+     "date": "2026-11-17",
+     "value": 2
+    },
+    {
+     "date": "2026-11-18",
+     "value": 4
+    },
+    {
+     "date": "2026-11-19",
+     "value": 3
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3
+    },
+    {
+     "date": "2026-11-21",
+     "value": 3
+    },
+    {
+     "date": "2026-11-22",
+     "value": 3
+    },
+    {
+     "date": "2026-11-23",
+     "value": 4
+    },
+    {
+     "date": "2026-11-24",
+     "value": 5
+    },
+    {
+     "date": "2026-11-25",
+     "value": 5
+    },
+    {
+     "date": "2026-11-26",
+     "value": 5
+    },
+    {
+     "date": "2026-11-27",
+     "value": 4
+    },
+    {
+     "date": "2026-11-28",
+     "value": 3
+    },
+    {
+     "date": "2026-11-29",
+     "value": 3
+    }
+   ],
    "name": "Mummy Cameraman",
    "category": "Legendary",
    "kind": "unit",
-   "value": 0,
+   "value": 3,
+   "valueSource": "game.guide",
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -8992,13 +9621,72 @@
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 0,
-    "sellers": 3
+    "buyers": 29,
+    "sellers": 0
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 4
+    },
+    {
+     "date": "2026-11-17",
+     "value": 3
+    },
+    {
+     "date": "2026-11-18",
+     "value": 3
+    },
+    {
+     "date": "2026-11-19",
+     "value": 0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1
+    },
+    {
+     "date": "2026-11-21",
+     "value": 1
+    },
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2
+    },
+    {
+     "date": "2026-11-26",
+     "value": 2
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 2
+    },
+    {
+     "date": "2026-11-29",
+     "value": 2
+    }
+   ],
    "name": "Rocket Cameraman",
    "category": "Epic",
    "kind": "unit",
-   "value": 0,
+   "value": 2,
+   "valueSource": "game.guide",
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -9059,10 +9747,73 @@
    "dropChance": 29,
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 50,
+   "market": {
+    "buyers": 29,
+    "sellers": 2
+   },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 6
+    },
+    {
+     "date": "2026-11-17",
+     "value": 5
+    },
+    {
+     "date": "2026-11-18",
+     "value": 4
+    },
+    {
+     "date": "2026-11-19",
+     "value": 3
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1
+    },
+    {
+     "date": "2026-11-21",
+     "value": 1
+    },
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    }
+   ],
    "name": "Werewolf Speakerman",
    "category": "Rare",
    "kind": "unit",
-   "value": 0,
+   "value": 1,
+   "valueSource": "game.guide",
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -9126,8 +9877,8 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 0,
-    "sellers": 22
+    "buyers": 30,
+    "sellers": 0
    },
    "dropChance": 90,
    "added": "Update 3 (Oct 10, 2026)",
@@ -9320,6 +10071,8 @@
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 55,
    "market": {
+    "buyers": 29,
+    "sellers": 1,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -9327,6 +10080,56 @@
      }
     ]
    },
+   "priceHistory": [
+    {
+     "date": "2026-11-16",
+     "value": 5
+    },
+    {
+     "date": "2026-11-17",
+     "value": 5
+    },
+    {
+     "date": "2026-11-18",
+     "value": 3
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3
+    },
+    {
+     "date": "2026-11-21",
+     "value": 2
+    },
+    {
+     "date": "2026-11-22",
+     "value": 2
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0
+    }
+   ],
    "name": "Clown Speakerman",
    "category": "Uncommon",
    "kind": "unit",
@@ -9341,6 +10144,78 @@
   }
  ],
  "changelog": [
+  {
+   "name": "Balloon Speakerman",
+   "old": 0,
+   "new": 20,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Camera Helicopter",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Cameraman",
+   "old": 0,
+   "new": 14,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Car Speakerman",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Dark Camerawoman",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Large Cameraman",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Large Speakerman",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Speakerman",
+   "old": 0,
+   "new": 49,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "TV Man",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Mummy Cameraman",
+   "old": 0,
+   "new": 3,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Rocket Cameraman",
+   "old": 0,
+   "new": 2,
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Werewolf Speakerman",
+   "old": 0,
+   "new": 1,
+   "date": "2026-11-29"
+  },
   {
    "name": "Furnace Large TV Man",
    "old": 23000,
