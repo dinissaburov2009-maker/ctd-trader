@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:20:38.756Z",
+ "updated": "2026-11-29T01:48:52.952Z",
  "version": 11,
  "sources": {
   "values": 81,
@@ -90,13 +90,13 @@
    "howToGet": "Exclusive Party Crate",
    "description": "Alliance Cake doesn't attack. At max level it gives units within 20 studs +15% damage, -15% cooldown and +10% range. Placing it and buying all 4 upgrades costs 7,500 cash, and you can have 1 on the map.",
    "levelsType": "support",
-   "about": "Alliance Cake is an Exclusive unit in Cameraman Tower Defense. There are only 4,408 in the game, the 6th rarest of 63 units. It trades for about 26.5K gems, with offers usually between 12K and 50K gems. Demand is high.",
+   "about": "Alliance Cake is an Exclusive unit in Cameraman Tower Defense. There are only 4,408 in the game, the 6th rarest of 63 units. It trades for about 26.5K gems, with offers usually between 12K and 50K gems. Demand is high and the price is unstable.",
    "market": {
     "median": 26500,
     "min": 12000,
     "max": 50000,
-    "buyers": 58,
-    "sellers": 16,
+    "buyers": 54,
+    "sellers": 19,
     "topTrades": [
      {
       "name": "TV Spider",
@@ -237,9 +237,9 @@
     "median": 26400,
     "min": 10000,
     "max": 40000,
-    "buyers": 24,
-    "sellers": 58,
-    "trades7d": 4,
+    "buyers": 25,
+    "sellers": 57,
+    "trades7d": 3,
     "topTrades": [
      {
       "name": "X2 Speed",
@@ -419,9 +419,9 @@
     "median": 16600,
     "min": 6300,
     "max": 30000,
-    "buyers": 87,
+    "buyers": 84,
     "sellers": 73,
-    "trades7d": 5,
+    "trades7d": 4,
     "topTrades": [
      {
       "name": "Engineer Cameraman",
@@ -622,9 +622,9 @@
     "median": 8500,
     "min": 3900,
     "max": 14500,
-    "buyers": 93,
-    "sellers": 96,
-    "trades7d": 11,
+    "buyers": 88,
+    "sellers": 95,
+    "trades7d": 10,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -851,8 +851,8 @@
     "min": 3300,
     "max": 16000,
     "buyers": 128,
-    "sellers": 122,
-    "trades7d": 13,
+    "sellers": 121,
+    "trades7d": 12,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1072,8 +1072,8 @@
     "min": 1500,
     "max": 8000,
     "buyers": 153,
-    "sellers": 57,
-    "trades7d": 8,
+    "sellers": 55,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -1266,9 +1266,9 @@
     "median": 4200,
     "min": 2500,
     "max": 6600,
-    "buyers": 231,
-    "sellers": 241,
-    "trades7d": 30,
+    "buyers": 226,
+    "sellers": 242,
+    "trades7d": 31,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1489,9 +1489,9 @@
     "median": 3000,
     "min": 2000,
     "max": 6000,
-    "buyers": 184,
-    "sellers": 265,
-    "trades7d": 38,
+    "buyers": 190,
+    "sellers": 269,
+    "trades7d": 40,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -1511,7 +1511,7 @@
      },
      {
       "name": "Upgraded Titan Speakerman",
-      "count": 9
+      "count": 10
      }
     ]
    },
@@ -1631,9 +1631,9 @@
     "median": 1600,
     "min": 800,
     "max": 3500,
-    "buyers": 139,
-    "sellers": 72,
-    "trades7d": 11,
+    "buyers": 136,
+    "sellers": 69,
+    "trades7d": 12,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -1767,7 +1767,7 @@
     "median": 1900,
     "min": 925,
     "max": 3400,
-    "buyers": 5,
+    "buyers": 4,
     "sellers": 6,
     "topTrades": [
      {
@@ -1876,7 +1876,7 @@
     "min": 800,
     "max": 3000,
     "buyers": 1,
-    "sellers": 10
+    "sellers": 9
    },
    "priceHistory": [
     {
@@ -1976,7 +1976,7 @@
     "median": 1900,
     "min": 800,
     "max": 3500,
-    "buyers": 93,
+    "buyers": 94,
     "sellers": 25,
     "trades7d": 8,
     "topTrades": [
@@ -2147,9 +2147,9 @@
     "median": 1800,
     "min": 800,
     "max": 3000,
-    "buyers": 318,
-    "sellers": 317,
-    "trades7d": 37,
+    "buyers": 320,
+    "sellers": 320,
+    "trades7d": 38,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -2307,8 +2307,8 @@
     "median": 1500,
     "min": 1000,
     "max": 2400,
-    "buyers": 58,
-    "sellers": 67,
+    "buyers": 64,
+    "sellers": 63,
     "trades7d": 5,
     "topTrades": [
      {
@@ -2426,9 +2426,9 @@
     "median": 1100,
     "min": 500,
     "max": 2300,
-    "buyers": 80,
-    "sellers": 33,
-    "trades7d": 7,
+    "buyers": 77,
+    "sellers": 34,
+    "trades7d": 8,
     "topTrades": [
      {
       "name": "Reinforced Titan Speakerman",
@@ -2496,8 +2496,8 @@
     "median": 887,
     "min": 400,
     "max": 1800,
-    "buyers": 83,
-    "sellers": 52,
+    "buyers": 81,
+    "sellers": 53,
     "trades7d": 8,
     "topTrades": [
      {
@@ -2713,12 +2713,12 @@
    "levelsType": "damage",
    "about": "Reinforced Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are only 5,627 in the game, the 8th rarest of 63 units. It trades for about 660 gems, with offers usually between 300 and 1.4K gems. Demand is low.",
    "market": {
-    "median": 581,
+    "median": 596,
     "min": 300,
     "max": 1400,
-    "buyers": 63,
-    "sellers": 73,
-    "trades7d": 5,
+    "buyers": 59,
+    "sellers": 75,
+    "trades7d": 6,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -2830,8 +2830,8 @@
     "median": 460,
     "min": 200,
     "max": 900,
-    "buyers": 17,
-    "sellers": 7
+    "buyers": 15,
+    "sellers": 6
    },
    "priceHistory": [
     {
@@ -3013,9 +3013,9 @@
     "median": 445,
     "min": 180,
     "max": 1000,
-    "buyers": 115,
-    "sellers": 113,
-    "trades7d": 8,
+    "buyers": 111,
+    "sellers": 115,
+    "trades7d": 7,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3218,9 +3218,9 @@
     "median": 428,
     "min": 150,
     "max": 850,
-    "buyers": 39,
-    "sellers": 300,
-    "trades7d": 28,
+    "buyers": 38,
+    "sellers": 292,
+    "trades7d": 27,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3344,8 +3344,8 @@
     "median": 198,
     "min": 140,
     "max": 550,
-    "buyers": 13,
-    "sellers": 82,
+    "buyers": 12,
+    "sellers": 79,
     "trades7d": 9,
     "topTrades": [
      {
@@ -3476,12 +3476,12 @@
    "levelsType": "damage",
    "about": "Vampire Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 22,639 in the game. It trades for about 425 gems, with offers usually between 200 and 750 gems. Demand is very low and the price is dropping.",
    "market": {
-    "median": 476,
+    "median": 530,
     "min": 200,
     "max": 750,
-    "buyers": 60,
-    "sellers": 59,
-    "trades7d": 5,
+    "buyers": 58,
+    "sellers": 57,
+    "trades7d": 6,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -3669,8 +3669,8 @@
     "median": 362,
     "min": 150,
     "max": 650,
-    "buyers": 36,
-    "sellers": 63,
+    "buyers": 35,
+    "sellers": 61,
     "trades7d": 12,
     "topTrades": [
      {
@@ -3884,11 +3884,11 @@
    "levelsType": "damage",
    "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 33,870 in the game. It trades for about 370 gems, with offers usually between 150 and 650 gems. Demand is very low and the price is unstable.",
    "market": {
-    "median": 374,
+    "median": 375,
     "min": 150,
     "max": 650,
-    "buyers": 67,
-    "sellers": 155,
+    "buyers": 73,
+    "sellers": 149,
     "trades7d": 30,
     "topTrades": [
      {
@@ -4106,8 +4106,8 @@
     "min": 80,
     "max": 500,
     "buyers": 7,
-    "sellers": 324,
-    "trades7d": 24,
+    "sellers": 327,
+    "trades7d": 22,
     "topTrades": [
      {
       "name": "Large Laser Cameraman",
@@ -4274,12 +4274,12 @@
    "levelsType": "damage",
    "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 78,174 in the game. It trades for about 210 gems, with offers usually between 85 and 500 gems. Demand is low.",
    "market": {
-    "median": 195,
+    "median": 199,
     "min": 85,
     "max": 500,
     "buyers": 53,
-    "sellers": 284,
-    "trades7d": 23,
+    "sellers": 282,
+    "trades7d": 24,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -4445,11 +4445,11 @@
    "levelsType": "farm",
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 279,570 in the game. It trades for about 170 gems, with offers usually between 90 and 350 gems. Demand is high and the price is overpaid.",
    "market": {
-    "median": 251,
+    "median": 220,
     "min": 90,
     "max": 350,
-    "buyers": 300,
-    "sellers": 160,
+    "buyers": 289,
+    "sellers": 164,
     "trades7d": 24,
     "topTrades": [
      {
@@ -4677,9 +4677,9 @@
     "median": 229,
     "min": 100,
     "max": 420,
-    "buyers": 97,
-    "sellers": 391,
-    "trades7d": 51,
+    "buyers": 93,
+    "sellers": 393,
+    "trades7d": 50,
     "topTrades": [
      {
       "name": "Upgraded Titan Speakerman",
@@ -4883,9 +4883,9 @@
     "median": 155,
     "min": 75,
     "max": 325,
-    "buyers": 26,
-    "sellers": 233,
-    "trades7d": 21,
+    "buyers": 25,
+    "sellers": 235,
+    "trades7d": 20,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -5089,9 +5089,9 @@
     "median": 180,
     "min": 75,
     "max": 385,
-    "buyers": 24,
-    "sellers": 182,
-    "trades7d": 19,
+    "buyers": 25,
+    "sellers": 178,
+    "trades7d": 18,
     "topTrades": [
      {
       "name": "Upgraded Brute Prototype",
@@ -5272,8 +5272,8 @@
     "median": 181,
     "min": 98,
     "max": 355,
-    "buyers": 40,
-    "sellers": 219,
+    "buyers": 41,
+    "sellers": 221,
     "trades7d": 33,
     "topTrades": [
      {
@@ -5438,9 +5438,9 @@
     "median": 139,
     "min": 65,
     "max": 300,
-    "buyers": 60,
-    "sellers": 208,
-    "trades7d": 31,
+    "buyers": 58,
+    "sellers": 210,
+    "trades7d": 30,
     "topTrades": [
      {
       "name": "Upgraded Titan Speakerman",
@@ -5622,12 +5622,12 @@
    "levelsType": "damage",
    "about": "Upgraded Titan Speakerman is a Mythic unit in Cameraman Tower Defense. There are 72,984 in the game. It trades for about 115 gems, with offers usually between 50 and 210 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 113,
+    "median": 111,
     "min": 50,
     "max": 210,
-    "buyers": 60,
+    "buyers": 61,
     "sellers": 226,
-    "trades7d": 22,
+    "trades7d": 21,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -5762,7 +5762,7 @@
     "min": 35,
     "max": 105,
     "buyers": 15,
-    "sellers": 104,
+    "sellers": 98,
     "trades7d": 12,
     "topTrades": [
      {
@@ -6003,8 +6003,8 @@
     "median": 47,
     "min": 30,
     "max": 150,
-    "buyers": 20,
-    "sellers": 130,
+    "buyers": 22,
+    "sellers": 133,
     "trades7d": 7
    },
    "priceHistory": [
@@ -6088,7 +6088,7 @@
     "min": 15,
     "max": 75,
     "buyers": 15,
-    "sellers": 63,
+    "sellers": 60,
     "trades7d": 7,
     "topTrades": [
      {
@@ -6232,9 +6232,9 @@
     "median": 21,
     "min": 10,
     "max": 50,
-    "buyers": 46,
-    "sellers": 83,
-    "trades7d": 12,
+    "buyers": 44,
+    "sellers": 82,
+    "trades7d": 11,
     "topTrades": [
      {
       "name": "Pumpkin Farmer",
@@ -6407,7 +6407,7 @@
     "min": 6,
     "max": 35,
     "buyers": 12,
-    "sellers": 23,
+    "sellers": 24,
     "trades7d": 2
    },
    "priceHistory": [
@@ -6525,8 +6525,8 @@
     "median": 22,
     "min": 8,
     "max": 35,
-    "buyers": 40,
-    "sellers": 96,
+    "buyers": 39,
+    "sellers": 95,
     "trades7d": 11,
     "topTrades": [
      {
@@ -6668,7 +6668,7 @@
     "Stable"
    ],
    "rawStability": "Stable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/4524e5c7-118d-4d02-93f5-aa7f498c6856/d2a18a59c00e72c89d171e2951f4b760152283e58f62b22f9a113a0b529c88f4.webp?w=128",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/4524e5c7-118d-4d02-93f5-aa7f498c6856/d2a18a59c00e72c89d171e2951f4b760152283e58f62b22f9a113a0b529c88f4.webp?w=512",
    "valueSource": "vaulted"
   },
   {
@@ -6729,9 +6729,8 @@
     "median": 11,
     "min": 4,
     "max": 20,
-    "buyers": 7,
-    "sellers": 49,
-    "trades7d": 2,
+    "buyers": 8,
+    "sellers": 48,
     "topTrades": [
      {
       "name": "Camera Repair Drone",
@@ -6860,8 +6859,8 @@
     "median": 8,
     "min": 5,
     "max": 20,
-    "buyers": 3,
-    "sellers": 39
+    "buyers": 2,
+    "sellers": 38
    },
    "priceHistory": [
     {
@@ -6926,7 +6925,7 @@
     "min": 3,
     "max": 10,
     "buyers": 3,
-    "sellers": 24,
+    "sellers": 25,
     "trades7d": 2
    },
    "priceHistory": [
@@ -7086,7 +7085,7 @@
     "median": 3,
     "min": 2,
     "max": 7,
-    "buyers": 1,
+    "buyers": 0,
     "sellers": 20
    },
    "priceHistory": [
@@ -7195,7 +7194,7 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 9,
+    "buyers": 7,
     "sellers": 4,
     "topTrades": [
      {
@@ -7335,8 +7334,8 @@
     "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 1,
-    "sellers": 19
+    "buyers": 0,
+    "sellers": 20
    },
    "priceHistory": [
     {
@@ -7422,7 +7421,7 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 5,
+    "buyers": 4,
     "sellers": 15
    },
    "priceHistory": [
@@ -7513,7 +7512,7 @@
     "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 2,
+    "buyers": 1,
     "sellers": 27
    },
    "priceHistory": [
@@ -7650,8 +7649,8 @@
     "median": 3,
     "min": 1,
     "max": 5,
-    "buyers": 5,
-    "sellers": 25
+    "buyers": 4,
+    "sellers": 24
    },
    "priceHistory": [
     {
@@ -7753,7 +7752,7 @@
     "median": 1,
     "min": 1,
     "max": 2,
-    "buyers": 1,
+    "buyers": 0,
     "sellers": 19
    },
    "priceHistory": [
@@ -7856,7 +7855,7 @@
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/db3a0bd1-09cf-4663-a20b-b9a518f95ab9/7bc939af8c99bbfe2bd4c0d4e5e8dfaef8b527dbb4e8bf0929c45fc5c5fd401b.webp?w=128",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/db3a0bd1-09cf-4663-a20b-b9a518f95ab9/7bc939af8c99bbfe2bd4c0d4e5e8dfaef8b527dbb4e8bf0929c45fc5c5fd401b.webp?w=512",
    "valueSource": "game.guide"
   },
   {
@@ -7900,10 +7899,6 @@
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 48,
    "priceHistory": [
-    {
-     "date": "2026-10-30",
-     "value": 2
-    },
     {
      "date": "2026-10-31",
      "value": 2
@@ -8019,6 +8014,10 @@
     {
      "date": "2026-11-28",
      "value": 2
+    },
+    {
+     "date": "2026-11-29",
+     "value": 2
     }
    ],
    "name": "Popcorn Cameraman",
@@ -8031,7 +8030,7 @@
     "Unstable"
    ],
    "rawStability": "Unstable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/80695f2f-0350-4a35-9bd2-f69e5bd32346/8bf2550dc5531ed0a5f3ace06eb0b6bf032f0b99ec32dc2e0e598ead4e50f435.webp?w=128",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/80695f2f-0350-4a35-9bd2-f69e5bd32346/8bf2550dc5531ed0a5f3ace06eb0b6bf032f0b99ec32dc2e0e598ead4e50f435.webp?w=512",
    "valueSource": "game.guide"
   },
   {
@@ -8313,7 +8312,7 @@
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/ff4f4e70-1ce9-44f7-b3b7-a25091da0a63/f0b170d64d512cc1590d9c33a79436146cb83ea325e757dd3016ba86c7f62dfd.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/ff4f4e70-1ce9-44f7-b3b7-a25091da0a63/f0b170d64d512cc1590d9c33a79436146cb83ea325e757dd3016ba86c7f62dfd.webp?w=512"
   },
   {
    "tier": "D",
@@ -8383,7 +8382,7 @@
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/d1d7ac3e-b8ab-41d5-9130-a5fec3962e04/approved/6f33ad73-742a-4a4d-af76-eb38db06caa8/fc3fc89e002eb414f61b2395b058d89f40ee7e51a757b0eea1a59293ca3c9a19.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/d1d7ac3e-b8ab-41d5-9130-a5fec3962e04/approved/6f33ad73-742a-4a4d-af76-eb38db06caa8/fc3fc89e002eb414f61b2395b058d89f40ee7e51a757b0eea1a59293ca3c9a19.webp?w=512"
   },
   {
    "name": "DevSigned engineer",
@@ -8422,7 +8421,7 @@
     "Stable"
    ],
    "rawStability": "Stable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/0a5586d3-e305-49d8-8f36-b8399ba5f1e6/f4a62465d12ed8d388c0b0792f15efe72d38cd4b10640cc05e5c1dcc1900d0aa.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/0a5586d3-e305-49d8-8f36-b8399ba5f1e6/f4a62465d12ed8d388c0b0792f15efe72d38cd4b10640cc05e5c1dcc1900d0aa.webp?w=512"
   },
   {
    "name": "DevSigned Scientist",
@@ -8474,7 +8473,7 @@
     "Unstable"
    ],
    "rawStability": "Unstable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/05ac6abf-6456-4b65-82d8-2597ce0c3f65/f074e0d53349eb542389b02bc8c1cba43856ddde7668bb5ad4fdbbedc618c51d.webp?w=128"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/05ac6abf-6456-4b65-82d8-2597ce0c3f65/f074e0d53349eb542389b02bc8c1cba43856ddde7668bb5ad4fdbbedc618c51d.webp?w=512"
   },
   {
    "name": "DevSigned UTTV",
@@ -8761,9 +8760,9 @@
    "description": "Fully upgraded, Speakerman does 100 DPS. Placing it and buying all 2 upgrades costs 550 cash.",
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,078,946 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 53,
-    "sellers": 31,
-    "trades7d": 7,
+    "buyers": 50,
+    "sellers": 30,
+    "trades7d": 5,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -9128,15 +9127,11 @@
     "min": 1,
     "max": 5,
     "buyers": 0,
-    "sellers": 23
+    "sellers": 22
    },
    "dropChance": 90,
    "added": "Update 3 (Oct 10, 2026)",
    "priceHistory": [
-    {
-     "date": "2026-10-30",
-     "value": 3
-    },
     {
      "date": "2026-10-31",
      "value": 3
@@ -9252,6 +9247,10 @@
     {
      "date": "2026-11-28",
      "value": 3
+    },
+    {
+     "date": "2026-11-29",
+     "value": 3
     }
    ],
    "rarityRank": 41,
@@ -9320,6 +9319,14 @@
    "dropChance": 60,
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 55,
+   "market": {
+    "topTrades": [
+     {
+      "name": "Titan Cinemaman",
+      "count": 2
+     }
+    ]
+   },
    "name": "Clown Speakerman",
    "category": "Uncommon",
    "kind": "unit",
