@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:10:39.709Z",
+ "updated": "2026-12-04T22:17:16.733Z",
  "version": 11,
  "sources": {
   "values": 87,
@@ -99,7 +99,7 @@
     "min": 12000,
     "max": 45000,
     "buyers": 4,
-    "sellers": 52
+    "sellers": 58
    },
    "dropChance": 0.02,
    "added": "Update 7 (Nov 22, 2026)",
@@ -206,7 +206,7 @@
     "min": 8800,
     "max": 42000,
     "buyers": 4,
-    "sellers": 68
+    "sellers": 72
    },
    "priceHistory": [
     {
@@ -295,13 +295,13 @@
    "howToGet": "Exclusive Party Crate",
    "description": "Alliance Cake doesn't attack. At max level it gives units within 20 studs +15% damage, -15% cooldown and +10% range. Placing it and buying all 4 upgrades costs 7,500 cash, and you can have 1 on the map.",
    "levelsType": "support",
-   "about": "Alliance Cake is an Exclusive unit in Cameraman Tower Defense. There are only 5,076 in the game, the 7th rarest of 66 units. It trades for about 24K gems, with offers usually between 12K and 50K gems. Demand is high and the price is overpaid.",
+   "about": "Alliance Cake is an Exclusive unit in Cameraman Tower Defense. There are only 5,076 in the game, the 7th rarest of 66 units. It trades for about 26.5K gems, with offers usually between 12K and 50K gems. Demand is high.",
    "market": {
-    "median": 24000,
+    "median": 26500,
     "min": 12000,
     "max": 50000,
     "buyers": 4,
-    "sellers": 48,
+    "sellers": 52,
     "topTrades": [
      {
       "name": "TV Spider",
@@ -372,18 +372,22 @@
     {
      "date": "2026-12-02",
      "value": 24000
+    },
+    {
+     "date": "2026-12-04",
+     "value": 26500
     }
    ],
    "name": "Alliance Cake",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 21000,
-   "demand": 7,
-   "stability": "Overpaid",
+   "value": 22000,
+   "demand": 8,
+   "stability": "Stable",
    "flags": [
-    "Overpaid"
+    "Stable"
    ],
-   "rawStability": "Overpaid",
+   "rawStability": "",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/a2afd555-6b9c-4d19-8f5e-083f991b3642/f8f39a1d78285bf07f1c8be141a840523a68c1c4ac4b87af7a776cf28b6f70e4.webp?w=128",
    "valueSource": "vaulted"
   },
@@ -458,7 +462,7 @@
     "median": 21100,
     "min": 7300,
     "max": 35000,
-    "sellers": 12,
+    "sellers": 11,
     "trades7d": 3,
     "topTrades": [
      {
@@ -642,21 +646,22 @@
    "howToGet": "Exclusive Spider Crate",
    "description": "Fully upgraded, TV Spider does 10,000 DPS. Placing it and buying all 6 upgrades costs 40,000 cash, and you can have 4 on the map. At max level it moves around the map and returns to its spot.",
    "levelsType": "damage",
-   "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 9,968 in the game. It trades for about 15K gems, with offers usually between 6.3K and 30K gems. Demand is medium and the price is unstable.",
+   "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 9,968 in the game. It trades for about 15K gems, with offers usually between 6.3K and 30K gems. Demand is high and the price is unstable.",
    "market": {
-    "median": 16600,
+    "median": 16100,
     "min": 6300,
     "max": 30000,
-    "sellers": 98,
+    "buyers": 4,
+    "sellers": 99,
     "trades7d": 7,
     "topTrades": [
      {
       "name": "Engineer Cameraman",
-      "count": 9
+      "count": 8
      },
      {
       "name": "Chaos Cameraman",
-      "count": 6
+      "count": 5
      },
      {
       "name": "Hacked Cameraman",
@@ -780,14 +785,120 @@
    "name": "Spider Tv",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 14500,
-   "demand": 6,
+   "value": 14000,
+   "demand": 7,
    "stability": "Unstable",
    "flags": [
     "Unstable"
    ],
    "rawStability": "Unstable",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/dfc3e861-26f0-4f4e-95e3-9c02810eca9f/dc1fc361cab75cb1a206716ee0b30560b0dca0a8a8846f30f0842c90aaf8c95f.webp?w=128",
+   "valueSource": "vaulted"
+  },
+  {
+   "tier": "S",
+   "maxDps": 22500,
+   "dpsPer1k": 360,
+   "cashToMax": 62500,
+   "maxOnMap": 4,
+   "exist": 359,
+   "role": "Damage",
+   "levels": [
+    {
+     "level": "Place",
+     "cost": 1500,
+     "damage": 400,
+     "cooldown": 1,
+     "range": 14,
+     "dps": 400
+    },
+    {
+     "level": "Lv 2",
+     "cost": 3500,
+     "damage": 1000,
+     "cooldown": 1,
+     "range": 17,
+     "dps": 1000
+    },
+    {
+     "level": "Lv 3",
+     "cost": 5000,
+     "damage": 1000,
+     "cooldown": 0.6,
+     "range": 20,
+     "dps": 1666.6
+    },
+    {
+     "level": "Lv 4",
+     "cost": 7500,
+     "damage": 2000,
+     "cooldown": 0.5,
+     "range": 23,
+     "dps": 4000
+    },
+    {
+     "level": "Lv 5",
+     "cost": 15000,
+     "damage": 2500,
+     "cooldown": 0.5,
+     "range": 26,
+     "dps": 9500,
+     "extra": "+ Second attack: 900 damage every 0.2s, range 33"
+    },
+    {
+     "level": "Lv 6",
+     "cost": 30000,
+     "damage": 5000,
+     "cooldown": 0.5,
+     "range": 40,
+     "dps": 22500,
+     "extra": "+ Second attack: 2,500 damage every 0.2s, range 40"
+    }
+   ],
+   "levelsType": "damage",
+   "maxRange": 40,
+   "howToGet": "Injured Titan Crate",
+   "description": "Fully upgraded, Astro Upgraded Titan Cameraman does 22,500 DPS. Placing it and buying all 5 upgrades costs 62,500 cash, and you can have 4 on the map.",
+   "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 359 in the game, the 2nd rarest of 66 units. It trades for about 7.8K gems, with offers usually between 4K and 12K gems. Demand is high.",
+   "market": {
+    "median": 7800,
+    "min": 4000,
+    "max": 12000,
+    "buyers": 4,
+    "sellers": 126
+   },
+   "rarityRank": 2,
+   "dropChance": 3,
+   "added": "Update 8 (Nov 30, 2026)",
+   "priceHistory": [
+    {
+     "date": "2026-12-01",
+     "value": 2
+    },
+    {
+     "date": "2026-12-02",
+     "value": 7750
+    },
+    {
+     "date": "2026-12-03",
+     "value": 7550
+    },
+    {
+     "date": "2026-12-04",
+     "value": 7800
+    }
+   ],
+   "name": "Astro Upgraded Titan Cameraman",
+   "category": "Exclusive",
+   "kind": "unit",
+   "value": 8000,
+   "demand": 7.5,
+   "stability": "Stable",
+   "flags": [
+    "Stable"
+   ],
+   "rawStability": "",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/3c2a718f-cc5b-4d6e-8eb2-5ddc5f3c767f/900462020e2cd93a669bd29020ba9b47d584ea0e75ad423e82fc9fb3e2b7c02a.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -1018,120 +1129,15 @@
    "name": "Engineer Cameraman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 8400,
-   "demand": 7.5,
-   "stability": "Unstable",
-   "flags": [
-    "Unstable"
-   ],
-   "rawStability": "Unstable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/fa368e6b-d486-4bc5-ae88-1ef24efbef91/c6372f4491646037927e023b47c027f74f6940a07bf2a48f9d536c3ce813bd2d.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
-   "tier": "S",
-   "maxDps": 22500,
-   "dpsPer1k": 360,
-   "cashToMax": 62500,
-   "maxOnMap": 4,
-   "exist": 359,
-   "role": "Damage",
-   "levels": [
-    {
-     "level": "Place",
-     "cost": 1500,
-     "damage": 400,
-     "cooldown": 1,
-     "range": 14,
-     "dps": 400
-    },
-    {
-     "level": "Lv 2",
-     "cost": 3500,
-     "damage": 1000,
-     "cooldown": 1,
-     "range": 17,
-     "dps": 1000
-    },
-    {
-     "level": "Lv 3",
-     "cost": 5000,
-     "damage": 1000,
-     "cooldown": 0.6,
-     "range": 20,
-     "dps": 1666.6
-    },
-    {
-     "level": "Lv 4",
-     "cost": 7500,
-     "damage": 2000,
-     "cooldown": 0.5,
-     "range": 23,
-     "dps": 4000
-    },
-    {
-     "level": "Lv 5",
-     "cost": 15000,
-     "damage": 2500,
-     "cooldown": 0.5,
-     "range": 26,
-     "dps": 9500,
-     "extra": "+ Second attack: 900 damage every 0.2s, range 33"
-    },
-    {
-     "level": "Lv 6",
-     "cost": 30000,
-     "damage": 5000,
-     "cooldown": 0.5,
-     "range": 40,
-     "dps": 22500,
-     "extra": "+ Second attack: 2,500 damage every 0.2s, range 40"
-    }
-   ],
-   "levelsType": "damage",
-   "maxRange": 40,
-   "howToGet": "Injured Titan Crate",
-   "description": "Fully upgraded, Astro Upgraded Titan Cameraman does 22,500 DPS. Placing it and buying all 5 upgrades costs 62,500 cash, and you can have 4 on the map.",
-   "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 359 in the game, the 2nd rarest of 66 units. It trades for about 7.7K gems, with offers usually between 4K and 12K gems. Demand is high.",
-   "market": {
-    "median": 7700,
-    "min": 4000,
-    "max": 12000,
-    "buyers": 4,
-    "sellers": 118
-   },
-   "rarityRank": 2,
-   "dropChance": 3,
-   "added": "Update 8 (Nov 30, 2026)",
-   "priceHistory": [
-    {
-     "date": "2026-12-01",
-     "value": 2
-    },
-    {
-     "date": "2026-12-02",
-     "value": 7750
-    },
-    {
-     "date": "2026-12-03",
-     "value": 7550
-    },
-    {
-     "date": "2026-12-04",
-     "value": 7700
-    }
-   ],
-   "name": "Astro Upgraded Titan Cameraman",
-   "category": "Exclusive",
-   "kind": "unit",
    "value": 8000,
-   "demand": 7.5,
-   "stability": "Stable",
+   "demand": 7,
+   "stability": "Underpaid",
    "flags": [
-    "Stable"
+    "Unstable",
+    "Underpaid"
    ],
-   "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/3c2a718f-cc5b-4d6e-8eb2-5ddc5f3c767f/900462020e2cd93a669bd29020ba9b47d584ea0e75ad423e82fc9fb3e2b7c02a.webp?w=128",
+   "rawStability": "Unstable | underpaid",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/fa368e6b-d486-4bc5-ae88-1ef24efbef91/c6372f4491646037927e023b47c027f74f6940a07bf2a48f9d536c3ce813bd2d.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -1197,13 +1203,13 @@
    "howToGet": "Exclusive Halloween Crate",
    "description": "Fully upgraded, Chaos Cameraman does 20,000 DPS. Placing it and buying all 5 upgrades costs 31,000 cash, and you can have 5 on the map.",
    "levelsType": "damage",
-   "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,719 in the game. It trades for about 7.0K gems, with offers usually between 3.3K and 16K gems. Demand is medium and the price is stable.",
+   "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,719 in the game. It trades for about 7.0K gems, with offers usually between 3.3K and 16K gems. Demand is medium.",
    "market": {
     "median": 7000,
     "min": 3300,
     "max": 16000,
     "buyers": 4,
-    "sellers": 123,
+    "sellers": 125,
     "trades7d": 15,
     "topTrades": [
      {
@@ -1360,13 +1366,13 @@
    "name": "Chaos cameraman",
    "category": "Mythic",
    "kind": "unit",
-   "value": 7200,
+   "value": 7000,
    "demand": 6,
-   "stability": "Stable",
+   "stability": "Underpaid",
    "flags": [
-    "Stable"
+    "Underpaid"
    ],
-   "rawStability": "Stable",
+   "rawStability": "underpaid",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/5bf034d1-07cf-46de-b926-3107cb63e6b0/aab137395fe7e26225c883a02beaf7a89ffc035e48840ef4d5e0b6075e202c9f.webp?w=128",
    "valueSource": "vaulted"
   },
@@ -1428,10 +1434,10 @@
    "levelsType": "damage",
    "about": "Executioner TV Man is an Exclusive unit in Cameraman Tower Defense. There are only 8,062 in the game, the 10th rarest of 66 units. It trades for about 3.3K gems, with offers usually between 1.7K and 8K gems. Demand is high and the price is overpaid.",
    "market": {
-    "median": 2900,
+    "median": 3000,
     "min": 1700,
     "max": 8000,
-    "sellers": 120,
+    "sellers": 117,
     "trades7d": 10,
     "topTrades": [
      {
@@ -1636,13 +1642,13 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Upgraded Titan TV Man does 22,500 DPS counting its TV and Core attacks. Placing it and buying all 5 upgrades costs 55,000 cash, and you can have 3 on the map.",
    "levelsType": "damage",
-   "about": "Upgraded Titan TV Man is a Godly unit in Cameraman Tower Defense. There are 55,073 in the game. It trades for about 4.2K gems, with offers usually between 2.5K and 6.6K gems. Demand is medium and the price is stable.",
+   "about": "Upgraded Titan TV Man is a Godly unit in Cameraman Tower Defense. There are 55,073 in the game. It trades for about 4.2K gems, with offers usually between 2.5K and 6.6K gems. Demand is high and the price is unstable.",
    "market": {
-    "median": 3800,
+    "median": 3900,
     "min": 2500,
     "max": 6600,
-    "sellers": 208,
-    "trades7d": 37,
+    "sellers": 201,
+    "trades7d": 39,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1745,13 +1751,13 @@
    "name": "Upgraded Titan TV Man",
    "category": "Godly",
    "kind": "unit",
-   "value": 3500,
-   "demand": 6,
-   "stability": "Stable",
+   "value": 3300,
+   "demand": 7,
+   "stability": "Unstable",
    "flags": [
-    "Stable"
+    "Unstable"
    ],
-   "rawStability": "Stable",
+   "rawStability": "unstable",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/00c83051-0126-4686-8c95-8fd920e72aa1/831c54894de2abcd0ac4aa7f6b1013dd5621fe37f5956810abeafe064fd73370.webp?w=128",
    "valueSource": "vaulted"
   },
@@ -1838,12 +1844,12 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Upgraded Titan Cameraman does 20,000 DPS counting its Hammer, Miniguns and Gun attacks. Placing it and buying all 5 upgrades costs 45,000 cash, and you can have 3 on the map. At max level it hits everything in a 100° cone.",
    "levelsType": "damage",
-   "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 18,860 in the game. It trades for about 2.9K gems, with offers usually between 2K and 6K gems. Demand is medium and the price is stable.",
+   "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 18,860 in the game. It trades for about 3.0K gems, with offers usually between 2K and 6K gems. Demand is medium and the price is stable.",
    "market": {
     "median": 2900,
     "min": 2000,
     "max": 6000,
-    "sellers": 192,
+    "sellers": 198,
     "trades7d": 38,
     "topTrades": [
      {
@@ -1856,7 +1862,7 @@
      },
      {
       "name": "Upgraded Brute Prototype",
-      "count": 10
+      "count": 9
      },
      {
       "name": "TV Woman",
@@ -1974,232 +1980,23 @@
     {
      "date": "2026-12-03",
      "value": 2850
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2950
     }
    ],
    "name": "upgraded Titan Cameraman",
    "category": "Godly",
    "kind": "unit",
    "value": 2400,
-   "demand": 5,
+   "demand": 6,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "Stable",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/f2fae317-ff29-4a0c-928f-794f691ae48d/4502e52d1094eee24dde0583a4f4d6bb41b277dc9d095f1040ccaf81a76f39b0.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
-   "description": "Premium Pass is a gamepass in Cameraman Tower Defense. It trades for about 1.9K gems, with offers usually between 925 and 3.4K gems. Demand is low and the price is unstable.",
-   "about": "Premium Pass is a gamepass in Cameraman Tower Defense. It trades for about 1.9K gems, with offers usually between 925 and 3.4K gems. Demand is low and the price is unstable.",
-   "market": {
-    "median": 2200,
-    "min": 925,
-    "max": 3400,
-    "buyers": 4,
-    "sellers": 3,
-    "trades7d": 2,
-    "topTrades": [
-     {
-      "name": "Hacked Cameraman",
-      "count": 2
-     }
-    ]
-   },
-   "priceHistory": [
-    {
-     "date": "2026-10-25",
-     "value": 2600
-    },
-    {
-     "date": "2026-10-27",
-     "value": 2500
-    },
-    {
-     "date": "2026-10-28",
-     "value": 2400
-    },
-    {
-     "date": "2026-10-29",
-     "value": 2150
-    },
-    {
-     "date": "2026-10-30",
-     "value": 2050
-    },
-    {
-     "date": "2026-10-31",
-     "value": 2000
-    },
-    {
-     "date": "2026-11-01",
-     "value": 1900
-    },
-    {
-     "date": "2026-11-02",
-     "value": 2000
-    },
-    {
-     "date": "2026-11-03",
-     "value": 1650
-    },
-    {
-     "date": "2026-11-05",
-     "value": 1550
-    },
-    {
-     "date": "2026-11-06",
-     "value": 1600
-    },
-    {
-     "date": "2026-11-07",
-     "value": 1550
-    },
-    {
-     "date": "2026-11-08",
-     "value": 1650
-    },
-    {
-     "date": "2026-11-14",
-     "value": 1750
-    },
-    {
-     "date": "2026-11-15",
-     "value": 1750
-    },
-    {
-     "date": "2026-11-16",
-     "value": 1850
-    },
-    {
-     "date": "2026-11-20",
-     "value": 2050
-    },
-    {
-     "date": "2026-11-25",
-     "value": 1950
-    },
-    {
-     "date": "2026-11-26",
-     "value": 1850
-    }
-   ],
-   "name": "Premium Pass",
-   "category": "Gamepasses",
-   "kind": "boost",
-   "value": 2000,
-   "demand": 2,
-   "stability": "Unstable",
-   "flags": [
-    "Unstable"
-   ],
-   "rawStability": "Fluctuating",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/268f7160-9d16-43a6-a87a-620d11651443/0dfedd52ec00c343861f78ac658297ce13fc5fcfcc8939d8530aa358130a2887.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
-   "description": "Double Candy is a gamepass in Cameraman Tower Defense. It trades for about 1.6K gems, with offers usually between 800 and 3K gems. Demand is low and the price is dropping.",
-   "about": "Double Candy is a gamepass in Cameraman Tower Defense. It trades for about 1.6K gems, with offers usually between 800 and 3K gems. Demand is low and the price is dropping.",
-   "market": {
-    "median": 1600,
-    "min": 800,
-    "max": 3000,
-    "buyers": 4,
-    "sellers": 2
-   },
-   "priceHistory": [
-    {
-     "date": "2026-10-25",
-     "value": 1200
-    },
-    {
-     "date": "2026-10-28",
-     "value": 1100
-    },
-    {
-     "date": "2026-10-29",
-     "value": 1050
-    },
-    {
-     "date": "2026-10-30",
-     "value": 950
-    },
-    {
-     "date": "2026-10-31",
-     "value": 1050
-    },
-    {
-     "date": "2026-11-01",
-     "value": 980
-    },
-    {
-     "date": "2026-11-03",
-     "value": 910
-    },
-    {
-     "date": "2026-11-04",
-     "value": 940
-    },
-    {
-     "date": "2026-11-05",
-     "value": 935
-    },
-    {
-     "date": "2026-11-06",
-     "value": 940
-    },
-    {
-     "date": "2026-11-07",
-     "value": 975
-    },
-    {
-     "date": "2026-11-08",
-     "value": 1050
-    },
-    {
-     "date": "2026-11-09",
-     "value": 1100
-    },
-    {
-     "date": "2026-11-10",
-     "value": 1150
-    },
-    {
-     "date": "2026-11-12",
-     "value": 1350
-    },
-    {
-     "date": "2026-11-14",
-     "value": 1450
-    },
-    {
-     "date": "2026-11-15",
-     "value": 1550
-    },
-    {
-     "date": "2026-11-17",
-     "value": 1700
-    },
-    {
-     "date": "2026-11-26",
-     "value": 1700
-    },
-    {
-     "date": "2026-11-29",
-     "value": 1550
-    }
-   ],
-   "name": "x2 candy",
-   "category": "Gamepasses",
-   "kind": "boost",
-   "value": 2000,
-   "demand": 2,
-   "stability": "Dropping",
-   "flags": [
-    "Dropping"
-   ],
-   "rawStability": "Dropping",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/9db42594-c790-4f18-9b91-b78279f88517/b5a799674568a354c66c98d650e82bf087002a023bc2c27c3bc15e6ffbda256b.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -2261,11 +2058,14 @@
    "description": "Fully upgraded, Pumpkin Large Speakerman does 17,000 DPS. Placing it and buying all 4 upgrades costs 55,000 cash, and you can have 4 on the map.",
    "about": "Pumpkin Large Speakerman is a Mythic unit in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Update 7 (Nov 22, 2026)",
+   "market": {
+    "sellers": 3
+   },
    "name": "Pumkin Large Speakerman",
    "category": "Mythic",
    "kind": "unit",
-   "value": 1800,
-   "demand": 4,
+   "value": 1700,
+   "demand": 2,
    "stability": "Underpaid",
    "flags": [
     "Underpaid"
@@ -2282,16 +2082,12 @@
     "min": 800,
     "max": 3500,
     "buyers": 4,
-    "sellers": 97,
-    "trades7d": 9,
+    "sellers": 96,
+    "trades7d": 8,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
       "count": 6
-     },
-     {
-      "name": "Double Coins",
-      "count": 2
      },
      {
       "name": "Titan Cinemaman",
@@ -2398,10 +2194,10 @@
    "description": "Double Coins is a gamepass in Cameraman Tower Defense. It trades for about 1.8K gems, with offers usually between 760 and 3.5K gems. Demand is medium and the price is stable.",
    "about": "Double Coins is a gamepass in Cameraman Tower Defense. It trades for about 1.8K gems, with offers usually between 760 and 3.5K gems. Demand is medium and the price is stable.",
    "market": {
-    "median": 1700,
+    "median": 1800,
     "min": 760,
     "max": 3500,
-    "sellers": 128,
+    "sellers": 124,
     "trades7d": 12,
     "topTrades": [
      {
@@ -2530,40 +2326,6 @@
    "valueSource": "vaulted"
   },
   {
-   "description": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It trades for about 2.1K gems, with offers usually between 1.3K and 3.5K gems. Demand is medium and the price is stable.",
-   "about": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It trades for about 2.1K gems, with offers usually between 1.3K and 3.5K gems. Demand is medium and the price is stable.",
-   "market": {
-    "median": 2100,
-    "min": 1300,
-    "max": 3500,
-    "buyers": 4,
-    "sellers": 5,
-    "trades7d": 2
-   },
-   "priceHistory": [
-    {
-     "date": "2026-12-01",
-     "value": 2150
-    },
-    {
-     "date": "2026-12-02",
-     "value": 2150
-    }
-   ],
-   "name": "2x Turkey Leg",
-   "category": "Gamepasses",
-   "kind": "boost",
-   "value": 1650,
-   "demand": 6,
-   "stability": "Stable",
-   "flags": [
-    "Stable"
-   ],
-   "rawStability": "Stable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/54b4bd21-1630-47d6-8fde-2172b5adcb24/f489caa99bd66cc4f87ae7c8282f2fd2a7c7fb0d2587cfabb7183a32f280e476.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
    "role": "Damage",
    "cashToMax": 7900,
    "maxOnMap": 4,
@@ -2624,33 +2386,33 @@
    "maxRange": 25,
    "description": "Fully upgraded, Hacked Cameraman does 5,000 DPS. Placing it and buying all 5 upgrades costs 7,900 cash, and you can have 4 on the map.",
    "levelsType": "damage",
-   "about": "Hacked Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 118,693 in the game. It trades for about 1.8K gems, with offers usually between 800 and 3K gems. Demand is medium and the price is stable.",
+   "about": "Hacked Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 118,693 in the game. It trades for about 1.8K gems, with offers usually between 800 and 3K gems. Demand is medium.",
    "market": {
-    "median": 1700,
+    "median": 1800,
     "min": 800,
     "max": 3000,
-    "sellers": 312,
+    "sellers": 311,
     "trades7d": 50,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
-      "count": 17
+      "count": 18
      },
      {
       "name": "Glitch Cameraman",
-      "count": 14
+      "count": 15
+     },
+     {
+      "name": "Camera Attack Helicopter",
+      "count": 12
      },
      {
       "name": "Large Laser Cameraman",
       "count": 12
      },
      {
-      "name": "Camera Attack Helicopter",
+      "name": "Upgraded Videotapper Prototype",
       "count": 11
-     },
-     {
-      "name": "Large Scientist Cameraman",
-      "count": 10
      }
     ]
    },
@@ -2703,12 +2465,51 @@
    "kind": "unit",
    "value": 1600,
    "demand": 6,
-   "stability": "Stable",
+   "stability": "Underpaid",
    "flags": [
-    "Stable"
+    "Underpaid"
    ],
-   "rawStability": "Stable",
+   "rawStability": "underpaid",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/76fc6e57-a321-4a16-9839-226ac4c21d50/b54285fdc15e3534901037bd6ee58643913bfc9f216551e48e821660d76b0387.webp?w=128",
+   "valueSource": "vaulted"
+  },
+  {
+   "description": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It trades for about 2.0K gems, with offers usually between 1.3K and 3.5K gems. Demand is medium.",
+   "about": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It trades for about 2.0K gems, with offers usually between 1.3K and 3.5K gems. Demand is medium.",
+   "market": {
+    "median": 2000,
+    "min": 1300,
+    "max": 3500,
+    "buyers": 4,
+    "sellers": 6,
+    "trades7d": 3
+   },
+   "priceHistory": [
+    {
+     "date": "2026-12-01",
+     "value": 2150
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2150
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2050
+    }
+   ],
+   "name": "2x Turkey Leg",
+   "category": "Gamepasses",
+   "kind": "boost",
+   "value": 1500,
+   "demand": 4,
+   "stability": "Unwanted",
+   "flags": [
+    "Unwanted",
+    "Underpaid"
+   ],
+   "rawStability": "underpaid | unwanted",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/54b4bd21-1630-47d6-8fde-2172b5adcb24/f489caa99bd66cc4f87ae7c8282f2fd2a7c7fb0d2587cfabb7183a32f280e476.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -2792,13 +2593,13 @@
    "maxRange": 25,
    "howToGet": "Exclusive Turkey Crate",
    "description": "Fully upgraded, Scarecrow Tv Man does 3,500 DPS. Placing it and buying all 5 upgrades costs 20,100 cash, and you can have 10 on the map. At max level it hits everything in a 360° cone.",
-   "about": "Scarecrow Tv Man is a Mythic unit in Cameraman Tower Defense. There are only 6,772 in the game, the 9th rarest of 66 units. It trades for about 1.4K gems, with offers usually between 900 and 2.8K gems. Demand is low.",
+   "about": "Scarecrow Tv Man is a Mythic unit in Cameraman Tower Defense. There are only 6,772 in the game, the 9th rarest of 66 units. It trades for about 1.4K gems, with offers usually between 750 and 2.8K gems. Demand is low.",
    "market": {
     "median": 1400,
-    "min": 900,
+    "min": 750,
     "max": 2800,
     "buyers": 4,
-    "sellers": 25
+    "sellers": 28
    },
    "dropChance": 0.2,
    "added": "Update 7 (Nov 22, 2026)",
@@ -2813,7 +2614,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 1400
+     "value": 1350
     }
    ],
    "name": "Scarecrow Tv Man",
@@ -2885,11 +2686,11 @@
    "levelsType": "damage",
    "about": "Reinforced Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 5,350 in the game, the 8th rarest of 66 units. It trades for about 1.1K gems, with offers usually between 600 and 2.3K gems. Demand is low and the price is stable.",
    "market": {
-    "median": 1100,
+    "median": 1200,
     "min": 600,
     "max": 2300,
     "buyers": 4,
-    "sellers": 92,
+    "sellers": 93,
     "trades7d": 8,
     "topTrades": [
      {
@@ -3011,8 +2812,8 @@
     "min": 500,
     "max": 2400,
     "buyers": 4,
-    "sellers": 64,
-    "trades7d": 6,
+    "sellers": 62,
+    "trades7d": 7,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -3020,6 +2821,10 @@
      },
      {
       "name": "Large Scientist Cameraman",
+      "count": 2
+     },
+     {
+      "name": "Camera Attack Helicopter",
       "count": 2
      },
      {
@@ -3075,15 +2880,15 @@
    "valueSource": "vaulted"
   },
   {
-   "description": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 855 gems, with offers usually between 345 and 1.5K gems. Demand is medium.",
-   "about": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 855 gems, with offers usually between 345 and 1.5K gems. Demand is medium.",
+   "description": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 835 gems, with offers usually between 250 and 1.5K gems. Demand is low.",
+   "about": "X2 Speed is a gamepass in Cameraman Tower Defense. It trades for about 835 gems, with offers usually between 250 and 1.5K gems. Demand is low.",
    "market": {
-    "median": 819,
-    "min": 345,
+    "median": 802,
+    "min": 250,
     "max": 1500,
     "buyers": 999,
-    "sellers": 67,
-    "trades7d": 11,
+    "sellers": 70,
+    "trades7d": 10,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3246,117 +3051,21 @@
     },
     {
      "date": "2026-12-04",
-     "value": 855
+     "value": 835
     }
    ],
    "name": "2X speed",
    "category": "Gamepasses",
    "kind": "boost",
-   "value": 675,
-   "demand": 4,
-   "stability": "Underpaid",
+   "value": 625,
+   "demand": 3.5,
+   "stability": "Unwanted",
    "flags": [
+    "Unwanted",
     "Underpaid"
    ],
-   "rawStability": "Underpaid",
+   "rawStability": "Underpaid | unwanted",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/d1d7ac3e-b8ab-41d5-9130-a5fec3962e04/approved/cabe34f0-9054-42b5-95d3-88865dca83fd/8941af3600b237a7c882c5c46363d34d60ef9eb9ed09ea7e912c191704cfb08c.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
-   "tier": "A",
-   "maxDps": 9000,
-   "dpsPer1k": 291,
-   "cashToMax": 30900,
-   "maxOnMap": 3,
-   "exist": 1761,
-   "role": "Damage",
-   "levels": [
-    {
-     "level": "Place",
-     "cost": 900,
-     "damage": 300,
-     "cooldown": 1,
-     "range": 14,
-     "dps": 300
-    },
-    {
-     "level": "Lv 2",
-     "cost": 4000,
-     "damage": 1000,
-     "cooldown": 1,
-     "range": 16,
-     "dps": 1000
-    },
-    {
-     "level": "Lv 3",
-     "cost": 6000,
-     "damage": 1000,
-     "cooldown": 0.5,
-     "range": 18,
-     "dps": 2000
-    },
-    {
-     "level": "Lv 4",
-     "cost": 8000,
-     "damage": 1500,
-     "cooldown": 0.5,
-     "range": 20,
-     "dps": 3000
-    },
-    {
-     "level": "Lv 5",
-     "cost": 12000,
-     "damage": 2000,
-     "cooldown": 0.5,
-     "range": 30,
-     "dps": 9000,
-     "extra": "+ Second attack: 1,000 damage every 0.2s, range 30"
-    }
-   ],
-   "levelsType": "damage",
-   "maxRange": 30,
-   "howToGet": "Injured Titan Crate",
-   "description": "Fully upgraded, Toxic Upgraded Titan Cameraman does 9,000 DPS. Placing it and buying all 4 upgrades costs 30,900 cash, and you can have 3 on the map.",
-   "about": "Toxic Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 1,761 in the game, the 4th rarest of 66 units. It trades for about 730 gems, with offers usually between 500 and 1.5K gems. Demand is medium and the price is unstable.",
-   "rarityRank": 4,
-   "dropChance": 15,
-   "added": "Update 8 (Nov 30, 2026)",
-   "market": {
-    "median": 730,
-    "min": 500,
-    "max": 1500,
-    "buyers": 968,
-    "sellers": 105
-   },
-   "priceHistory": [
-    {
-     "date": "2026-12-01",
-     "value": 2
-    },
-    {
-     "date": "2026-12-02",
-     "value": 880
-    },
-    {
-     "date": "2026-12-03",
-     "value": 820
-    },
-    {
-     "date": "2026-12-04",
-     "value": 730
-    }
-   ],
-   "name": "Toxic Upgraded Titan Cameraman",
-   "category": "Exclusive",
-   "kind": "unit",
-   "value": 600,
-   "demand": 6,
-   "stability": "Unstable",
-   "flags": [
-    "Unstable"
-   ],
-   "rawStability": "Unstable",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/c15da3de-96f4-4927-b26d-7ac04e4b0d07/bb5766e313397dbd5f45276e772dd0e3eaf08435721e98b355dcc2a8fc3feba2.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -3413,13 +3122,13 @@
    "maxRange": 24,
    "description": "Fully upgraded, Reinforced Titan Speakerman does 7,500 DPS. Placing it and buying all 4 upgrades costs 29,000 cash, and you can have 5 on the map.",
    "levelsType": "damage",
-   "about": "Reinforced Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 9,322 in the game. It trades for about 630 gems, with offers usually between 300 and 1.3K gems. Demand is low.",
+   "about": "Reinforced Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 9,322 in the game. It trades for about 610 gems, with offers usually between 300 and 1.2K gems. Demand is low.",
    "market": {
-    "median": 536,
+    "median": 512,
     "min": 300,
-    "max": 1300,
+    "max": 1200,
     "buyers": 4,
-    "sellers": 65,
+    "sellers": 66,
     "trades7d": 10,
     "topTrades": [
      {
@@ -3533,7 +3242,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 630
+     "value": 610
     }
    ],
    "name": "Reinforced Titan Speakerman",
@@ -3550,14 +3259,14 @@
    "valueSource": "vaulted"
   },
   {
-   "description": "Scientist Crate is a crate in Cameraman Tower Defense. It trades for about 495 gems, with offers usually between 200 and 1K gems. Demand is high and the price is stable.",
-   "about": "Scientist Crate is a crate in Cameraman Tower Defense. It trades for about 495 gems, with offers usually between 200 and 1K gems. Demand is high and the price is stable.",
+   "description": "Scientist Crate is a crate in Cameraman Tower Defense. It trades for about 490 gems, with offers usually between 200 and 1K gems. Demand is high and the price is stable.",
+   "about": "Scientist Crate is a crate in Cameraman Tower Defense. It trades for about 490 gems, with offers usually between 200 and 1K gems. Demand is high and the price is stable.",
    "market": {
-    "median": 495,
+    "median": 490,
     "min": 200,
     "max": 1000,
     "buyers": 535,
-    "sellers": 19
+    "sellers": 18
    },
    "priceHistory": [
     {
@@ -3674,7 +3383,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 495
+     "value": 490
     }
    ],
    "name": "Scientist Crate",
@@ -3688,6 +3397,103 @@
    ],
    "rawStability": "Stable",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/032927c0-a2bc-4ff1-b41c-0b9ac7c18126/c08f09d46db397c0a2cd7ab3c4407153177e8dc7743f7dd938d874660504515b.webp?w=128",
+   "valueSource": "vaulted"
+  },
+  {
+   "tier": "A",
+   "maxDps": 9000,
+   "dpsPer1k": 291,
+   "cashToMax": 30900,
+   "maxOnMap": 3,
+   "exist": 1761,
+   "role": "Damage",
+   "levels": [
+    {
+     "level": "Place",
+     "cost": 900,
+     "damage": 300,
+     "cooldown": 1,
+     "range": 14,
+     "dps": 300
+    },
+    {
+     "level": "Lv 2",
+     "cost": 4000,
+     "damage": 1000,
+     "cooldown": 1,
+     "range": 16,
+     "dps": 1000
+    },
+    {
+     "level": "Lv 3",
+     "cost": 6000,
+     "damage": 1000,
+     "cooldown": 0.5,
+     "range": 18,
+     "dps": 2000
+    },
+    {
+     "level": "Lv 4",
+     "cost": 8000,
+     "damage": 1500,
+     "cooldown": 0.5,
+     "range": 20,
+     "dps": 3000
+    },
+    {
+     "level": "Lv 5",
+     "cost": 12000,
+     "damage": 2000,
+     "cooldown": 0.5,
+     "range": 30,
+     "dps": 9000,
+     "extra": "+ Second attack: 1,000 damage every 0.2s, range 30"
+    }
+   ],
+   "levelsType": "damage",
+   "maxRange": 30,
+   "howToGet": "Injured Titan Crate",
+   "description": "Fully upgraded, Toxic Upgraded Titan Cameraman does 9,000 DPS. Placing it and buying all 4 upgrades costs 30,900 cash, and you can have 3 on the map.",
+   "about": "Toxic Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 1,761 in the game, the 4th rarest of 66 units. It trades for about 630 gems, with offers usually between 500 and 1K gems. Demand is medium and the price is stable.",
+   "rarityRank": 4,
+   "dropChance": 15,
+   "added": "Update 8 (Nov 30, 2026)",
+   "market": {
+    "median": 630,
+    "min": 500,
+    "max": 1000,
+    "buyers": 968,
+    "sellers": 107
+   },
+   "priceHistory": [
+    {
+     "date": "2026-12-01",
+     "value": 2
+    },
+    {
+     "date": "2026-12-02",
+     "value": 880
+    },
+    {
+     "date": "2026-12-03",
+     "value": 820
+    },
+    {
+     "date": "2026-12-04",
+     "value": 630
+    }
+   ],
+   "name": "Toxic Upgraded Titan Cameraman",
+   "category": "Exclusive",
+   "kind": "unit",
+   "value": 500,
+   "demand": 5,
+   "stability": "Stable",
+   "flags": [
+    "Stable"
+   ],
+   "rawStability": "stable",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/c15da3de-96f4-4927-b26d-7ac04e4b0d07/bb5766e313397dbd5f45276e772dd0e3eaf08435721e98b355dcc2a8fc3feba2.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -3762,11 +3568,11 @@
    "levelsType": "damage",
    "about": "Headless TV Man is a Mythic unit in Cameraman Tower Defense. There are 23,416 in the game. It trades for about 365 gems, with offers usually between 150 and 650 gems. Demand is very low.",
    "market": {
-    "median": 361,
+    "median": 368,
     "min": 150,
     "max": 650,
     "buyers": 4,
-    "sellers": 100,
+    "sellers": 104,
     "trades7d": 11,
     "topTrades": [
      {
@@ -3977,13 +3783,13 @@
    "maxRange": 25,
    "description": "Fully upgraded, Prototypes Duo does 5,000 DPS. Placing it and buying all 3 upgrades costs 18,000 cash, and you can have 5 on the map.",
    "levelsType": "damage",
-   "about": "Prototypes Duo is an Exclusive unit in Cameraman Tower Defense. There are 51,498 in the game. It trades for about 410 gems, with offers usually between 150 and 850 gems. Demand is low and the price is dropping.",
+   "about": "Prototypes Duo is an Exclusive unit in Cameraman Tower Defense. There are 51,498 in the game. It trades for about 375 gems, with offers usually between 150 and 750 gems. Demand is very low and the price is dropping.",
    "market": {
-    "median": 375,
+    "median": 365,
     "min": 150,
-    "max": 850,
+    "max": 750,
     "buyers": 4,
-    "sellers": 30,
+    "sellers": 28,
     "trades7d": 24,
     "topTrades": [
      {
@@ -4097,14 +3903,14 @@
     },
     {
      "date": "2026-12-04",
-     "value": 410
+     "value": 375
     }
    ],
    "name": "Prototype Duo",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 350,
-   "demand": 3,
+   "value": 300,
+   "demand": 1,
    "stability": "Dropping",
    "flags": [
     "Dropping"
@@ -4117,12 +3923,12 @@
    "description": "Sand Coffin Crate is a crate in Cameraman Tower Defense. It trades for about 280 gems, with offers usually between 125 and 550 gems. Demand is low and the price is unstable.",
    "about": "Sand Coffin Crate is a crate in Cameraman Tower Defense. It trades for about 280 gems, with offers usually between 125 and 550 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 195,
+    "median": 202,
     "min": 125,
     "max": 550,
     "buyers": 324,
     "sellers": 4,
-    "trades7d": 6,
+    "trades7d": 5,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4215,6 +4021,191 @@
   },
   {
    "role": "Damage",
+   "cashToMax": 10500,
+   "maxOnMap": "No cap",
+   "exist": 22639,
+   "tier": "B",
+   "maxDps": 3000,
+   "dpsPer1k": 286,
+   "levels": [
+    {
+     "level": "Place",
+     "cost": 1000,
+     "damage": 250,
+     "cooldown": 1,
+     "range": 10,
+     "dps": 250
+    },
+    {
+     "level": "Lv 2",
+     "cost": 2000,
+     "damage": 700,
+     "cooldown": 1,
+     "range": 13,
+     "dps": 700
+    },
+    {
+     "level": "Lv 3",
+     "cost": 3000,
+     "damage": 1500,
+     "cooldown": 1,
+     "range": 16,
+     "dps": 1500
+    },
+    {
+     "level": "Lv 4",
+     "cost": 4500,
+     "damage": 3000,
+     "cooldown": 1,
+     "range": 20,
+     "dps": 3000
+    }
+   ],
+   "maxRange": 20,
+   "description": "Fully upgraded, Vampire Cameraman does 3,000 DPS. Placing it and buying all 3 upgrades costs 10,500 cash.",
+   "levelsType": "damage",
+   "about": "Vampire Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 22,639 in the game. It trades for about 370 gems, with offers usually between 200 and 750 gems. Demand is very low and the price is stable.",
+   "market": {
+    "median": 425,
+    "min": 200,
+    "max": 750,
+    "buyers": 4,
+    "sellers": 40,
+    "trades7d": 5,
+    "topTrades": [
+     {
+      "name": "Glitch Cameraman",
+      "count": 4
+     },
+     {
+      "name": "Large Scientist Cameraman",
+      "count": 4
+     },
+     {
+      "name": "Headless TV Man",
+      "count": 4
+     },
+     {
+      "name": "Upgraded Videotapper Prototype",
+      "count": 3
+     },
+     {
+      "name": "Upgraded Brute Prototype",
+      "count": 2
+     }
+    ]
+   },
+   "added": "Update 5 (Nov 4, 2026)",
+   "rarityRank": 10,
+   "priceHistory": [
+    {
+     "date": "2026-11-07",
+     "value": 1950
+    },
+    {
+     "date": "2026-11-08",
+     "value": 1150
+    },
+    {
+     "date": "2026-11-09",
+     "value": 940
+    },
+    {
+     "date": "2026-11-10",
+     "value": 830
+    },
+    {
+     "date": "2026-11-11",
+     "value": 820
+    },
+    {
+     "date": "2026-11-12",
+     "value": 795
+    },
+    {
+     "date": "2026-11-13",
+     "value": 830
+    },
+    {
+     "date": "2026-11-14",
+     "value": 780
+    },
+    {
+     "date": "2026-11-15",
+     "value": 590
+    },
+    {
+     "date": "2026-11-16",
+     "value": 535
+    },
+    {
+     "date": "2026-11-17",
+     "value": 510
+    },
+    {
+     "date": "2026-11-20",
+     "value": 485
+    },
+    {
+     "date": "2026-11-21",
+     "value": 455
+    },
+    {
+     "date": "2026-11-22",
+     "value": 465
+    },
+    {
+     "date": "2026-11-25",
+     "value": 455
+    },
+    {
+     "date": "2026-11-26",
+     "value": 440
+    },
+    {
+     "date": "2026-11-27",
+     "value": 430
+    },
+    {
+     "date": "2026-11-28",
+     "value": 425
+    },
+    {
+     "date": "2026-11-30",
+     "value": 415
+    },
+    {
+     "date": "2026-12-01",
+     "value": 415
+    },
+    {
+     "date": "2026-12-02",
+     "value": 345
+    },
+    {
+     "date": "2026-12-03",
+     "value": 340
+    },
+    {
+     "date": "2026-12-04",
+     "value": 370
+    }
+   ],
+   "name": "Vampire Camera Man",
+   "category": "Exclusive",
+   "kind": "unit",
+   "value": 300,
+   "demand": 1,
+   "stability": "Stable",
+   "flags": [
+    "Stable"
+   ],
+   "rawStability": "stable",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/a9208d25-b17f-42ca-8f3d-3dca80f216c9/d62e23483eb2dfa49c3b4c85c0e73ef7f4d5fb6c6156328a5f75c0bc30f3e310.webp?w=128",
+   "valueSource": "vaulted"
+  },
+  {
+   "role": "Damage",
    "cashToMax": 11000,
    "maxOnMap": 8,
    "exist": 34695,
@@ -4283,13 +4274,13 @@
    "howToGet": "Jetpack Pack",
    "description": "Fully upgraded, Jetpack Cameraman does 5,000 DPS. Placing it and buying all 6 upgrades costs 11,000 cash, and you can have 8 on the map.",
    "levelsType": "damage",
-   "about": "Jetpack Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 34,695 in the game. It trades for about 330 gems, with offers usually between 100 and 600 gems. Demand is very low.",
+   "about": "Jetpack Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 34,695 in the game. It trades for about 315 gems, with offers usually between 100 and 600 gems. Demand is very low.",
    "market": {
-    "median": 321,
+    "median": 317,
     "min": 100,
     "max": 600,
-    "buyers": 578,
-    "sellers": 26,
+    "buyers": 579,
+    "sellers": 25,
     "trades7d": 8,
     "topTrades": [
      {
@@ -4298,7 +4289,7 @@
      },
      {
       "name": "Upgraded Brute Prototype",
-      "count": 4
+      "count": 3
      },
      {
       "name": "Large Scientist Cameraman",
@@ -4309,7 +4300,7 @@
       "count": 2
      },
      {
-      "name": "Upgraded Videotapper Prototype",
+      "name": "Party Crate",
       "count": 2
      }
     ]
@@ -4427,7 +4418,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 330
+     "value": 315
     }
    ],
    "name": "Jetpack Cameraman",
@@ -4512,13 +4503,13 @@
    "howToGet": "Exclusive Scientist Crate",
    "description": "Fully upgraded, Large Scientist Cameraman does 1,250 DPS. Placing it and buying all 4 upgrades costs 7,200 cash, and you can have 9 on the map. At max level it hits everything in a 120° cone.",
    "levelsType": "damage",
-   "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 35,775 in the game. It trades for about 340 gems, with offers usually between 100 and 620 gems. Demand is very low and the price is unstable.",
+   "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 35,775 in the game. It trades for about 320 gems, with offers usually between 100 and 620 gems. Demand is very low and the price is unstable.",
    "market": {
-    "median": 335,
+    "median": 332,
     "min": 100,
     "max": 620,
-    "sellers": 77,
-    "trades7d": 25,
+    "sellers": 76,
+    "trades7d": 24,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -4680,7 +4671,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 340
+     "value": 320
     }
    ],
    "name": "Large Scientist Cameraman",
@@ -4694,191 +4685,6 @@
    ],
    "rawStability": "Unstable",
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/a425777b-a78c-435c-ac5a-21f222a484b2/approved/4c7879b9-586d-4c95-b1dc-5c608396286b/f9c91061b8260ec6f180414470ee8967dd84aad01c9e550b2b94d799175284a0.webp?w=128",
-   "valueSource": "vaulted"
-  },
-  {
-   "role": "Damage",
-   "cashToMax": 10500,
-   "maxOnMap": "No cap",
-   "exist": 22639,
-   "tier": "B",
-   "maxDps": 3000,
-   "dpsPer1k": 286,
-   "levels": [
-    {
-     "level": "Place",
-     "cost": 1000,
-     "damage": 250,
-     "cooldown": 1,
-     "range": 10,
-     "dps": 250
-    },
-    {
-     "level": "Lv 2",
-     "cost": 2000,
-     "damage": 700,
-     "cooldown": 1,
-     "range": 13,
-     "dps": 700
-    },
-    {
-     "level": "Lv 3",
-     "cost": 3000,
-     "damage": 1500,
-     "cooldown": 1,
-     "range": 16,
-     "dps": 1500
-    },
-    {
-     "level": "Lv 4",
-     "cost": 4500,
-     "damage": 3000,
-     "cooldown": 1,
-     "range": 20,
-     "dps": 3000
-    }
-   ],
-   "maxRange": 20,
-   "description": "Fully upgraded, Vampire Cameraman does 3,000 DPS. Placing it and buying all 3 upgrades costs 10,500 cash.",
-   "levelsType": "damage",
-   "about": "Vampire Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 22,639 in the game. It trades for about 330 gems, with offers usually between 100 and 600 gems. Demand is very low and the price is dropping.",
-   "market": {
-    "median": 410,
-    "min": 100,
-    "max": 600,
-    "buyers": 4,
-    "sellers": 46,
-    "trades7d": 5,
-    "topTrades": [
-     {
-      "name": "Glitch Cameraman",
-      "count": 4
-     },
-     {
-      "name": "Large Scientist Cameraman",
-      "count": 4
-     },
-     {
-      "name": "Headless TV Man",
-      "count": 4
-     },
-     {
-      "name": "Upgraded Videotapper Prototype",
-      "count": 3
-     },
-     {
-      "name": "Upgraded Brute Prototype",
-      "count": 2
-     }
-    ]
-   },
-   "added": "Update 5 (Nov 4, 2026)",
-   "rarityRank": 10,
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "value": 1950
-    },
-    {
-     "date": "2026-11-08",
-     "value": 1150
-    },
-    {
-     "date": "2026-11-09",
-     "value": 940
-    },
-    {
-     "date": "2026-11-10",
-     "value": 830
-    },
-    {
-     "date": "2026-11-11",
-     "value": 820
-    },
-    {
-     "date": "2026-11-12",
-     "value": 795
-    },
-    {
-     "date": "2026-11-13",
-     "value": 830
-    },
-    {
-     "date": "2026-11-14",
-     "value": 780
-    },
-    {
-     "date": "2026-11-15",
-     "value": 590
-    },
-    {
-     "date": "2026-11-16",
-     "value": 535
-    },
-    {
-     "date": "2026-11-17",
-     "value": 510
-    },
-    {
-     "date": "2026-11-20",
-     "value": 485
-    },
-    {
-     "date": "2026-11-21",
-     "value": 455
-    },
-    {
-     "date": "2026-11-22",
-     "value": 465
-    },
-    {
-     "date": "2026-11-25",
-     "value": 455
-    },
-    {
-     "date": "2026-11-26",
-     "value": 440
-    },
-    {
-     "date": "2026-11-27",
-     "value": 430
-    },
-    {
-     "date": "2026-11-28",
-     "value": 425
-    },
-    {
-     "date": "2026-11-30",
-     "value": 415
-    },
-    {
-     "date": "2026-12-01",
-     "value": 415
-    },
-    {
-     "date": "2026-12-02",
-     "value": 345
-    },
-    {
-     "date": "2026-12-03",
-     "value": 340
-    },
-    {
-     "date": "2026-12-04",
-     "value": 330
-    }
-   ],
-   "name": "Vampire Camera Man",
-   "category": "Exclusive",
-   "kind": "unit",
-   "value": 250,
-   "demand": 1,
-   "stability": "Dropping",
-   "flags": [
-    "Dropping"
-   ],
-   "rawStability": "Dropping",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/a9208d25-b17f-42ca-8f3d-3dca80f216c9/d62e23483eb2dfa49c3b4c85c0e73ef7f4d5fb6c6156328a5f75c0bc30f3e310.webp?w=128",
    "valueSource": "vaulted"
   },
   {
@@ -4916,13 +4722,13 @@
    "howToGet": "Exclusive Scientist Crate",
    "description": "Scientist Cameraman doesn't attack. It pays 600 cash every wave at max level, 3,000 with all 5 placed. Placing it and buying all 4 upgrades costs 3,800 cash, and you can have 5 on the map.",
    "levelsType": "farm",
-   "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 282,624 in the game. It trades for about 195 gems, with offers usually between 90 and 500 gems. Demand is medium and the price is overpaid.",
+   "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 282,624 in the game. It trades for about 205 gems, with offers usually between 100 and 500 gems. Demand is medium and the price is overpaid.",
    "market": {
     "median": 268,
-    "min": 90,
+    "min": 100,
     "max": 500,
-    "sellers": 258,
-    "trades7d": 21,
+    "sellers": 248,
+    "trades7d": 19,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -5057,13 +4863,17 @@
     {
      "date": "2026-12-02",
      "value": 195
+    },
+    {
+     "date": "2026-12-04",
+     "value": 205
     }
    ],
    "name": "Scientist Cameraman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 225,
-   "demand": 6,
+   "value": 250,
+   "demand": 5,
    "stability": "Overpaid",
    "flags": [
     "Overpaid"
@@ -5119,20 +4929,20 @@
    "levelsType": "damage",
    "about": "Camera Attack Helicopter is a Mythic unit in Cameraman Tower Defense. There are 128,403 in the game. It trades for about 195 gems, with offers usually between 80 and 500 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 153,
+    "median": 156,
     "min": 80,
     "max": 500,
     "buyers": 481,
-    "sellers": 4,
-    "trades7d": 17,
+    "sellers": 3,
+    "trades7d": 20,
     "topTrades": [
      {
-      "name": "Large Laser Cameraman",
+      "name": "TV Woman",
       "count": 3
      },
      {
-      "name": "TV Woman",
-      "count": 2
+      "name": "Large Laser Cameraman",
+      "count": 3
      },
      {
       "name": "Upgraded Titan Speakerman",
@@ -5293,14 +5103,14 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Upgraded Brute Prototype does 7,500 DPS. Placing it and buying all 5 upgrades costs 31,000 cash, and you can have 6 on the map.",
    "levelsType": "damage",
-   "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 96,496 in the game. It trades for about 200 gems, with offers usually between 85 and 400 gems. Demand is low.",
+   "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 96,496 in the game. It trades for about 195 gems, with offers usually between 80 and 400 gems. Demand is low.",
    "market": {
-    "median": 189,
-    "min": 85,
+    "median": 179,
+    "min": 80,
     "max": 400,
     "buyers": 371,
-    "sellers": 38,
-    "trades7d": 17,
+    "sellers": 34,
+    "trades7d": 19,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -5418,6 +5228,10 @@
     {
      "date": "2026-12-01",
      "value": 200
+    },
+    {
+     "date": "2026-12-04",
+     "value": 195
     }
    ],
    "name": "large prototype titan",
@@ -5513,13 +5327,13 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Titan Cinemaman does 7,000 DPS. Placing it and buying all 5 upgrades costs 40,000 cash, and you can have 4 on the map. At max level it hits everything in a 90° cone.",
    "levelsType": "damage",
-   "about": "Titan Cinemaman is a Mythic unit in Cameraman Tower Defense. There are 184,699 in the game. It trades for about 225 gems, with offers usually between 80 and 420 gems. Demand is medium.",
+   "about": "Titan Cinemaman is a Mythic unit in Cameraman Tower Defense. There are 184,699 in the game. It trades for about 220 gems, with offers usually between 80 and 420 gems. Demand is medium.",
    "market": {
-    "median": 205,
+    "median": 196,
     "min": 80,
     "max": 420,
-    "buyers": 500,
-    "sellers": 79,
+    "buyers": 501,
+    "sellers": 77,
     "trades7d": 31,
     "topTrades": [
      {
@@ -5670,6 +5484,10 @@
     {
      "date": "2026-12-03",
      "value": 225
+    },
+    {
+     "date": "2026-12-04",
+     "value": 220
     }
    ],
    "name": "CinemaMan Titan",
@@ -5731,14 +5549,14 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Glitch Cameraman does 5,000 DPS. Placing it and buying all 3 upgrades costs 12,500 cash, and you can have 7 on the map.",
    "levelsType": "damage",
-   "about": "Glitch Cameraman is a Mythic unit in Cameraman Tower Defense. There are 93,321 in the game. It trades for about 170 gems, with offers usually between 67 and 325 gems. Demand is medium.",
+   "about": "Glitch Cameraman is a Mythic unit in Cameraman Tower Defense. There are 93,321 in the game. It trades for about 155 gems, with offers usually between 67 and 325 gems. Demand is medium.",
    "market": {
-    "median": 143,
+    "median": 128,
     "min": 67,
     "max": 325,
-    "buyers": 357,
-    "sellers": 14,
-    "trades7d": 20,
+    "buyers": 359,
+    "sellers": 15,
+    "trades7d": 22,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -5852,6 +5670,10 @@
     {
      "date": "2026-12-01",
      "value": 170
+    },
+    {
+     "date": "2026-12-04",
+     "value": 155
     }
    ],
    "name": "Glitch plungerman",
@@ -5943,19 +5765,19 @@
    "levelsType": "damage",
    "about": "TV Woman is a Mythic unit in Cameraman Tower Defense. There are 53,326 in the game. It trades for about 185 gems, with offers usually between 95 and 360 gems. Demand is low.",
    "market": {
-    "median": 163,
+    "median": 162,
     "min": 95,
     "max": 360,
     "buyers": 664,
-    "sellers": 8,
-    "trades7d": 13,
+    "sellers": 9,
+    "trades7d": 16,
     "topTrades": [
      {
-      "name": "Titan Cinemaman",
-      "count": 3
+      "name": "Camera Attack Helicopter",
+      "count": 4
      },
      {
-      "name": "Camera Attack Helicopter",
+      "name": "Titan Cinemaman",
       "count": 3
      },
      {
@@ -6128,13 +5950,13 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Large Laser Cameraman does 5,500 DPS. Placing it and buying all 3 upgrades costs 11,000 cash, and you can have 6 on the map.",
    "levelsType": "damage",
-   "about": "Large Laser Cameraman is a Mythic unit in Cameraman Tower Defense. There are 112,138 in the game. It trades for about 205 gems, with offers usually between 98 and 355 gems. Demand is medium.",
+   "about": "Large Laser Cameraman is a Mythic unit in Cameraman Tower Defense. There are 112,138 in the game. It trades for about 190 gems, with offers usually between 70 and 355 gems. Demand is medium.",
    "market": {
-    "median": 174,
-    "min": 98,
+    "median": 165,
+    "min": 70,
     "max": 355,
-    "buyers": 392,
-    "sellers": 30,
+    "buyers": 394,
+    "sellers": 27,
     "trades7d": 17,
     "topTrades": [
      {
@@ -6229,6 +6051,10 @@
     {
      "date": "2026-12-01",
      "value": 205
+    },
+    {
+     "date": "2026-12-04",
+     "value": 190
     }
    ],
    "name": "Large Laser Cameraman",
@@ -6300,23 +6126,23 @@
    "levelsType": "damage",
    "about": "Upgraded Videotapper Prototype is a Mythic unit in Cameraman Tower Defense. There are 119,538 in the game. It trades for about 145 gems, with offers usually between 65 and 300 gems. Demand is low.",
    "market": {
-    "median": 131,
+    "median": 132,
     "min": 65,
     "max": 300,
     "buyers": 349,
-    "sellers": 46,
-    "trades7d": 17,
+    "sellers": 44,
+    "trades7d": 18,
     "topTrades": [
      {
       "name": "Upgraded Titan Speakerman",
-      "count": 8
-     },
-     {
-      "name": "Camera Repair Drone",
-      "count": 6
+      "count": 7
      },
      {
       "name": "Pumpkin Farmer",
+      "count": 5
+     },
+     {
+      "name": "Camera Repair Drone",
       "count": 5
      },
      {
@@ -6324,8 +6150,8 @@
       "count": 4
      },
      {
-      "name": "Halloween Crate",
-      "count": 4
+      "name": "Glitch Cameraman",
+      "count": 3
      }
     ]
    },
@@ -6489,9 +6315,9 @@
    "maxRange": 40,
    "howToGet": "Halloween battle pass",
    "description": "Fully upgraded, Musketeer Large Cameraman does 3,000 DPS. Placing it and buying all 7 upgrades costs 22,900 cash.",
-   "about": "Musketeer Large Cameraman is a Legendary unit in Cameraman Tower Defense. There are only 4,604 in the game, the 6th rarest of 66 units. It trades for about 91 gems, with offers usually between 45 and 150 gems. Demand is very low.",
+   "about": "Musketeer Large Cameraman is a Legendary unit in Cameraman Tower Defense. There are only 4,604 in the game, the 6th rarest of 66 units. It trades for about 92 gems, with offers usually between 45 and 150 gems. Demand is very low.",
    "market": {
-    "median": 91,
+    "median": 92,
     "min": 45,
     "max": 150,
     "buyers": 98,
@@ -6510,7 +6336,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 91
+     "value": 92
     }
    ],
    "name": "Musketeer Large Cameraman",
@@ -6590,7 +6416,7 @@
     "min": 50,
     "max": 200,
     "buyers": 137,
-    "sellers": 37
+    "sellers": 40
    },
    "priceHistory": [
     {
@@ -6682,11 +6508,11 @@
    "levelsType": "damage",
    "about": "Upgraded Titan Speakerman is a Mythic unit in Cameraman Tower Defense. There are 93,821 in the game. It trades for about 105 gems, with offers usually between 50 and 210 gems. Demand is low and the price is unstable.",
    "market": {
-    "median": 99,
+    "median": 102,
     "min": 50,
     "max": 210,
-    "sellers": 39,
-    "trades7d": 12,
+    "sellers": 36,
+    "trades7d": 13,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -6853,20 +6679,24 @@
    "levelsType": "damage",
    "maxRange": 40,
    "description": "Fully upgraded, MLG Cameraman does 2,000 DPS. Placing it and buying all 5 upgrades costs 10,850 cash.",
-   "about": "MLG Cameraman is a Mythic unit in Cameraman Tower Defense. There are 242,365 in the game. It trades for about 79 gems, with offers usually between 50 and 200 gems. Demand is medium and the price is dropping.",
+   "about": "MLG Cameraman is a Mythic unit in Cameraman Tower Defense. There are 242,365 in the game. It trades for about 81 gems, with offers usually between 50 and 200 gems. Demand is medium and the price is dropping.",
    "market": {
-    "median": 79,
+    "median": 81,
     "min": 50,
     "max": 200,
     "buyers": 83,
     "sellers": 6,
-    "trades7d": 2
+    "trades7d": 3
    },
    "added": "Update 6 (Nov 15, 2026)",
    "priceHistory": [
     {
      "date": "2026-12-01",
      "value": 79
+    },
+    {
+     "date": "2026-12-04",
+     "value": 81
     }
    ],
    "name": "MLG Cameraman",
@@ -6886,7 +6716,7 @@
    "description": "Party Crate is a crate in Cameraman Tower Defense. It trades for about 71 gems, with offers usually between 30 and 150 gems. Demand is high and the price is stable.",
    "about": "Party Crate is a crate in Cameraman Tower Defense. It trades for about 71 gems, with offers usually between 30 and 150 gems. Demand is high and the price is stable.",
    "market": {
-    "median": 61,
+    "median": 60,
     "min": 30,
     "max": 150,
     "buyers": 75,
@@ -6976,7 +6806,7 @@
    "description": "Spider Crate is a crate in Cameraman Tower Defense. It trades for about 72 gems, with offers usually between 30 and 100 gems. Demand is medium and the price is stable.",
    "about": "Spider Crate is a crate in Cameraman Tower Defense. It trades for about 72 gems, with offers usually between 30 and 100 gems. Demand is medium and the price is stable.",
    "market": {
-    "median": 59,
+    "median": 61,
     "min": 30,
     "max": 100,
     "buyers": 87,
@@ -7170,11 +7000,11 @@
    "added": "Update 6 (Nov 15, 2026)",
    "rarityRank": 29,
    "market": {
-    "median": 45,
+    "median": 46,
     "min": 30,
     "max": 150,
     "buyers": 91,
-    "sellers": 15,
+    "sellers": 13,
     "trades7d": 2,
     "topTrades": [
      {
@@ -7285,13 +7115,13 @@
    "maxRange": 22,
    "howToGet": "Exclusive Turkey Crate",
    "description": "Fully upgraded, Cooker Cameraman does 2,000 DPS. Placing it and buying all 3 upgrades costs 13,000 cash, and you can have 9 on the map.",
-   "about": "Cooker Cameraman is a Legendary unit in Cameraman Tower Defense. There are 4,116,510 in the game. It trades for about 38 gems, with offers usually between 20 and 50 gems. Demand is very low and the price is unstable.",
+   "about": "Cooker Cameraman is a Legendary unit in Cameraman Tower Defense. There are 4,116,510 in the game. It trades for about 39 gems, with offers usually between 20 and 50 gems. Demand is very low and the price is unstable.",
    "market": {
-    "median": 38,
+    "median": 39,
     "min": 20,
     "max": 50,
-    "buyers": 39,
-    "sellers": 1
+    "buyers": 40,
+    "sellers": 2
    },
    "dropChance": 20,
    "added": "Update 7 (Nov 22, 2026)",
@@ -7310,7 +7140,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 38
+     "value": 39
     }
    ],
    "name": "Cooker Cameraman",
@@ -7334,8 +7164,8 @@
     "min": 15,
     "max": 75,
     "buyers": 33,
-    "sellers": 5,
-    "trades7d": 5,
+    "sellers": 6,
+    "trades7d": 4,
     "topTrades": [
      {
       "name": "Pumpkin Farmer",
@@ -7479,11 +7309,11 @@
    "levelsType": "support",
    "about": "Camera Repair Drone is a Legendary unit in Cameraman Tower Defense. There are 1,101,846 in the game. It trades for about 22 gems, with offers usually between 10 and 50 gems. Demand is medium and the price is overpaid.",
    "market": {
-    "median": 21,
+    "median": 19,
     "min": 10,
     "max": 50,
     "buyers": 53,
-    "sellers": 25,
+    "sellers": 24,
     "trades7d": 3,
     "topTrades": [
      {
@@ -7653,11 +7483,11 @@
    "added": "Update 3 (Oct 10, 2026)",
    "rarityRank": 26,
    "market": {
-    "median": 19,
+    "median": 18,
     "min": 6,
     "max": 35,
     "buyers": 27,
-    "sellers": 12
+    "sellers": 10
    },
    "priceHistory": [
     {
@@ -7773,13 +7603,13 @@
    "howToGet": "Exclusive Halloween Crate",
    "description": "Pumpkin Farmer doesn't attack. It pays 500 cash every wave at max level, 2,000 with all 4 placed. Placing it and buying all 4 upgrades costs 3,900 cash, and you can have 4 on the map.",
    "levelsType": "farm",
-   "about": "Pumpkin Farmer is an Epic unit in Cameraman Tower Defense. There are 2,249,266 in the game. It trades for about 21 gems, with offers usually between 8 and 30 gems. Demand is low and the price is stable.",
+   "about": "Pumpkin Farmer is an Epic unit in Cameraman Tower Defense. There are 2,249,266 in the game. It trades for about 19 gems, with offers usually between 8 and 30 gems. Demand is low and the price is stable.",
    "market": {
-    "median": 28,
+    "median": 26,
     "min": 8,
     "max": 30,
     "buyers": 77,
-    "sellers": 33,
+    "sellers": 34,
     "trades7d": 5,
     "topTrades": [
      {
@@ -7891,6 +7721,10 @@
     {
      "date": "2026-11-27",
      "value": 21
+    },
+    {
+     "date": "2026-12-04",
+     "value": 19
     }
    ],
    "name": "Pumpkin Farmer",
@@ -7982,7 +7816,7 @@
     "min": 5,
     "max": 15,
     "buyers": 90,
-    "sellers": 0
+    "sellers": 1
    },
    "dropChance": 79.78,
    "added": "Update 7 (Nov 22, 2026)",
@@ -8174,13 +8008,13 @@
    "maxRange": 21,
    "description": "Fully upgraded, Dark Speakerman does 1,500 DPS. Placing it and buying all 4 upgrades costs 3,650 cash, and you can have 9 on the map.",
    "levelsType": "damage",
-   "about": "Dark Speakerman is a Legendary unit in Cameraman Tower Defense. There are 789,106 in the game. It trades for about 10 gems, with offers usually between 4 and 20 gems. Demand is low and the price is stable.",
+   "about": "Dark Speakerman is a Legendary unit in Cameraman Tower Defense. There are 789,106 in the game. It trades for about 9 gems, with offers usually between 4 and 20 gems. Demand is low and the price is stable.",
    "market": {
-    "median": 12,
+    "median": 11,
     "min": 4,
     "max": 20,
-    "buyers": 36,
-    "sellers": 7,
+    "buyers": 37,
+    "sellers": 8,
     "trades7d": 2,
     "topTrades": [
      {
@@ -8239,6 +8073,10 @@
     {
      "date": "2026-12-01",
      "value": 10
+    },
+    {
+     "date": "2026-12-04",
+     "value": 9
     }
    ],
    "name": "Dark Speakerman",
@@ -8673,7 +8511,7 @@
     "min": 1,
     "max": 5,
     "buyers": 43,
-    "sellers": 6
+    "sellers": 5
    },
    "dropChance": 1,
    "added": "Update 4 (Oct 18, 2026)",
@@ -8799,14 +8637,14 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Laser Cameraman Car does 2,500 DPS. Placing it and buying all 4 upgrades costs 7,000 cash, and you can have 11 on the map.",
    "levelsType": "damage",
-   "about": "Laser Cameraman Car is a Legendary unit in Cameraman Tower Defense. There are 893,597 in the game. It trades for about 3 gems, with offers usually between 1 and 5 gems. Demand is very low and the price is stable.",
+   "about": "Laser Cameraman Car is a Legendary unit in Cameraman Tower Defense. There are 893,597 in the game. It trades for about 2 gems, with offers usually between 1 and 5 gems. Demand is very low and the price is stable.",
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 33,
    "market": {
-    "median": 3,
+    "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 20,
+    "buyers": 30,
     "sellers": 2
    },
    "priceHistory": [
@@ -8817,6 +8655,10 @@
     {
      "date": "2026-11-04",
      "value": 3
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2
     }
    ],
    "name": "Laser Cameraman Car",
@@ -9315,13 +9157,14 @@
    "howToGet": "Summon board",
    "description": "Fully upgraded, Brown Cameraman does 150 DPS. Placing it and buying all 2 upgrades costs 700 cash.",
    "levelsType": "damage",
-   "about": "Brown Cameraman is an Uncommon unit in Cameraman Tower Defense. There are 30,620,423 in the game, one of the most common units. It trades for about 1 gem, with offers usually between 1 and 5 gems.",
+   "about": "Brown Cameraman is an Uncommon unit in Cameraman Tower Defense. There are 30,620,423 in the game, one of the most common units. It trades for about 2 gems, with offers usually between 1 and 5 gems.",
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 49,
    "market": {
+    "median": 2,
     "min": 1,
     "max": 5,
-    "buyers": 1,
+    "buyers": 2,
     "sellers": 3
    },
    "priceHistory": [
@@ -9332,12 +9175,16 @@
     {
      "date": "2026-11-28",
      "value": 1
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2
     }
    ],
    "name": "Brown Cameraman",
    "category": "Uncommon",
    "kind": "unit",
-   "value": 1,
+   "value": 2,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -9895,6 +9742,7 @@
    "market": {
     "buyers": 4,
     "sellers": 17,
+    "trades7d": 2,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -10837,6 +10685,111 @@
    "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/e3f91500-0f3c-4f5a-afcc-c9ff12bf740b/1945436eae178811569637312d3107c9de5dddebcd78d04245f21782e41fa011.webp?w=128"
   },
   {
+   "description": "Premium Pass is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
+   "about": "Premium Pass is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
+   "market": {
+    "buyers": 4,
+    "sellers": 2,
+    "trades7d": 2,
+    "topTrades": [
+     {
+      "name": "Hacked Cameraman",
+      "count": 2
+     }
+    ]
+   },
+   "priceHistory": [
+    {
+     "date": "2026-10-25",
+     "value": 2600
+    },
+    {
+     "date": "2026-10-27",
+     "value": 2500
+    },
+    {
+     "date": "2026-10-28",
+     "value": 2400
+    },
+    {
+     "date": "2026-10-29",
+     "value": 2150
+    },
+    {
+     "date": "2026-10-30",
+     "value": 2050
+    },
+    {
+     "date": "2026-10-31",
+     "value": 2000
+    },
+    {
+     "date": "2026-11-01",
+     "value": 1900
+    },
+    {
+     "date": "2026-11-02",
+     "value": 2000
+    },
+    {
+     "date": "2026-11-03",
+     "value": 1650
+    },
+    {
+     "date": "2026-11-05",
+     "value": 1550
+    },
+    {
+     "date": "2026-11-06",
+     "value": 1600
+    },
+    {
+     "date": "2026-11-07",
+     "value": 1550
+    },
+    {
+     "date": "2026-11-08",
+     "value": 1650
+    },
+    {
+     "date": "2026-11-14",
+     "value": 1750
+    },
+    {
+     "date": "2026-11-15",
+     "value": 1750
+    },
+    {
+     "date": "2026-11-16",
+     "value": 1850
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2050
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1950
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1850
+    }
+   ],
+   "name": "Premium Pass",
+   "category": "Gamepasses",
+   "kind": "boost",
+   "value": 1850,
+   "demand": 1,
+   "stability": "Unwanted",
+   "flags": [
+    "Unwanted"
+   ],
+   "rawStability": "unwanted",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/268f7160-9d16-43a6-a87a-620d11651443/0dfedd52ec00c343861f78ac658297ce13fc5fcfcc8939d8530aa358130a2887.webp?w=128",
+   "valueSource": "game.guide"
+  },
+  {
    "tier": "D",
    "maxDps": 100,
    "dpsPer1k": 182,
@@ -10877,7 +10830,7 @@
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,831,588 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
     "buyers": 4,
-    "sellers": 49,
+    "sellers": 52,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -11057,7 +11010,7 @@
    "rarityRank": 50,
    "market": {
     "buyers": 4,
-    "sellers": 2
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -11070,7 +11023,7 @@
     },
     {
      "date": "2026-11-19",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-20",
@@ -11130,13 +11083,13 @@
     },
     {
      "date": "2026-12-04",
-     "value": 2
+     "value": 1
     }
    ],
    "name": "TV Man",
    "category": "Rare",
    "kind": "unit",
-   "value": 2,
+   "value": 1,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -11144,6 +11097,108 @@
    ],
    "rawStability": "",
    "img": "https://www.game.guide/images/cameraman-tower-defense/game/tv-man.webp",
+   "valueSource": "game.guide"
+  },
+  {
+   "description": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
+   "about": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
+   "market": {
+    "buyers": 4,
+    "sellers": 2
+   },
+   "priceHistory": [
+    {
+     "date": "2026-10-25",
+     "value": 1200
+    },
+    {
+     "date": "2026-10-28",
+     "value": 1100
+    },
+    {
+     "date": "2026-10-29",
+     "value": 1050
+    },
+    {
+     "date": "2026-10-30",
+     "value": 950
+    },
+    {
+     "date": "2026-10-31",
+     "value": 1050
+    },
+    {
+     "date": "2026-11-01",
+     "value": 980
+    },
+    {
+     "date": "2026-11-03",
+     "value": 910
+    },
+    {
+     "date": "2026-11-04",
+     "value": 940
+    },
+    {
+     "date": "2026-11-05",
+     "value": 935
+    },
+    {
+     "date": "2026-11-06",
+     "value": 940
+    },
+    {
+     "date": "2026-11-07",
+     "value": 975
+    },
+    {
+     "date": "2026-11-08",
+     "value": 1050
+    },
+    {
+     "date": "2026-11-09",
+     "value": 1100
+    },
+    {
+     "date": "2026-11-10",
+     "value": 1150
+    },
+    {
+     "date": "2026-11-12",
+     "value": 1350
+    },
+    {
+     "date": "2026-11-14",
+     "value": 1450
+    },
+    {
+     "date": "2026-11-15",
+     "value": 1550
+    },
+    {
+     "date": "2026-11-17",
+     "value": 1700
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1700
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1550
+    }
+   ],
+   "name": "x2 candy",
+   "category": "Gamepasses",
+   "kind": "boost",
+   "value": 1550,
+   "demand": 1,
+   "stability": "Unwanted",
+   "flags": [
+    "Unwanted"
+   ],
+   "rawStability": "unwanted",
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/71eba3d7-c384-4549-aa56-1f6b25cc574a/approved/9db42594-c790-4f18-9b91-b78279f88517/b5a799674568a354c66c98d650e82bf087002a023bc2c27c3bc15e6ffbda256b.webp?w=128",
    "valueSource": "game.guide"
   },
   {
@@ -11916,12 +11971,6 @@
    "date": "2026-12-04"
   },
   {
-   "name": "TV Man",
-   "old": 1,
-   "new": 2,
-   "date": "2026-12-04"
-  },
-  {
    "name": "Mummy Cameraman",
    "old": 3,
    "new": 4,
@@ -11931,6 +11980,96 @@
    "name": "Large Cameraman",
    "old": 1,
    "new": 2,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Alliance Cake",
+   "old": 21000,
+   "new": 22000,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Spider Tv",
+   "old": 14500,
+   "new": 14000,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Engineer Cameraman",
+   "old": 8400,
+   "new": 8000,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Chaos cameraman",
+   "old": 7200,
+   "new": 7000,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Upgraded Titan TV Man",
+   "old": 3500,
+   "new": 3300,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Pumkin Large Speakerman",
+   "old": 1800,
+   "new": 1700,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "2x Turkey Leg",
+   "old": 1650,
+   "new": 1500,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "2X speed",
+   "old": 675,
+   "new": 625,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Toxic Upgraded Titan Cameraman",
+   "old": 600,
+   "new": 500,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Prototype Duo",
+   "old": 350,
+   "new": 300,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Vampire Camera Man",
+   "old": 250,
+   "new": 300,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Scientist Cameraman",
+   "old": 225,
+   "new": 250,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Brown Cameraman",
+   "old": 1,
+   "new": 2,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Premium Pass",
+   "old": 2000,
+   "new": 1850,
+   "date": "2026-12-04"
+  },
+  {
+   "name": "x2 candy",
+   "old": 2000,
+   "new": 1550,
    "date": "2026-12-04"
   },
   {
