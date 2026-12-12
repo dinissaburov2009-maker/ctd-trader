@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:41:37.118Z",
+ "updated": "2026-12-12T12:58:56.585Z",
  "version": 11,
  "sources": {
   "values": 92,
@@ -80,8 +80,8 @@
    "dropChance": 1,
    "added": "Update 8 (Nov 30, 2026)",
    "market": {
-    "buyers": 11,
-    "sellers": 104,
+    "buyers": 12,
+    "sellers": 99,
     "trades7d": 2
    },
    "priceHistory": [
@@ -181,8 +181,8 @@
    "levelsType": "support",
    "about": "Alliance Cake is an Exclusive unit in Cameraman Tower Defense. There are only 5,231 in the game, the 8th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 66,
+    "buyers": 12,
+    "sellers": 64,
     "trades7d": 3,
     "topTrades": [
      {
@@ -345,8 +345,8 @@
    "levelsType": "spawner",
    "about": "Pharaoh Cameraman is a Mythic unit in Cameraman Tower Defense. There are only 4,668 in the game, the 7th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
-    "buyers": 11,
-    "sellers": 28,
+    "buyers": 12,
+    "sellers": 27,
     "trades7d": 5,
     "topTrades": [
      {
@@ -536,8 +536,8 @@
    "levelsType": "damage",
    "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 10,240 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 103,
+    "buyers": 12,
+    "sellers": 101,
     "trades7d": 13,
     "topTrades": [
      {
@@ -546,11 +546,11 @@
      },
      {
       "name": "Upgraded Titan TV Man",
-      "count": 6
+      "count": 5
      },
      {
       "name": "Hacked Cameraman",
-      "count": 5
+      "count": 4
      },
      {
       "name": "Engineer Cameraman",
@@ -755,8 +755,8 @@
    "description": "Fully upgraded, Scientist TV Man does 15,000 DPS. Placing it and buying all 4 upgrades costs 50,000 cash, and you can have 1 on the map. At max level it hits everything in a 100° cone.",
    "about": "Scientist TV Man is an Exclusive unit in Cameraman Tower Defense. There are only 4,133 in the game, the 6th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. The price is unstable.",
    "market": {
-    "buyers": 11,
-    "sellers": 122,
+    "buyers": 12,
+    "sellers": 124,
     "trades7d": 9,
     "topTrades": [
      {
@@ -862,21 +862,21 @@
    "levelsType": "spawner",
    "about": "Engineer Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 8,460 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is unstable.",
    "market": {
-    "buyers": 11,
-    "sellers": 89,
-    "trades7d": 18,
+    "buyers": 12,
+    "sellers": 83,
+    "trades7d": 16,
     "topTrades": [
      {
-      "name": "Hacked Cameraman",
-      "count": 18
+      "name": "Chaos Cameraman",
+      "count": 16
      },
      {
-      "name": "Chaos Cameraman",
-      "count": 17
+      "name": "Hacked Cameraman",
+      "count": 16
      },
      {
       "name": "Upgraded Titan TV Man",
-      "count": 13
+      "count": 12
      },
      {
       "name": "Upgraded Titan Cameraman",
@@ -884,7 +884,7 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 4
+      "count": 3
      }
     ]
    },
@@ -1108,8 +1108,8 @@
    "description": "Fully upgraded, Astro Upgraded Titan Cameraman does 22,500 DPS. Placing it and buying all 5 upgrades costs 62,500 cash, and you can have 4 on the map.",
    "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 2,682 in the game, the 5th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
-    "buyers": 11,
-    "sellers": 145,
+    "buyers": 12,
+    "sellers": 138,
     "trades7d": 6
    },
    "rarityRank": 5,
@@ -1224,8 +1224,8 @@
    "levelsType": "damage",
    "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,966 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 129,
+    "buyers": 12,
+    "sellers": 122,
     "trades7d": 29,
     "topTrades": [
      {
@@ -1454,9 +1454,9 @@
    "levelsType": "damage",
    "about": "Executioner TV Man is an Exclusive unit in Cameraman Tower Defense. There are 8,309 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very high and the price is overpaid.",
    "market": {
-    "buyers": 11,
-    "sellers": 62,
-    "trades7d": 10,
+    "buyers": 12,
+    "sellers": 55,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1684,9 +1684,9 @@
    "levelsType": "damage",
    "about": "Upgraded Titan TV Man is a Godly unit in Cameraman Tower Defense. There are 63,698 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high.",
    "market": {
-    "buyers": 11,
-    "sellers": 230,
-    "trades7d": 40,
+    "buyers": 12,
+    "sellers": 213,
+    "trades7d": 37,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1888,17 +1888,17 @@
    "levelsType": "damage",
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 206,
-    "trades7d": 34,
+    "buyers": 12,
+    "sellers": 191,
+    "trades7d": 33,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 31
+      "count": 32
      },
      {
       "name": "Titan Cinemaman",
-      "count": 12
+      "count": 13
      },
      {
       "name": "Large Scientist Cameraman",
@@ -1909,7 +1909,7 @@
       "count": 9
      },
      {
-      "name": "Prototypes Duo",
+      "name": "Upgraded Videotapper Prototype",
       "count": 9
      }
     ]
@@ -2055,8 +2055,8 @@
    "description": "Double Coins is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "about": "Double Coins is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 77,
+    "buyers": 12,
+    "sellers": 73,
     "trades7d": 10,
     "topTrades": [
      {
@@ -2260,7 +2260,7 @@
    "about": "Pumpkin Large Speakerman is a Mythic unit in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "added": "Update 7 (Nov 22, 2026)",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 4
    },
    "priceHistory": [
@@ -2299,6 +2299,10 @@
     {
      "date": "2026-12-11",
      "value": 4
+    },
+    {
+     "date": "2026-12-12",
+     "value": 4
     }
    ],
    "name": "Pumkin Large Speakerman",
@@ -2318,8 +2322,8 @@
    "description": "Double Luck is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "about": "Double Luck is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 56,
+    "buyers": 12,
+    "sellers": 49,
     "trades7d": 2,
     "topTrades": [
      {
@@ -2486,9 +2490,9 @@
    "levelsType": "damage",
    "about": "Hacked Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 128,153 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium.",
    "market": {
-    "buyers": 11,
-    "sellers": 264,
-    "trades7d": 49,
+    "buyers": 12,
+    "sellers": 237,
+    "trades7d": 46,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -2577,7 +2581,7 @@
    "description": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is stable.",
    "about": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is stable.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 7,
     "trades7d": 3
    },
@@ -2700,7 +2704,7 @@
    "about": "Scarecrow Tv Man is a Mythic unit in Cameraman Tower Defense. There are 9,977 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 861,
-    "sellers": 32,
+    "sellers": 28,
     "trades7d": 12,
     "topTrades": [
      {
@@ -2798,8 +2802,8 @@
    "levelsType": "damage",
    "about": "Baker Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 16,522 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
-    "buyers": 11,
-    "sellers": 57,
+    "buyers": 12,
+    "sellers": 52,
     "trades7d": 3,
     "topTrades": [
      {
@@ -2951,7 +2955,7 @@
    "about": "Mace Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 905 in the game, the 2nd rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is dropping.",
    "market": {
     "buyers": 671,
-    "sellers": 23,
+    "sellers": 24,
     "trades7d": 5,
     "topTrades": [
      {
@@ -3050,7 +3054,7 @@
    "about": "Reinforced Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 6,396 in the game, the 10th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 958,
-    "sellers": 60,
+    "sellers": 55,
     "trades7d": 10,
     "topTrades": [
      {
@@ -3137,8 +3141,8 @@
    "about": "X2 Speed is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 418,
-    "sellers": 57,
-    "trades7d": 7,
+    "sellers": 54,
+    "trades7d": 5,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3564,8 +3568,8 @@
    "added": "Update 8 (Nov 30, 2026)",
    "market": {
     "buyers": 637,
-    "sellers": 108,
-    "trades7d": 15
+    "sellers": 100,
+    "trades7d": 11
    },
    "priceHistory": [
     {
@@ -3667,8 +3671,8 @@
    "about": "Reinforced Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 11,372 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 609,
-    "sellers": 53,
-    "trades7d": 10,
+    "sellers": 49,
+    "trades7d": 9,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -3872,8 +3876,8 @@
    "about": "Headless TV Man is a Mythic unit in Cameraman Tower Defense. There are 23,616 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 859,
-    "sellers": 84,
-    "trades7d": 10,
+    "sellers": 77,
+    "trades7d": 8,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4043,7 +4047,7 @@
    "about": "Sand Coffin Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is unstable.",
    "market": {
     "buyers": 139,
-    "sellers": 3,
+    "sellers": 2,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4176,8 +4180,8 @@
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 284,550 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 211,
-    "sellers": 224,
-    "trades7d": 35,
+    "sellers": 201,
+    "trades7d": 33,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4383,15 +4387,15 @@
    "about": "Vampire Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 22,639 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 859,
-    "sellers": 35,
+    "sellers": 33,
     "trades7d": 8,
     "topTrades": [
      {
-      "name": "Large Scientist Cameraman",
-      "count": 4
+      "name": "Glitch Cameraman",
+      "count": 3
      },
      {
-      "name": "Glitch Cameraman",
+      "name": "Large Scientist Cameraman",
       "count": 3
      },
      {
@@ -4820,8 +4824,8 @@
    "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 36,982 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 195,
-    "sellers": 57,
-    "trades7d": 14,
+    "sellers": 53,
+    "trades7d": 11,
     "topTrades": [
      {
       "name": "Prototypes Duo",
@@ -5055,8 +5059,8 @@
    "about": "Prototypes Duo is an Exclusive unit in Cameraman Tower Defense. There are 59,142 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 304,
-    "sellers": 28,
-    "trades7d": 28,
+    "sellers": 26,
+    "trades7d": 25,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -5256,8 +5260,8 @@
    "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 106,994 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 146,
-    "sellers": 19,
-    "trades7d": 23,
+    "sellers": 16,
+    "trades7d": 20,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -5447,7 +5451,7 @@
    "market": {
     "buyers": 195,
     "sellers": 2,
-    "trades7d": 13,
+    "trades7d": 12,
     "topTrades": [
      {
       "name": "TV Woman",
@@ -5639,8 +5643,8 @@
    "about": "Titan Cinemaman is a Mythic unit in Cameraman Tower Defense. There are 201,747 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium.",
    "market": {
     "buyers": 175,
-    "sellers": 42,
-    "trades7d": 28,
+    "sellers": 41,
+    "trades7d": 26,
     "topTrades": [
      {
       "name": "Glitch Cameraman",
@@ -5863,7 +5867,7 @@
    "market": {
     "buyers": 152,
     "sellers": 14,
-    "trades7d": 12,
+    "trades7d": 11,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -6069,8 +6073,8 @@
    "about": "TV Woman is a Mythic unit in Cameraman Tower Defense. There are 59,258 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 208,
-    "sellers": 19,
-    "trades7d": 11,
+    "sellers": 17,
+    "trades7d": 10,
     "topTrades": [
      {
       "name": "Camera Attack Helicopter",
@@ -6257,8 +6261,8 @@
    "about": "Large Laser Cameraman is a Mythic unit in Cameraman Tower Defense. There are 126,626 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium.",
    "market": {
     "buyers": 122,
-    "sellers": 15,
-    "trades7d": 13,
+    "sellers": 13,
+    "trades7d": 12,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -6432,7 +6436,7 @@
    "about": "Upgraded Videotapper Prototype is a Mythic unit in Cameraman Tower Defense. There are 135,126 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 115,
-    "sellers": 15,
+    "sellers": 14,
     "trades7d": 9,
     "topTrades": [
      {
@@ -6602,8 +6606,8 @@
    "about": "Upgraded Titan Speakerman is a Mythic unit in Cameraman Tower Defense. There are 105,901 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 89,
-    "sellers": 40,
-    "trades7d": 14,
+    "sellers": 35,
+    "trades7d": 13,
     "topTrades": [
      {
       "name": "Upgraded Videotapper Prototype",
@@ -6717,7 +6721,7 @@
    "about": "Party Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is stable.",
    "market": {
     "buyers": 33,
-    "sellers": 8,
+    "sellers": 7,
     "topTrades": [
      {
       "name": "Scientist Cameraman",
@@ -6849,7 +6853,7 @@
    "rarityRank": 16,
    "market": {
     "buyers": 90,
-    "sellers": 38,
+    "sellers": 33,
     "trades7d": 10
    },
    "priceHistory": [
@@ -6892,8 +6896,8 @@
    "about": "Turkey Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 21,
-    "sellers": 11,
-    "trades7d": 7
+    "sellers": 10,
+    "trades7d": 8
    },
    "priceHistory": [
     {
@@ -6924,8 +6928,8 @@
    "market": {
     "median": 100,
     "buyers": 119,
-    "sellers": 7,
-    "trades7d": 3
+    "sellers": 6,
+    "trades7d": 2
    },
    "priceHistory": [
     {
@@ -7120,7 +7124,7 @@
    "rarityRank": 29,
    "market": {
     "buyers": 35,
-    "sellers": 8,
+    "sellers": 7,
     "trades7d": 3,
     "topTrades": [
      {
@@ -7371,7 +7375,7 @@
    "about": "Musketeer Large Cameraman is a Legendary unit in Cameraman Tower Defense. There are only 5,749 in the game, the 9th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 36,
-    "sellers": 10
+    "sellers": 8
    },
    "added": "Update 7 (Nov 22, 2026)",
    "priceHistory": [
@@ -7500,7 +7504,7 @@
    "about": "Halloween Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is stable.",
    "market": {
     "buyers": 11,
-    "sellers": 15,
+    "sellers": 13,
     "topTrades": [
      {
       "name": "Large Laser Cameraman",
@@ -7641,8 +7645,8 @@
    "about": "Pumpkin Farmer is an Epic unit in Cameraman Tower Defense. There are 2,252,538 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 15,
-    "sellers": 34,
-    "trades7d": 14,
+    "sellers": 33,
+    "trades7d": 13,
     "topTrades": [
      {
       "name": "Camera Repair Drone",
@@ -7822,7 +7826,7 @@
    "about": "Camera Repair Drone is a Legendary unit in Cameraman Tower Defense. There are 1,212,073 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 14,
-    "sellers": 23,
+    "sellers": 18,
     "trades7d": 7,
     "topTrades": [
      {
@@ -7993,7 +7997,7 @@
    "rarityRank": 26,
    "market": {
     "buyers": 36,
-    "sellers": 11
+    "sellers": 9
    },
    "priceHistory": [
     {
@@ -8234,7 +8238,7 @@
    "about": "Dark Speakerman is a Legendary unit in Cameraman Tower Defense. There are 807,831 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is stable.",
    "market": {
     "buyers": 30,
-    "sellers": 9,
+    "sellers": 8,
     "topTrades": [
      {
       "name": "Camera Repair Drone",
@@ -8377,7 +8381,7 @@
    "rarityRank": 31,
    "market": {
     "buyers": 61,
-    "sellers": 3
+    "sellers": 2
    },
    "priceHistory": [
     {
@@ -8451,7 +8455,7 @@
    "about": "Woman Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low and the price is stable.",
    "market": {
     "buyers": 20,
-    "sellers": 6,
+    "sellers": 4,
     "trades7d": 2
    },
    "priceHistory": [
@@ -9513,8 +9517,8 @@
    "description": "Fully upgraded, Furnace Large TV Man does 30,000 DPS. Placing it and buying all 5 upgrades costs 60,000 cash, and you can have 3 on the map. At max level it hits everything in a 120° cone.",
    "about": "Furnace Large TV Man is a Godly unit in Cameraman Tower Defense. There are only 2,362 in the game, the 4th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is stable.",
    "market": {
-    "buyers": 11,
-    "sellers": 113,
+    "buyers": 12,
+    "sellers": 109,
     "trades7d": 3,
     "topTrades": [
      {
@@ -9587,27 +9591,19 @@
    "description": "Fully upgraded, Gilbert Cameraman does 100,000 DPS. Placing it and buying all 1 upgrades costs 6,000 cash, and you can have 1 on the map.",
    "about": "Gilbert Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 2 in the game, the rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. The price is unstable.",
    "market": {
-    "buyers": 11,
-    "sellers": 4
+    "buyers": 12,
+    "sellers": 5
    },
    "rarityRank": 1,
    "added": "Update 9 (Dec 5, 2026)",
    "priceHistory": [
-    {
-     "date": "2026-12-05",
-     "value": 1
-    },
-    {
-     "date": "2026-12-06",
-     "value": 2
-    },
     {
      "date": "2026-12-07",
      "value": 1
     },
     {
      "date": "2026-12-08",
-     "value": 3
+     "value": 1
     },
     {
      "date": "2026-12-09",
@@ -9615,17 +9611,21 @@
     },
     {
      "date": "2026-12-10",
-     "value": 4
+     "value": 5
     },
     {
      "date": "2026-12-11",
-     "value": 4
+     "value": 5
+    },
+    {
+     "date": "2026-12-12",
+     "value": 5
     }
    ],
    "name": "Gilbert Cameraman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 4,
+   "value": 5,
    "demand": 0,
    "stability": "Unstable",
    "flags": [
@@ -9667,7 +9667,7 @@
    "levelsType": "farm",
    "about": "Popcorn Cameraman is a Rare unit in Cameraman Tower Defense. There are 25,172,893 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. The price is unstable.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 2
    },
    "added": "Update 2 (Sep 30, 2026)",
@@ -9695,11 +9695,11 @@
     },
     {
      "date": "2026-11-21",
-     "value": 3
+     "value": 2
     },
     {
      "date": "2026-11-22",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-11-23",
@@ -9723,7 +9723,7 @@
     },
     {
      "date": "2026-11-28",
-     "value": 9
+     "value": 8
     },
     {
      "date": "2026-11-29",
@@ -9739,7 +9739,7 @@
     },
     {
      "date": "2026-12-02",
-     "value": 7
+     "value": 8
     },
     {
      "date": "2026-12-03",
@@ -9771,17 +9771,21 @@
     },
     {
      "date": "2026-12-10",
-     "value": 4
+     "value": 5
     },
     {
      "date": "2026-12-11",
-     "value": 4
+     "value": 3
+    },
+    {
+     "date": "2026-12-12",
+     "value": 3
     }
    ],
    "name": "Popcorn Cameraman",
    "category": "Rare",
    "kind": "unit",
-   "value": 4,
+   "value": 3,
    "demand": 0,
    "stability": "Unstable",
    "flags": [
@@ -9878,13 +9882,13 @@
    "added": "Update 6 (Nov 15, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 0
    },
    "priceHistory": [
     {
      "date": "2026-11-16",
-     "value": 13
+     "value": 14
     },
     {
      "date": "2026-11-17",
@@ -9900,11 +9904,11 @@
     },
     {
      "date": "2026-11-20",
-     "value": 23
+     "value": 24
     },
     {
      "date": "2026-11-21",
-     "value": 28
+     "value": 27
     },
     {
      "date": "2026-11-22",
@@ -9976,7 +9980,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 11
+     "value": 10
     },
     {
      "date": "2026-12-10",
@@ -9984,13 +9988,17 @@
     },
     {
      "date": "2026-12-11",
-     "value": 7
+     "value": 6
+    },
+    {
+     "date": "2026-12-12",
+     "value": 6
     }
    ],
    "name": "Balloon Speakerman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 7,
+   "value": 6,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -10054,7 +10062,7 @@
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 41,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 2
    },
    "priceHistory": [
@@ -10161,6 +10169,10 @@
     {
      "date": "2026-12-11",
      "value": 1
+    },
+    {
+     "date": "2026-12-12",
+     "value": 1
     }
    ],
    "name": "Camera Helicopter",
@@ -10218,7 +10230,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 52,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 5,
     "topTrades": [
      {
@@ -10246,7 +10258,7 @@
     },
     {
      "date": "2026-11-20",
-     "value": 6
+     "value": 7
     },
     {
      "date": "2026-11-21",
@@ -10294,7 +10306,7 @@
     },
     {
      "date": "2026-12-02",
-     "value": 17
+     "value": 16
     },
     {
      "date": "2026-12-03",
@@ -10302,7 +10314,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 16
+     "value": 17
     },
     {
      "date": "2026-12-05",
@@ -10326,10 +10338,14 @@
     },
     {
      "date": "2026-12-10",
-     "value": 5
+     "value": 6
     },
     {
      "date": "2026-12-11",
+     "value": 5
+    },
+    {
+     "date": "2026-12-12",
      "value": 5
     }
    ],
@@ -10388,7 +10404,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 51,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 0
    },
    "priceHistory": [
@@ -10442,7 +10458,7 @@
     },
     {
      "date": "2026-11-28",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-29",
@@ -10494,6 +10510,10 @@
     },
     {
      "date": "2026-12-11",
+     "value": 1
+    },
+    {
+     "date": "2026-12-12",
      "value": 1
     }
    ],
@@ -10569,8 +10589,8 @@
    "added": "Update 3 (Oct 10, 2026)",
    "rarityRank": 47,
    "market": {
-    "buyers": 11,
-    "sellers": 2
+    "buyers": 12,
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -10676,12 +10696,16 @@
     {
      "date": "2026-12-11",
      "value": 3
+    },
+    {
+     "date": "2026-12-12",
+     "value": 2
     }
    ],
    "name": "Dark Camerawoman",
    "category": "Epic",
    "kind": "unit",
-   "value": 3,
+   "value": 2,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -10873,7 +10897,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 44,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 1
    },
    "priceHistory": [
@@ -10931,7 +10955,7 @@
     },
     {
      "date": "2026-11-29",
-     "value": 1
+     "value": 0
     },
     {
      "date": "2026-11-30",
@@ -10979,6 +11003,10 @@
     },
     {
      "date": "2026-12-11",
+     "value": 1
+    },
+    {
+     "date": "2026-12-12",
      "value": 1
     }
    ],
@@ -11045,7 +11073,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 43,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 1
    },
    "priceHistory": [
@@ -11063,7 +11091,7 @@
     },
     {
      "date": "2026-11-19",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-20",
@@ -11151,6 +11179,10 @@
     },
     {
      "date": "2026-12-11",
+     "value": 2
+    },
+    {
+     "date": "2026-12-12",
      "value": 2
     }
    ],
@@ -11240,7 +11272,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 45,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 1
    },
    "priceHistory": [
@@ -11274,7 +11306,7 @@
     },
     {
      "date": "2026-11-30",
-     "value": 0
+     "value": 1
     },
     {
      "date": "2026-12-01",
@@ -11351,7 +11383,7 @@
    "description": "Premium Pass is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "about": "Premium Pass is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 3
    },
    "priceHistory": [
@@ -11485,9 +11517,9 @@
    "description": "Fully upgraded, Speakerman does 100 DPS. Placing it and buying all 2 upgrades costs 550 cash.",
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,998,794 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 11,
-    "sellers": 34,
-    "trades7d": 3,
+    "buyers": 12,
+    "sellers": 35,
+    "trades7d": 2,
     "topTrades": [
      {
       "name": "TV Spider",
@@ -11516,15 +11548,15 @@
     },
     {
      "date": "2026-11-20",
-     "value": 35
+     "value": 34
     },
     {
      "date": "2026-11-21",
-     "value": 33
+     "value": 32
     },
     {
      "date": "2026-11-22",
-     "value": 38
+     "value": 39
     },
     {
      "date": "2026-11-23",
@@ -11536,7 +11568,7 @@
     },
     {
      "date": "2026-11-25",
-     "value": 53
+     "value": 52
     },
     {
      "date": "2026-11-26",
@@ -11568,7 +11600,7 @@
     },
     {
      "date": "2026-12-03",
-     "value": 51
+     "value": 50
     },
     {
      "date": "2026-12-04",
@@ -11580,7 +11612,7 @@
     },
     {
      "date": "2026-12-06",
-     "value": 50
+     "value": 51
     },
     {
      "date": "2026-12-07",
@@ -11588,7 +11620,7 @@
     },
     {
      "date": "2026-12-08",
-     "value": 48
+     "value": 47
     },
     {
      "date": "2026-12-09",
@@ -11600,13 +11632,17 @@
     },
     {
      "date": "2026-12-11",
-     "value": 38
+     "value": 34
+    },
+    {
+     "date": "2026-12-12",
+     "value": 34
     }
    ],
    "name": "Speakerman",
    "category": "Common",
    "kind": "unit",
-   "value": 38,
+   "value": 34,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -11678,7 +11714,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 50,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 3
    },
    "priceHistory": [
@@ -11728,7 +11764,7 @@
     },
     {
      "date": "2026-12-02",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-12-03",
@@ -11765,6 +11801,10 @@
     {
      "date": "2026-12-11",
      "value": 3
+    },
+    {
+     "date": "2026-12-12",
+     "value": 3
     }
    ],
    "name": "TV Man",
@@ -11784,7 +11824,7 @@
    "description": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "about": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 1
    },
    "priceHistory": [
@@ -11930,7 +11970,7 @@
    "description": "Fully upgraded, Mummy Cameraman does 3,000 DPS. Placing it and buying all 3 upgrades costs 9,100 cash, and you can have 8 on the map.",
    "about": "Mummy Cameraman is a Legendary unit in Cameraman Tower Defense. There are 257,813 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 0
    },
    "dropChance": 99,
@@ -12031,7 +12071,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 3
+     "value": 4
     },
     {
      "date": "2026-12-10",
@@ -12039,6 +12079,10 @@
     },
     {
      "date": "2026-12-11",
+     "value": 2
+    },
+    {
+     "date": "2026-12-12",
      "value": 2
     }
    ],
@@ -12104,7 +12148,7 @@
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 0
    },
    "priceHistory": [
@@ -12118,7 +12162,7 @@
     },
     {
      "date": "2026-11-18",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-11-19",
@@ -12210,13 +12254,17 @@
     },
     {
      "date": "2026-12-11",
-     "value": 2
+     "value": 3
+    },
+    {
+     "date": "2026-12-12",
+     "value": 3
     }
    ],
    "name": "Rocket Cameraman",
    "category": "Epic",
    "kind": "unit",
-   "value": 2,
+   "value": 3,
    "valueSource": "game.guide",
    "demand": 0,
    "stability": "Stable",
@@ -12279,7 +12327,7 @@
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 50,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 0
    },
    "priceHistory": [
@@ -12297,7 +12345,7 @@
     },
     {
      "date": "2026-11-19",
-     "value": 3
+     "value": 2
     },
     {
      "date": "2026-11-20",
@@ -12385,6 +12433,10 @@
     },
     {
      "date": "2026-12-11",
+     "value": 1
+    },
+    {
+     "date": "2026-12-12",
      "value": 1
     }
    ],
@@ -12453,7 +12505,7 @@
    "description": "Fully upgraded, Speaker Spider does 500 DPS. Placing it and buying all 3 upgrades costs 5,000 cash. At max level it moves around the map and returns to its spot.",
    "about": "Speaker Spider is an Exclusive unit in Cameraman Tower Defense. There are 2,588,764 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. The price is unstable.",
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 2
    },
    "dropChance": 90,
@@ -12469,7 +12521,7 @@
     },
     {
      "date": "2026-11-18",
-     "value": 14
+     "value": 15
     },
     {
      "date": "2026-11-19",
@@ -12485,7 +12537,7 @@
     },
     {
      "date": "2026-11-22",
-     "value": 7
+     "value": 8
     },
     {
      "date": "2026-11-23",
@@ -12513,15 +12565,15 @@
     },
     {
      "date": "2026-11-29",
-     "value": 28
+     "value": 27
     },
     {
      "date": "2026-11-30",
-     "value": 25
+     "value": 24
     },
     {
      "date": "2026-12-01",
-     "value": 20
+     "value": 21
     },
     {
      "date": "2026-12-02",
@@ -12553,7 +12605,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 17
+     "value": 16
     },
     {
      "date": "2026-12-10",
@@ -12561,14 +12613,18 @@
     },
     {
      "date": "2026-12-11",
-     "value": 11
+     "value": 9
+    },
+    {
+     "date": "2026-12-12",
+     "value": 8
     }
    ],
    "rarityRank": 41,
    "name": "Speaker Spider",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 11,
+   "value": 8,
    "valueSource": "game.guide",
    "demand": 0,
    "stability": "Unstable",
@@ -12631,7 +12687,7 @@
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 55,
    "market": {
-    "buyers": 11,
+    "buyers": 12,
     "sellers": 1
    },
    "priceHistory": [
@@ -12641,7 +12697,7 @@
     },
     {
      "date": "2026-11-18",
-     "value": 2
+     "value": 3
     },
     {
      "date": "2026-11-19",
@@ -12723,6 +12779,48 @@
   }
  ],
  "changelog": [
+  {
+   "name": "Gilbert Cameraman",
+   "old": 4,
+   "new": 5,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Popcorn Cameraman",
+   "old": 4,
+   "new": 3,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Balloon Speakerman",
+   "old": 7,
+   "new": 6,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Dark Camerawoman",
+   "old": 3,
+   "new": 2,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Speakerman",
+   "old": 38,
+   "new": 34,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Rocket Cameraman",
+   "old": 2,
+   "new": 3,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Speaker Spider",
+   "old": 11,
+   "new": 8,
+   "date": "2026-12-12"
+  },
   {
    "name": "Gilbert Cameraman",
    "old": 3,
@@ -13879,48 +13977,6 @@
    "name": "Mummy Cameraman",
    "old": 0,
    "new": 3,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "Rocket Cameraman",
-   "old": 0,
-   "new": 3,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "Werewolf Speakerman",
-   "old": 0,
-   "new": 1,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "Pharaoh Cameraman",
-   "old": 21000,
-   "new": 19000,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "executioner tv man",
-   "old": 3750,
-   "new": 4000,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "Upgraded Titan TV Man",
-   "old": 3500,
-   "new": 3200,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "Pumkin Large Speakerman",
-   "old": 2500,
-   "new": 2600,
-   "date": "2026-11-29"
-  },
-  {
-   "name": "2x Turkey Leg",
-   "old": 2600,
-   "new": 2400,
    "date": "2026-11-29"
   }
  ]
