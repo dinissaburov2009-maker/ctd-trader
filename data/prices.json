@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:15:20.468Z",
+ "updated": "2026-12-19T16:17:09.769Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -480,7 +480,7 @@
    "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 2,682 in the game, the 5th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 19,
-    "sellers": 8
+    "sellers": 7
    },
    "rarityRank": 5,
    "dropChance": 3,
@@ -601,7 +601,7 @@
    "about": "Scientist TV Man is an Exclusive unit in Cameraman Tower Defense. There are only 4,133 in the game, the 6th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 9,
+    "sellers": 8,
     "topTrades": [
      {
       "name": "Engineer Cameraman",
@@ -711,7 +711,7 @@
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 14
+      "count": 13
      },
      {
       "name": "Chaos Cameraman",
@@ -1409,7 +1409,7 @@
    "about": "Upgraded Titan TV Man is a Godly unit in Cameraman Tower Defense. There are 63,698 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 8,
+    "sellers": 7,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1612,7 +1612,7 @@
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 11,
+    "sellers": 8,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -4050,7 +4050,7 @@
     "topTrades": [
      {
       "name": "Titan Cinemaman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Scientist Cameraman",
@@ -4061,11 +4061,11 @@
       "count": 4
      },
      {
-      "name": "Camera Attack Helicopter",
-      "count": 3
+      "name": "Large Scientist Cameraman",
+      "count": 2
      },
      {
-      "name": "Large Scientist Cameraman",
+      "name": "Headless TV Man",
       "count": 2
      }
     ]
@@ -4521,7 +4521,7 @@
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 284,550 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 211,
-    "sellers": 6,
+    "sellers": 5,
     "topTrades": [
      {
       "name": "Prototypes Duo",
@@ -6348,13 +6348,7 @@
    "about": "Party Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is stable.",
    "market": {
     "buyers": 33,
-    "sellers": 0,
-    "topTrades": [
-     {
-      "name": "Scientist Cameraman",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -6980,7 +6974,7 @@
    "about": "Turkey Crate is a crate in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 21,
-    "sellers": 3
+    "sellers": 2
    },
    "priceHistory": [
     {
@@ -8816,7 +8810,7 @@
    "rarityRank": 37,
    "market": {
     "buyers": 75,
-    "sellers": 1
+    "sellers": 0
    },
    "priceHistory": [
     {
