@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:44:00.805Z",
+ "updated": "2026-12-19T23:40:47.634Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -267,7 +267,7 @@
    "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 10,240 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 19,
-    "sellers": 12,
+    "sellers": 13,
     "topTrades": [
      {
       "name": "Chaos Cameraman",
@@ -601,7 +601,7 @@
    "about": "Scientist TV Man is an Exclusive unit in Cameraman Tower Defense. There are only 4,133 in the game, the 6th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 10,
+    "sellers": 11,
     "topTrades": [
      {
       "name": "Engineer Cameraman",
@@ -1409,7 +1409,7 @@
    "about": "Upgraded Titan TV Man is a Godly unit in Cameraman Tower Defense. There are 63,698 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 12,
+    "sellers": 13,
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
@@ -1612,7 +1612,7 @@
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 19,
-    "sellers": 14,
+    "sellers": 13,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -1926,7 +1926,7 @@
    "about": "2x Turkey Leg is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 19,
-    "sellers": 0
+    "sellers": 1
    },
    "priceHistory": [
     {
@@ -4054,7 +4054,7 @@
     "topTrades": [
      {
       "name": "Titan Cinemaman",
-      "count": 7
+      "count": 6
      },
      {
       "name": "Scientist Cameraman",
@@ -11512,7 +11512,7 @@
    "about": "Furnace Large TV Man is a Godly unit in Cameraman Tower Defense. There are only 2,362 in the game, the 4th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high.",
    "market": {
     "buyers": 19,
-    "sellers": 10,
+    "sellers": 9,
     "topTrades": [
      {
       "name": "Chaos Cameraman",
@@ -11626,7 +11626,7 @@
    "added": "Update 8 (Nov 30, 2026)",
    "market": {
     "buyers": 19,
-    "sellers": 8
+    "sellers": 7
    },
    "priceHistory": [
     {
