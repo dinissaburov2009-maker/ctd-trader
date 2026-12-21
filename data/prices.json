@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:02:09.749Z",
+ "updated": "2026-12-21T00:04:06.086Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -601,7 +601,7 @@
    "about": "Scientist TV Man is an Exclusive unit in Cameraman Tower Defense. There are only 4,133 in the game, the 6th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is unstable.",
    "market": {
     "buyers": 20,
-    "sellers": 9,
+    "sellers": 8,
     "topTrades": [
      {
       "name": "Engineer Cameraman",
@@ -951,7 +951,7 @@
    "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,966 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 20,
-    "sellers": 6,
+    "sellers": 5,
     "topTrades": [
      {
       "name": "Upgraded Titan TV Man",
@@ -1413,11 +1413,11 @@
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 19
+      "count": 18
      },
      {
       "name": "Hacked Cameraman",
-      "count": 11
+      "count": 10
      },
      {
       "name": "Double Coins",
@@ -1612,7 +1612,7 @@
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 20,
-    "sellers": 12,
+    "sellers": 11,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
@@ -2554,7 +2554,7 @@
    "about": "Baker Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 16,522 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 20,
-    "sellers": 3
+    "sellers": 2
    },
    "dropChance": 0.5,
    "added": "Update 6 (Nov 15, 2026)",
@@ -5880,7 +5880,7 @@
    "about": "TV Woman is a Mythic unit in Cameraman Tower Defense. There are 59,258 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 208,
-    "sellers": 1,
+    "sellers": 0,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -7433,10 +7433,6 @@
      {
       "name": "Pumpkin Farmer",
       "count": 6
-     },
-     {
-      "name": "Dark Speakerman",
-      "count": 2
      }
     ]
    },
@@ -7839,13 +7835,7 @@
    "about": "Dark Speakerman is a Legendary unit in Cameraman Tower Defense. There are 807,831 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low and the price is stable.",
    "market": {
     "buyers": 30,
-    "sellers": 0,
-    "topTrades": [
-     {
-      "name": "Camera Repair Drone",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 32,
@@ -8570,7 +8560,7 @@
    "rarityRank": 39,
    "market": {
     "buyers": 10,
-    "sellers": 1
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -9782,7 +9772,7 @@
     },
     {
      "date": "2026-12-12",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-12-13",
@@ -9919,7 +9909,7 @@
     },
     {
      "date": "2026-11-22",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-23",
@@ -9987,7 +9977,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 2
+     "value": 3
     },
     {
      "date": "2026-12-10",
