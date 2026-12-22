@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:44:34.628Z",
+ "updated": "2026-12-22T18:33:02.665Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -84,16 +84,16 @@
       "count": 4
      },
      {
-      "name": "Engineer Cameraman",
-      "count": 3
-     },
-     {
       "name": "TV Spider",
       "count": 3
      },
      {
+      "name": "Engineer Cameraman",
+      "count": 2
+     },
+     {
       "name": "Upgraded Titan TV Man",
-      "count": 3
+      "count": 2
      }
     ]
    },
@@ -1193,14 +1193,6 @@
      {
       "name": "Hacked Cameraman",
       "count": 6
-     },
-     {
-      "name": "Jetpack Cameraman",
-      "count": 2
-     },
-     {
-      "name": "Prototypes Duo",
-      "count": 2
      }
     ]
    },
@@ -1413,15 +1405,15 @@
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 18
+      "count": 17
      },
      {
       "name": "Hacked Cameraman",
-      "count": 9
+      "count": 8
      },
      {
       "name": "Double Coins",
-      "count": 7
+      "count": 6
      },
      {
       "name": "Prototypes Duo",
@@ -1612,11 +1604,11 @@
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 22,
-    "sellers": 11,
+    "sellers": 10,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 21
+      "count": 20
      },
      {
       "name": "Titan Cinemaman",
@@ -1627,12 +1619,12 @@
       "count": 8
      },
      {
-      "name": "Prototypes Duo",
+      "name": "Upgraded Titan TV Man",
       "count": 7
      },
      {
-      "name": "Upgraded Titan TV Man",
-      "count": 7
+      "name": "Glitch Cameraman",
+      "count": 6
      }
     ]
    },
@@ -2562,7 +2554,7 @@
    "about": "Baker Titan Speakerman is an Exclusive unit in Cameraman Tower Defense. There are 16,522 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is low.",
    "market": {
     "buyers": 22,
-    "sellers": 2
+    "sellers": 1
    },
    "dropChance": 0.5,
    "added": "Update 6 (Nov 15, 2026)",
@@ -4348,13 +4340,7 @@
    "about": "Jetpack Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 35,188 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 179,
-    "sellers": 1,
-    "topTrades": [
-     {
-      "name": "Titan Cinemaman",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 16,
@@ -4531,7 +4517,7 @@
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 284,550 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 211,
-    "sellers": 12,
+    "sellers": 11,
     "topTrades": [
      {
       "name": "Prototypes Duo",
@@ -4539,7 +4525,7 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 9
+      "count": 8
      },
      {
       "name": "Upgraded Brute Prototype",
@@ -4932,10 +4918,6 @@
      {
       "name": "Titan Cinemaman",
       "count": 2
-     },
-     {
-      "name": "Large Laser Cameraman",
-      "count": 2
      }
     ]
    },
@@ -5142,23 +5124,23 @@
     "sellers": 1,
     "topTrades": [
      {
-      "name": "Large Laser Cameraman",
-      "count": 4
-     },
-     {
-      "name": "Chocolate TV Man",
-      "count": 4
-     },
-     {
-      "name": "Upgraded Brute Prototype",
-      "count": 3
-     },
-     {
       "name": "TV Woman",
       "count": 3
      },
      {
-      "name": "Glitch Cameraman",
+      "name": "Large Laser Cameraman",
+      "count": 3
+     },
+     {
+      "name": "Chocolate TV Man",
+      "count": 3
+     },
+     {
+      "name": "Jetpack Cameraman",
+      "count": 2
+     },
+     {
+      "name": "Upgraded Brute Prototype",
       "count": 2
      }
     ]
@@ -5683,23 +5665,11 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Glitch Cameraman",
-      "count": 3
-     },
-     {
       "name": "Upgraded Videotapper Prototype",
       "count": 3
      },
      {
-      "name": "Upgraded Brute Prototype",
-      "count": 2
-     },
-     {
-      "name": "Pumpkin Farmer",
-      "count": 2
-     },
-     {
-      "name": "Party Crate",
+      "name": "Glitch Cameraman",
       "count": 2
      }
     ]
@@ -6068,19 +6038,11 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Upgraded Titan Speakerman",
-      "count": 3
-     },
-     {
-      "name": "Pumpkin Farmer",
-      "count": 3
-     },
-     {
       "name": "Upgraded Brute Prototype",
       "count": 2
      },
      {
-      "name": "Camera Repair Drone",
+      "name": "Upgraded Titan Speakerman",
       "count": 2
      }
     ]
@@ -11006,7 +10968,7 @@
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,998,794 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
     "buyers": 22,
-    "sellers": 1
+    "sellers": 0
    },
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 46,
@@ -11025,7 +10987,7 @@
     },
     {
      "date": "2026-11-19",
-     "value": 36
+     "value": 35
     },
     {
      "date": "2026-11-20",
@@ -11049,11 +11011,11 @@
     },
     {
      "date": "2026-11-25",
-     "value": 53
+     "value": 52
     },
     {
      "date": "2026-11-26",
-     "value": 55
+     "value": 54
     },
     {
      "date": "2026-11-27",
@@ -11077,7 +11039,7 @@
     },
     {
      "date": "2026-12-02",
-     "value": 49
+     "value": 48
     },
     {
      "date": "2026-12-03",
@@ -11089,7 +11051,7 @@
     },
     {
      "date": "2026-12-05",
-     "value": 54
+     "value": 53
     },
     {
      "date": "2026-12-06",
@@ -11105,7 +11067,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 42
+     "value": 41
     },
     {
      "date": "2026-12-10",
