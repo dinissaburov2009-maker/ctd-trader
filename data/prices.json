@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:32:24.996Z",
+ "updated": "2026-12-22T09:44:34.628Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -266,7 +266,7 @@
    "levelsType": "damage",
    "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 10,240 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 21,
+    "buyers": 22,
     "sellers": 11,
     "topTrades": [
      {
@@ -715,11 +715,11 @@
      },
      {
       "name": "Chaos Cameraman",
-      "count": 10
+      "count": 9
      },
      {
       "name": "Upgraded Titan TV Man",
-      "count": 9
+      "count": 8
      },
      {
       "name": "Upgraded Titan Cameraman",
@@ -2031,7 +2031,7 @@
     "topTrades": [
      {
       "name": "Titan Cinemaman",
-      "count": 14
+      "count": 13
      },
      {
       "name": "Upgraded Brute Prototype",
@@ -2047,7 +2047,7 @@
      },
      {
       "name": "Prototypes Duo",
-      "count": 10
+      "count": 9
      }
     ]
    },
@@ -3482,7 +3482,7 @@
    "about": "Headless TV Man is a Mythic unit in Cameraman Tower Defense. There are 23,616 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low and the price is unstable.",
    "market": {
     "buyers": 859,
-    "sellers": 4,
+    "sellers": 3,
     "topTrades": [
      {
       "name": "Prototypes Duo",
@@ -3705,7 +3705,7 @@
    "added": "Update 8 (Nov 30, 2026)",
    "market": {
     "buyers": 637,
-    "sellers": 1
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -3825,10 +3825,6 @@
     "sellers": 2,
     "topTrades": [
      {
-      "name": "Prototypes Duo",
-      "count": 4
-     },
-     {
       "name": "Scientist Cameraman",
       "count": 3
      },
@@ -3838,6 +3834,10 @@
      },
      {
       "name": "Large Laser Cameraman",
+      "count": 3
+     },
+     {
+      "name": "Prototypes Duo",
       "count": 3
      },
      {
@@ -4531,7 +4531,7 @@
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 284,550 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 211,
-    "sellers": 13,
+    "sellers": 12,
     "topTrades": [
      {
       "name": "Prototypes Duo",
@@ -5150,16 +5150,16 @@
       "count": 4
      },
      {
-      "name": "Glitch Cameraman",
-      "count": 3
-     },
-     {
       "name": "Upgraded Brute Prototype",
       "count": 3
      },
      {
       "name": "TV Woman",
       "count": 3
+     },
+     {
+      "name": "Glitch Cameraman",
+      "count": 2
      }
     ]
    },
@@ -5699,7 +5699,7 @@
       "count": 2
      },
      {
-      "name": "Camera Repair Drone",
+      "name": "Party Crate",
       "count": 2
      }
     ]
@@ -7236,7 +7236,7 @@
     "topTrades": [
      {
       "name": "Camera Repair Drone",
-      "count": 4
+      "count": 3
      },
      {
       "name": "TV Woman",
@@ -7412,7 +7412,7 @@
     "topTrades": [
      {
       "name": "Pumpkin Farmer",
-      "count": 4
+      "count": 3
      }
     ]
    },
@@ -10222,7 +10222,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 44,
    "market": {
-    "buyers": 21,
+    "buyers": 22,
     "sellers": 0
    },
    "priceHistory": [
@@ -10368,6 +10368,10 @@
     },
     {
      "date": "2026-12-21",
+     "value": 0
+    },
+    {
+     "date": "2026-12-22",
      "value": 0
     }
    ],
@@ -11001,7 +11005,7 @@
    "description": "Fully upgraded, Speakerman does 100 DPS. Placing it and buying all 2 upgrades costs 550 cash.",
    "about": "Speakerman is a Basic unit in Cameraman Tower Defense. There are 5,998,794 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 21,
+    "buyers": 22,
     "sellers": 1
    },
    "added": "Release (Sep 19, 2026)",
@@ -11025,23 +11029,23 @@
     },
     {
      "date": "2026-11-20",
-     "value": 33
+     "value": 32
     },
     {
      "date": "2026-11-21",
-     "value": 33
+     "value": 34
     },
     {
      "date": "2026-11-22",
-     "value": 39
+     "value": 38
     },
     {
      "date": "2026-11-23",
-     "value": 43
+     "value": 44
     },
     {
      "date": "2026-11-24",
-     "value": 50
+     "value": 49
     },
     {
      "date": "2026-11-25",
@@ -11049,7 +11053,7 @@
     },
     {
      "date": "2026-11-26",
-     "value": 54
+     "value": 55
     },
     {
      "date": "2026-11-27",
@@ -11057,7 +11061,7 @@
     },
     {
      "date": "2026-11-28",
-     "value": 53
+     "value": 52
     },
     {
      "date": "2026-11-29",
@@ -11069,11 +11073,11 @@
     },
     {
      "date": "2026-12-01",
-     "value": 46
+     "value": 47
     },
     {
      "date": "2026-12-02",
-     "value": 47
+     "value": 49
     },
     {
      "date": "2026-12-03",
@@ -11089,7 +11093,7 @@
     },
     {
      "date": "2026-12-06",
-     "value": 50
+     "value": 49
     },
     {
      "date": "2026-12-07",
@@ -11097,7 +11101,7 @@
     },
     {
      "date": "2026-12-08",
-     "value": 46
+     "value": 45
     },
     {
      "date": "2026-12-09",
@@ -11105,31 +11109,31 @@
     },
     {
      "date": "2026-12-10",
-     "value": 37
+     "value": 39
     },
     {
      "date": "2026-12-11",
-     "value": 33
+     "value": 32
     },
     {
      "date": "2026-12-12",
-     "value": 27
+     "value": 28
     },
     {
      "date": "2026-12-13",
-     "value": 23
+     "value": 22
     },
     {
      "date": "2026-12-14",
-     "value": 20
+     "value": 19
     },
     {
      "date": "2026-12-15",
-     "value": 13
+     "value": 14
     },
     {
      "date": "2026-12-16",
-     "value": 11
+     "value": 12
     },
     {
      "date": "2026-12-17",
@@ -11137,11 +11141,11 @@
     },
     {
      "date": "2026-12-18",
-     "value": 2
+     "value": 3
     },
     {
      "date": "2026-12-19",
-     "value": 0
+     "value": 1
     },
     {
      "date": "2026-12-20",
@@ -11149,6 +11153,10 @@
     },
     {
      "date": "2026-12-21",
+     "value": 0
+    },
+    {
+     "date": "2026-12-22",
      "value": 0
     }
    ],
