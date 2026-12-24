@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:42:31.798Z",
+ "updated": "2026-12-24T18:06:17.216Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -955,22 +955,22 @@
     "topTrades": [
      {
       "name": "Upgraded Titan TV Man",
-      "count": 17
+      "count": 16
      },
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 12
+      "count": 11
      },
      {
       "name": "Hacked Cameraman",
       "count": 8
      },
      {
-      "name": "Prototypes Duo",
-      "count": 3
+      "name": "Titan Cinemaman",
+      "count": 2
      },
      {
-      "name": "Titan Cinemaman",
+      "name": "Engineer Cameraman",
       "count": 2
      }
     ]
@@ -1187,12 +1187,12 @@
       "count": 8
      },
      {
-      "name": "Upgraded Titan Cameraman",
+      "name": "Hacked Cameraman",
       "count": 6
      },
      {
-      "name": "Hacked Cameraman",
-      "count": 6
+      "name": "Upgraded Titan Cameraman",
+      "count": 4
      }
     ]
    },
@@ -1612,7 +1612,7 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Large Scientist Cameraman",
@@ -2019,7 +2019,7 @@
    "about": "Hacked Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 128,153 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 24,
-    "sellers": 10,
+    "sellers": 9,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
@@ -4529,18 +4529,18 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Upgraded Brute Prototype",
       "count": 5
      },
      {
-      "name": "Large Laser Cameraman",
-      "count": 5
+      "name": "Upgraded Videotapper Prototype",
+      "count": 4
      },
      {
-      "name": "Upgraded Videotapper Prototype",
+      "name": "Large Laser Cameraman",
       "count": 4
      }
     ]
@@ -5330,13 +5330,7 @@
    "about": "Camera Attack Helicopter is a Mythic unit in Cameraman Tower Defense. There are 140,424 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 195,
-    "sellers": 0,
-    "topTrades": [
-     {
-      "name": "Upgraded Titan Speakerman",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 19,
