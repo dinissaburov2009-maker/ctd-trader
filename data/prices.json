@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:43:15.166Z",
+ "updated": "2026-12-25T18:05:56.690Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -80,20 +80,12 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Chaos Cameraman",
-      "count": 4
-     },
-     {
       "name": "TV Spider",
       "count": 3
      },
      {
-      "name": "Engineer Cameraman",
-      "count": 2
-     },
-     {
-      "name": "Upgraded Titan TV Man",
-      "count": 2
+      "name": "Chaos Cameraman",
+      "count": 3
      }
     ]
    },
@@ -267,7 +259,7 @@
    "about": "TV Spider is an Exclusive unit in Cameraman Tower Defense. There are 10,240 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
     "buyers": 25,
-    "sellers": 10,
+    "sellers": 9,
     "topTrades": [
      {
       "name": "Chaos Cameraman",
@@ -1184,7 +1176,7 @@
     "topTrades": [
      {
       "name": "Upgraded Titan TV Man",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Hacked Cameraman",
@@ -1409,7 +1401,7 @@
      },
      {
       "name": "Hacked Cameraman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Double Coins",
@@ -1417,11 +1409,11 @@
      },
      {
       "name": "Prototypes Duo",
-      "count": 6
+      "count": 5
      },
      {
-      "name": "Camera Attack Helicopter",
-      "count": 5
+      "name": "Chaos Cameraman",
+      "count": 4
      }
     ]
    },
@@ -1773,15 +1765,15 @@
     "sellers": 1,
     "topTrades": [
      {
-      "name": "Titan Cinemaman",
-      "count": 3
-     },
-     {
       "name": "Double Luck",
       "count": 2
      },
      {
       "name": "X2 Speed",
+      "count": 2
+     },
+     {
+      "name": "Titan Cinemaman",
       "count": 2
      },
      {
@@ -4063,12 +4055,12 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Titan Cinemaman",
+      "name": "Scientist Cameraman",
       "count": 5
      },
      {
-      "name": "Scientist Cameraman",
-      "count": 5
+      "name": "Titan Cinemaman",
+      "count": 4
      },
      {
       "name": "Upgraded Brute Prototype",
@@ -4532,20 +4524,20 @@
       "count": 10
      },
      {
-      "name": "Titan Cinemaman",
-      "count": 7
-     },
-     {
       "name": "Upgraded Brute Prototype",
       "count": 5
      },
      {
-      "name": "Upgraded Videotapper Prototype",
+      "name": "Titan Cinemaman",
       "count": 4
      },
      {
-      "name": "Large Laser Cameraman",
-      "count": 4
+      "name": "Glitch Cameraman",
+      "count": 2
+     },
+     {
+      "name": "Upgraded Titan Speakerman",
+      "count": 2
      }
     ]
    },
@@ -4917,13 +4909,7 @@
    "about": "Upgraded Brute Prototype is a Mythic unit in Cameraman Tower Defense. There are 106,994 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 146,
-    "sellers": 0,
-    "topTrades": [
-     {
-      "name": "Upgraded Videotapper Prototype",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "added": "Update 3 (Oct 10, 2026)",
    "rarityRank": 21,
@@ -6501,13 +6487,7 @@
    "rarityRank": 29,
    "market": {
     "buyers": 35,
-    "sellers": 0,
-    "topTrades": [
-     {
-      "name": "Pumpkin Farmer",
-      "count": 2
-     }
-    ]
+    "sellers": 0
    },
    "priceHistory": [
     {
@@ -12962,10 +12942,6 @@
      "value": 0
     },
     {
-     "date": "2026-11-27",
-     "value": 0
-    },
-    {
      "date": "2026-12-05",
      "value": 2
     },
@@ -13027,6 +13003,10 @@
     },
     {
      "date": "2026-12-24",
+     "value": 1
+    },
+    {
+     "date": "2026-12-25",
      "value": 1
     }
    ],
