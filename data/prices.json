@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:05:56.690Z",
+ "updated": "2026-12-26T00:47:10.889Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -471,7 +471,7 @@
    "description": "Fully upgraded, Astro Upgraded Titan Cameraman does 22,500 DPS. Placing it and buying all 5 upgrades costs 62,500 cash, and you can have 4 on the map.",
    "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 2,682 in the game, the 5th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 5
    },
    "rarityRank": 5,
@@ -698,7 +698,7 @@
    "levelsType": "spawner",
    "about": "Engineer Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 8,460 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is unstable.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 3,
     "topTrades": [
      {
@@ -942,7 +942,7 @@
    "levelsType": "damage",
    "about": "Chaos Cameraman is a Mythic unit in Cameraman Tower Defense. There are 8,966 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 3,
     "topTrades": [
      {
@@ -1595,7 +1595,7 @@
    "levelsType": "damage",
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 9,
     "topTrades": [
      {
@@ -1604,10 +1604,6 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 7
-     },
-     {
-      "name": "Large Scientist Cameraman",
       "count": 6
      },
      {
@@ -1615,8 +1611,12 @@
       "count": 6
      },
      {
-      "name": "Prototypes Duo",
+      "name": "Upgraded Titan TV Man",
       "count": 6
+     },
+     {
+      "name": "Large Scientist Cameraman",
+      "count": 5
      }
     ]
    },
@@ -4055,11 +4055,11 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Scientist Cameraman",
-      "count": 5
+      "name": "Titan Cinemaman",
+      "count": 4
      },
      {
-      "name": "Titan Cinemaman",
+      "name": "Scientist Cameraman",
       "count": 4
      },
      {
@@ -4517,11 +4517,11 @@
    "about": "Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 284,550 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 211,
-    "sellers": 9,
+    "sellers": 10,
     "topTrades": [
      {
       "name": "Prototypes Duo",
-      "count": 10
+      "count": 9
      },
      {
       "name": "Upgraded Brute Prototype",
@@ -7145,10 +7145,6 @@
       "count": 2
      },
      {
-      "name": "Chocolate TV Man",
-      "count": 2
-     },
-     {
       "name": "Cooker Cameraman",
       "count": 2
      }
@@ -8897,13 +8893,13 @@
    "added": "Update 6 (Nov 15, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "priceHistory": [
     {
      "date": "2026-11-16",
-     "value": 15
+     "value": 16
     },
     {
      "date": "2026-11-17",
@@ -8915,7 +8911,7 @@
     },
     {
      "date": "2026-11-19",
-     "value": 18
+     "value": 19
     },
     {
      "date": "2026-11-20",
@@ -8923,7 +8919,7 @@
     },
     {
      "date": "2026-11-21",
-     "value": 26
+     "value": 25
     },
     {
      "date": "2026-11-22",
@@ -8931,7 +8927,7 @@
     },
     {
      "date": "2026-11-23",
-     "value": 22
+     "value": 23
     },
     {
      "date": "2026-11-24",
@@ -8943,11 +8939,11 @@
     },
     {
      "date": "2026-11-26",
-     "value": 22
+     "value": 23
     },
     {
      "date": "2026-11-27",
-     "value": 20
+     "value": 21
     },
     {
      "date": "2026-11-28",
@@ -8955,7 +8951,7 @@
     },
     {
      "date": "2026-11-29",
-     "value": 19
+     "value": 18
     },
     {
      "date": "2026-11-30",
@@ -9023,7 +9019,7 @@
     },
     {
      "date": "2026-12-16",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-12-17",
@@ -9031,7 +9027,7 @@
     },
     {
      "date": "2026-12-18",
-     "value": 0
+     "value": 1
     },
     {
      "date": "2026-12-19",
@@ -9059,21 +9055,24 @@
     },
     {
      "date": "2026-12-25",
-     "value": 1
+     "value": 0
+    },
+    {
+     "date": "2026-12-26",
+     "value": 0
     }
    ],
    "name": "Balloon Speakerman",
    "category": "Exclusive",
    "kind": "unit",
-   "value": 1,
+   "value": 0,
    "demand": 0,
    "stability": "Stable",
    "flags": [
     "Stable"
    ],
    "rawStability": "",
-   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/bd0ac2e3-f5da-4547-9359-47cdac5d051b/240648d18cf522bc8947a04d5b9c430521324e83c3b11764b45fed5e78911cea.webp?w=128",
-   "valueSource": "game.guide"
+   "img": "https://www.vaultedvaluesx.com/api/media/public/approved/66d8cfd1-7eb6-4387-88f7-122e3018674b/approved/bd0ac2e3-f5da-4547-9359-47cdac5d051b/240648d18cf522bc8947a04d5b9c430521324e83c3b11764b45fed5e78911cea.webp?w=128"
   },
   {
    "tier": "D",
@@ -10405,7 +10404,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 43,
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "priceHistory": [
@@ -10451,7 +10450,7 @@
     },
     {
      "date": "2026-11-26",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-11-27",
@@ -10515,7 +10514,7 @@
     },
     {
      "date": "2026-12-12",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-12-13",
@@ -10567,6 +10566,10 @@
     },
     {
      "date": "2026-12-25",
+     "value": 1
+    },
+    {
+     "date": "2026-12-26",
      "value": 1
     }
    ],
@@ -10874,7 +10877,7 @@
     },
     {
      "date": "2026-12-03",
-     "value": 10
+     "value": 9
     },
     {
      "date": "2026-12-04",
@@ -10894,7 +10897,7 @@
     },
     {
      "date": "2026-12-08",
-     "value": 7
+     "value": 6
     },
     {
      "date": "2026-12-09",
@@ -11210,7 +11213,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 50,
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "priceHistory": [
@@ -11236,7 +11239,7 @@
     },
     {
      "date": "2026-11-26",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-27",
@@ -11280,7 +11283,7 @@
     },
     {
      "date": "2026-12-07",
-     "value": 5
+     "value": 4
     },
     {
      "date": "2026-12-08",
@@ -11296,7 +11299,7 @@
     },
     {
      "date": "2026-12-11",
-     "value": 2
+     "value": 3
     },
     {
      "date": "2026-12-12",
@@ -12091,7 +12094,7 @@
    "description": "Fully upgraded, Mummy Cameraman does 3,000 DPS. Placing it and buying all 3 upgrades costs 9,100 cash, and you can have 8 on the map.",
    "about": "Mummy Cameraman is a Legendary unit in Cameraman Tower Defense. There are 257,813 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "dropChance": 99,
@@ -12184,7 +12187,7 @@
     },
     {
      "date": "2026-12-07",
-     "value": 4
+     "value": 3
     },
     {
      "date": "2026-12-08",
@@ -12216,7 +12219,7 @@
     },
     {
      "date": "2026-12-15",
-     "value": 0
+     "value": 1
     },
     {
      "date": "2026-12-16",
@@ -12284,7 +12287,7 @@
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "priceHistory": [
@@ -12326,7 +12329,7 @@
     },
     {
      "date": "2026-11-25",
-     "value": 3
+     "value": 2
     },
     {
      "date": "2026-11-26",
@@ -12386,7 +12389,7 @@
     },
     {
      "date": "2026-12-10",
-     "value": 3
+     "value": 2
     },
     {
      "date": "2026-12-11",
@@ -12672,7 +12675,7 @@
    "description": "Fully upgraded, Speaker Spider does 500 DPS. Placing it and buying all 3 upgrades costs 5,000 cash. At max level it moves around the map and returns to its spot.",
    "about": "Speaker Spider is an Exclusive unit in Cameraman Tower Defense. There are 2,588,764 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. The price is unstable.",
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "dropChance": 90,
@@ -12708,7 +12711,7 @@
     },
     {
      "date": "2026-11-24",
-     "value": 15
+     "value": 16
     },
     {
      "date": "2026-11-25",
@@ -12716,23 +12719,23 @@
     },
     {
      "date": "2026-11-26",
-     "value": 19
+     "value": 20
     },
     {
      "date": "2026-11-27",
-     "value": 23
+     "value": 22
     },
     {
      "date": "2026-11-28",
-     "value": 26
+     "value": 25
     },
     {
      "date": "2026-11-29",
-     "value": 28
+     "value": 27
     },
     {
      "date": "2026-11-30",
-     "value": 23
+     "value": 22
     },
     {
      "date": "2026-12-01",
@@ -12740,7 +12743,7 @@
     },
     {
      "date": "2026-12-02",
-     "value": 22
+     "value": 21
     },
     {
      "date": "2026-12-03",
@@ -12756,7 +12759,7 @@
     },
     {
      "date": "2026-12-06",
-     "value": 20
+     "value": 19
     },
     {
      "date": "2026-12-07",
@@ -12768,15 +12771,15 @@
     },
     {
      "date": "2026-12-09",
-     "value": 15
+     "value": 14
     },
     {
      "date": "2026-12-10",
-     "value": 10
+     "value": 11
     },
     {
      "date": "2026-12-11",
-     "value": 8
+     "value": 6
     },
     {
      "date": "2026-12-12",
@@ -12803,6 +12806,10 @@
      "value": 1
     },
     {
+     "date": "2026-12-18",
+     "value": 1
+    },
+    {
      "date": "2026-12-19",
      "value": 0
     },
@@ -12824,6 +12831,10 @@
     },
     {
      "date": "2026-12-24",
+     "value": 0
+    },
+    {
+     "date": "2026-12-25",
      "value": 0
     }
    ],
@@ -12893,7 +12904,7 @@
    "added": "Update 4 (Oct 18, 2026)",
    "rarityRank": 55,
    "market": {
-    "buyers": 25,
+    "buyers": 26,
     "sellers": 0
    },
    "priceHistory": [
@@ -12939,6 +12950,10 @@
     },
     {
      "date": "2026-11-26",
+     "value": 0
+    },
+    {
+     "date": "2026-11-27",
      "value": 0
     },
     {
@@ -13007,14 +13022,13 @@
     },
     {
      "date": "2026-12-25",
-     "value": 1
+     "value": 0
     }
    ],
    "name": "Clown Speakerman",
    "category": "Uncommon",
    "kind": "unit",
-   "value": 1,
-   "valueSource": "game.guide",
+   "value": 0,
    "demand": 0,
    "stability": "Stable",
    "flags": [
@@ -13025,6 +13039,18 @@
   }
  ],
  "changelog": [
+  {
+   "name": "Balloon Speakerman",
+   "old": 1,
+   "new": 0,
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Clown Speakerman",
+   "old": 1,
+   "new": 0,
+   "date": "2026-12-26"
+  },
   {
    "name": "Gilbert Cameraman",
    "old": 2,
@@ -14211,18 +14237,6 @@
    "name": "Pumkin Large Speakerman",
    "old": 1800,
    "new": 1700,
-   "date": "2026-12-04"
-  },
-  {
-   "name": "2x Turkey Leg",
-   "old": 1650,
-   "new": 1500,
-   "date": "2026-12-04"
-  },
-  {
-   "name": "2X speed",
-   "old": 675,
-   "new": 625,
    "date": "2026-12-04"
   }
  ]
