@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:22:14.468Z",
+ "updated": "2026-12-27T19:20:08.547Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -472,7 +472,7 @@
    "about": "Astro Upgraded Titan Cameraman is an Exclusive unit in Cameraman Tower Defense. There are only 2,682 in the game, the 5th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high and the price is overpaid.",
    "market": {
     "buyers": 27,
-    "sellers": 3
+    "sellers": 2
    },
    "rarityRank": 5,
    "dropChance": 3,
@@ -947,11 +947,11 @@
     "topTrades": [
      {
       "name": "Upgraded Titan TV Man",
-      "count": 15
+      "count": 14
      },
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 11
+      "count": 10
      },
      {
       "name": "Hacked Cameraman",
@@ -1596,15 +1596,11 @@
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 27,
-    "sellers": 2,
+    "sellers": 0,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 19
-     },
-     {
-      "name": "Titan Cinemaman",
-      "count": 6
+      "count": 18
      },
      {
       "name": "Scientist Cameraman",
@@ -1613,6 +1609,10 @@
      {
       "name": "Upgraded Titan TV Man",
       "count": 6
+     },
+     {
+      "name": "Titan Cinemaman",
+      "count": 5
      },
      {
       "name": "Large Scientist Cameraman",
@@ -2011,15 +2011,15 @@
    "about": "Hacked Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 128,153 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
     "buyers": 27,
-    "sellers": 2,
+    "sellers": 1,
     "topTrades": [
      {
       "name": "Titan Cinemaman",
-      "count": 13
+      "count": 12
      },
      {
       "name": "Upgraded Brute Prototype",
-      "count": 11
+      "count": 10
      },
      {
       "name": "Large Scientist Cameraman",
@@ -2280,10 +2280,6 @@
     "topTrades": [
      {
       "name": "Double Coins",
-      "count": 2
-     },
-     {
-      "name": "Hacked Cameraman",
       "count": 2
      }
     ]
@@ -2754,10 +2750,6 @@
      {
       "name": "Titan Cinemaman",
       "count": 3
-     },
-     {
-      "name": "TV Woman",
-      "count": 2
      },
      {
       "name": "Scarecrow Tv Man",
@@ -3486,7 +3478,7 @@
     "topTrades": [
      {
       "name": "Prototypes Duo",
-      "count": 4
+      "count": 3
      },
      {
       "name": "Camera Attack Helicopter",
@@ -3814,14 +3806,14 @@
    "about": "Large Scientist Cameraman is an Exclusive unit in Cameraman Tower Defense. There are 36,982 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
     "buyers": 195,
-    "sellers": 1,
+    "sellers": 0,
     "topTrades": [
      {
-      "name": "Upgraded Videotapper Prototype",
-      "count": 3
+      "name": "Scientist Cameraman",
+      "count": 2
      },
      {
-      "name": "Scientist Cameraman",
+      "name": "Upgraded Videotapper Prototype",
       "count": 2
      }
     ]
@@ -4039,11 +4031,11 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Scientist Cameraman",
-      "count": 4
+      "name": "Titan Cinemaman",
+      "count": 3
      },
      {
-      "name": "Titan Cinemaman",
+      "name": "Scientist Cameraman",
       "count": 3
      },
      {
@@ -4505,7 +4497,7 @@
     "topTrades": [
      {
       "name": "Prototypes Duo",
-      "count": 9
+      "count": 8
      },
      {
       "name": "Upgraded Brute Prototype",
