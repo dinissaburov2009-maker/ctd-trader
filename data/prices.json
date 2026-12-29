@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:17:25.667Z",
+ "updated": "2026-12-29T14:14:52.237Z",
  "version": 11,
  "sources": {
   "values": 91,
@@ -698,16 +698,16 @@
     "sellers": 0,
     "topTrades": [
      {
-      "name": "Hacked Cameraman",
-      "count": 8
-     },
-     {
       "name": "Chaos Cameraman",
       "count": 7
      },
      {
+      "name": "Hacked Cameraman",
+      "count": 7
+     },
+     {
       "name": "Upgraded Titan TV Man",
-      "count": 6
+      "count": 5
      },
      {
       "name": "Scientist Cameraman",
@@ -943,15 +943,15 @@
     "topTrades": [
      {
       "name": "Upgraded Titan TV Man",
-      "count": 14
+      "count": 13
      },
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 10
+      "count": 9
      },
      {
       "name": "Hacked Cameraman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Titan Cinemaman",
@@ -1393,7 +1393,7 @@
     "topTrades": [
      {
       "name": "Upgraded Titan Cameraman",
-      "count": 10
+      "count": 9
      },
      {
       "name": "Hacked Cameraman",
@@ -1591,27 +1591,27 @@
    "levelsType": "damage",
    "about": "Upgraded Titan Cameraman is a Godly unit in Cameraman Tower Defense. There are 20,754 in the game. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is unstable.",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0,
     "topTrades": [
      {
       "name": "Hacked Cameraman",
-      "count": 15
-     },
-     {
-      "name": "Scientist Cameraman",
-      "count": 6
+      "count": 13
      },
      {
       "name": "Large Scientist Cameraman",
       "count": 5
      },
      {
-      "name": "Prototypes Duo",
-      "count": 4
+      "name": "Scientist Cameraman",
+      "count": 5
      },
      {
-      "name": "Titan Cinemaman",
+      "name": "Upgraded Videotapper Prototype",
+      "count": 3
+     },
+     {
+      "name": "Prototypes Duo",
       "count": 3
      }
     ]
@@ -1757,7 +1757,7 @@
    "description": "Double Coins is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "about": "Double Coins is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0,
     "topTrades": [
      {
@@ -2014,16 +2014,16 @@
       "count": 9
      },
      {
-      "name": "Titan Cinemaman",
-      "count": 8
-     },
-     {
       "name": "Upgraded Brute Prototype",
       "count": 8
      },
      {
+      "name": "Titan Cinemaman",
+      "count": 7
+     },
+     {
       "name": "Large Scientist Cameraman",
-      "count": 8
+      "count": 7
      },
      {
       "name": "Scientist Cameraman",
@@ -2271,7 +2271,7 @@
    "description": "Double Luck is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "about": "Double Luck is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is medium and the price is stable.",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0,
     "topTrades": [
      {
@@ -3282,10 +3282,6 @@
      },
      {
       "name": "Titan Cinemaman",
-      "count": 2
-     },
-     {
-      "name": "Upgraded Brute Prototype",
       "count": 2
      }
     ]
@@ -5078,10 +5074,6 @@
      {
       "name": "TV Woman",
       "count": 3
-     },
-     {
-      "name": "Jetpack Cameraman",
-      "count": 2
      }
     ]
    },
@@ -9170,7 +9162,7 @@
    "added": "Update 2 (Sep 30, 2026)",
    "rarityRank": 41,
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -9196,7 +9188,7 @@
     },
     {
      "date": "2026-11-21",
-     "value": 5
+     "value": 4
     },
     {
      "date": "2026-11-22",
@@ -9208,7 +9200,7 @@
     },
     {
      "date": "2026-11-24",
-     "value": 4
+     "value": 3
     },
     {
      "date": "2026-11-25",
@@ -9248,7 +9240,7 @@
     },
     {
      "date": "2026-12-04",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-12-05",
@@ -9564,7 +9556,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 51,
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -9581,7 +9573,7 @@
      "value": 1
     },
     {
-     "date": "2026-11-19",
+     "date": "2026-11-20",
      "value": 1
     },
     {
@@ -9625,10 +9617,6 @@
      "value": 1
     },
     {
-     "date": "2026-12-01",
-     "value": 1
-    },
-    {
      "date": "2026-12-02",
      "value": 1
     },
@@ -9638,6 +9626,10 @@
     },
     {
      "date": "2026-12-04",
+     "value": 1
+    },
+    {
+     "date": "2026-12-05",
      "value": 1
     },
     {
@@ -9717,10 +9709,6 @@
      "value": 1
     },
     {
-     "date": "2026-12-25",
-     "value": 1
-    },
-    {
      "date": "2026-12-26",
      "value": 1
     },
@@ -9730,6 +9718,10 @@
     },
     {
      "date": "2026-12-28",
+     "value": 1
+    },
+    {
+     "date": "2026-12-29",
      "value": 1
     }
    ],
@@ -10430,7 +10422,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 43,
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -10476,11 +10468,11 @@
     },
     {
      "date": "2026-11-26",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-11-27",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-28",
@@ -10605,6 +10597,10 @@
     {
      "date": "2026-12-28",
      "value": 1
+    },
+    {
+     "date": "2026-12-29",
+     "value": 1
     }
    ],
    "name": "Large Speakerman",
@@ -10693,7 +10689,7 @@
    "added": "Release (Sep 19, 2026)",
    "rarityRank": 45,
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -10719,6 +10715,10 @@
     },
     {
      "date": "2026-11-21",
+     "value": 0
+    },
+    {
+     "date": "2026-11-29",
      "value": 0
     },
     {
@@ -11586,7 +11586,7 @@
    "description": "Fully upgraded, Furnace Large TV Man does 30,000 DPS. Placing it and buying all 5 upgrades costs 60,000 cash, and you can have 3 on the map. At max level it hits everything in a 120° cone.",
    "about": "Furnace Large TV Man is a Godly unit in Cameraman Tower Defense. There are only 2,362 in the game, the 4th rarest of 67 units. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is high.",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0,
     "topTrades": [
      {
@@ -11700,7 +11700,7 @@
    "dropChance": 1,
    "added": "Update 8 (Nov 30, 2026)",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -11840,7 +11840,7 @@
    "description": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "about": "Double Candy is a gamepass in Cameraman Tower Defense. It has no set trade value yet, so the trading hub is the place to see what players offer for it. Demand is very low.",
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -12326,7 +12326,7 @@
    "added": "Update 5 (Nov 4, 2026)",
    "rarityRank": 40,
    "market": {
-    "buyers": 28,
+    "buyers": 29,
     "sellers": 0
    },
    "priceHistory": [
@@ -12372,7 +12372,7 @@
     },
     {
      "date": "2026-11-26",
-     "value": 1
+     "value": 2
     },
     {
      "date": "2026-11-27",
@@ -12424,7 +12424,7 @@
     },
     {
      "date": "2026-12-09",
-     "value": 2
+     "value": 1
     },
     {
      "date": "2026-12-10",
@@ -12432,7 +12432,7 @@
     },
     {
      "date": "2026-12-11",
-     "value": 3
+     "value": 2
     },
     {
      "date": "2026-12-12",
@@ -12456,10 +12456,6 @@
     },
     {
      "date": "2026-12-17",
-     "value": 1
-    },
-    {
-     "date": "2026-12-18",
      "value": 0
     }
    ],
